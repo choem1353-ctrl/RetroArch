@@ -83,7 +83,7 @@ static const struct
    char s_70c7c198[347];
    char s_bed75ef8[268];
    char s_a4d0f03f[330];
-   char s_1aa5e88e[342];
+   char s_1aa5e88e[354];
    char s_5d67fad5[285];
    char s_4081ac3b[15];
    char s_1d921fac[15];
@@ -98,7 +98,7 @@ static const struct
    char s_cdf5ba47[101];
    char s_bf709068[98];
    char s_201dd59e[91];
-   char s_2409f1f8[21];
+   char s_2409f1f8[22];
    char s_30330589[24];
    char s_3e97494e[27];
    char s_f319134a[31];
@@ -112,7 +112,7 @@ static const struct
    char s_78cabcca[501];
    char s_0e85a0d1[48];
    char s_ff583ef3_0[500];
-   char s_ff583ef3_1[71];
+   char s_ff583ef3_1[75];
 #ifdef ANDROID
    char s_2bd047ef[436];
 #endif
@@ -126,7 +126,7 @@ static const struct
    char s_131d086f[322];
    char s_ddad8b7f[328];
    char s_99bfa829[431];
-   char s_b14a1674[199];
+   char s_b14a1674[201];
    char s_54241480[234];
    char s_ceafef5e[154];
    char s_c073450a[150];
@@ -143,11 +143,11 @@ static const struct
    char s_4b299805[182];
    char s_1bd35af2[34];
    char s_24e40f00[316];
-   char s_1382c258[269];
-   char s_4caab10c[219];
+   char s_1382c258[270];
+   char s_4caab10c[221];
    char s_03580e17[197];
-   char s_9998fdce[347];
-   char s_1d269383[246];
+   char s_9998fdce[349];
+   char s_1d269383[248];
    char s_34c6f6e4[57];
    char s_4dc69fe8[495];
    char s_138c1cdf[179];
@@ -257,6 +257,7 @@ static const struct
 #ifndef HAVE_DYNAMIC
    char s_e011fe61[52];
 #endif
+   char s_4e447c6c[37];
    char s_d9a51d02[14];
    char s_12e77e8f[7];
    char s_98760b94[22];
@@ -273,6 +274,8 @@ static const struct
    char s_3c9950ad[49];
    char s_aafc147d[17];
    char s_734f5242[33];
+   char s_55404857[18];
+   char s_5577bdb3[24];
    char s_f08d700c[30];
    char s_792e0069[22];
    char s_9908b98a[36];
@@ -285,6 +288,7 @@ static const struct
    char s_fcd64038[13];
    char s_b271ae95[32];
    char s_fb84857a[7];
+   char s_7ee0d4c8[27];
    char s_3943c7ae[34];
    char s_5b2d8d2f[36];
    char s_6fd9b032[33];
@@ -299,6 +303,8 @@ static const struct
    char s_02027672[28];
    char s_8c7495e3[18];
    char s_ad7c73f6[10];
+   char s_35dcde4f[34];
+   char s_6c9210bf[10];
    char s_ce7da552[40];
    char s_6b5e88c4[35];
    char s_79fff0ec[34];
@@ -308,7 +314,7 @@ static const struct
    char s_59512220[37];
    char s_5209cc72[28];
    char s_e2eedfe1[7];
-   char s_9f1f3534[50];
+   char s_9f1f3534[51];
    char s_e66b1cb9[47];
    char s_1bf49fce[47];
    char s_11e34db0[46];
@@ -323,7 +329,7 @@ static const struct
    char s_9509d1c2[17];
    char s_c7a999e6[14];
    char s_f0c9c4c0[24];
-   char s_95a3cbcb[63];
+   char s_95a3cbcb[64];
    char s_0b7bdc29[13];
 #ifdef HAVE_LAKKA
    char s_0d83eb84[20];
@@ -464,7 +470,7 @@ static const struct
    char s_fb12e29b[17];
    char s_05dabad8[7];
    char s_6c74f3ea[17];
-   char s_5dd46898[31];
+   char s_5dd46898[32];
    char s_1a1260db[28];
    char s_1b34e389[34];
    char s_18996eed[27];
@@ -494,7 +500,7 @@ static const struct
    char s_5ff40648[21];
    char s_7d19b727[39];
    char s_be87312d[36];
-   char s_36265c93[14];
+   char s_36265c93[18];
    char s_6f6d3a5c[29];
    char s_5ac8bccf[30];
    char s_fe27a4a1[16];
@@ -505,7 +511,7 @@ static const struct
    char s_e39d2cb2[22];
    char s_3391ca83[16];
    char s_86ec481f[22];
-   char s_4a7bf997[35];
+   char s_4a7bf997[23];
    char s_b054c007[23];
    char s_4e3bbebd[25];
    char s_b055912b[23];
@@ -521,6 +527,7 @@ static const struct
    char s_8cefb843[14];
    char s_177845b3[14];
    char s_8fe1a777[21];
+   char s_f70695f9[24];
 #ifdef HAVE_GAME_AI
    char s_8dc1bc3e[10];
 #endif
@@ -539,11 +546,11 @@ static const struct
    char s_04ecbe77[7];
    char s_525068d3[21];
    char s_18cc5aec[29];
-   char s_34083fbc[48];
+   char s_34083fbc[49];
    char s_b0b9ca3e[76];
    char s_66ed0f42[7];
    char s_ba582576[44];
-   char s_33ed5ede[20];
+   char s_33ed5ede[21];
    char s_8d30abf0[17];
    char s_38b82e6c[20];
    char s_8f133960[17];
@@ -555,12 +562,12 @@ static const struct
 #ifdef HAVE_MIST
    char s_c3f0e1ff[14];
 #endif
-   char s_93e2fd9c[14];
+   char s_93e2fd9c[24];
    char s_8ea1aafd[27];
-   char s_8f76f01e[24];
-   char s_16eade0c[27];
+   char s_8f76f01e[34];
+   char s_16eade0c[37];
    char s_a49f04f3[21];
-   char s_a4a09683[21];
+   char s_a4a09683[31];
    char s_b95e3404[14];
    char s_a7a97316[43];
    char s_8b421107[27];
@@ -602,7 +609,6 @@ static const struct
    char s_beaf53f1[14];
    char s_c3fd1e84[17];
    char s_0f2da3af[14];
-   char s_a89a965a[10];
    char s_f4875576[28];
    char s_df3def90[27];
    char s_22600fe7[14];
@@ -622,7 +628,7 @@ static const struct
    char s_704e200c[7];
    char s_a82728ec[21];
    char s_2fab99c4[74];
-   char s_cce25e3a[74];
+   char s_cce25e3a[67];
    char s_7ca0c97c[39];
    char s_a85293bc[59];
    char s_e05e1cdf[35];
@@ -792,8 +798,8 @@ static const struct
 #endif
    char s_3ca7402d[21];
    char s_5ebe01e7[21];
-   char s_ad8d5812[54];
-   char s_8055d56c[35];
+   char s_ad8d5812[64];
+   char s_8055d56c[45];
    char s_d2224db6[10];
    char s_c0d9bee1[7];
    char s_c175c697[10];
@@ -809,16 +815,20 @@ static const struct
    char s_87994f40[33];
    char s_19bdcb0b[33];
    char s_6f199f35[34];
+   char s_b5849afd[30];
    char s_b1e1d992[23];
    char s_798643f5[26];
    char s_b61d0a2d[26];
    char s_c68080b6[25];
    char s_b87232ce[27];
+   char s_0d77b260[33];
+   char s_a8ae729b[27];
    char s_231308e8[26];
    char s_27db7cc0[26];
    char s_700d45a9[26];
    char s_2a30a561[26];
    char s_6ae6f953[20];
+   char s_ee635545[33];
 #ifdef ANDROID
    char s_b573f90c[27];
 #endif
@@ -853,10 +863,10 @@ static const struct
    char s_7a9cbfe8[35];
    char s_22c19b64[24];
    char s_58de51be[14];
-   char s_cde2111a[14];
-   char s_aded1e43[33];
+   char s_cde2111a[17];
+   char s_aded1e43[36];
    char s_0b32f489[31];
-   char s_1c82054d[32];
+   char s_1c82054d[35];
    char s_cb11ce3d[40];
    char s_d458f013[30];
    char s_5aa6602e[62];
@@ -879,6 +889,9 @@ static const struct
    char s_56e1b335[15];
    char s_56e1b336[15];
    char s_313d15c0[7];
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   char s_392e7967[33];
+#endif
    char s_e9f0dd82[37];
    char s_b58b86df[20];
    char s_1b46171b[25];
@@ -905,7 +918,7 @@ static const struct
    char s_8bc79213[33];
    char s_574cdfa6[17];
    char s_574e2d44[17];
-   char s_63fbe677[14];
+   char s_63fbe677[17];
    char s_7019eccd[23];
    char s_54a56927[30];
    char s_625bf607[27];
@@ -925,8 +938,8 @@ static const struct
    char s_fc2d1328[33];
    char s_e5a6dde5[33];
    char s_c56f6b97[36];
-   char s_0d38382a[32];
-   char s_b2f8c11d[20];
+   char s_0d38382a[33];
+   char s_b2f8c11d[21];
    char s_db9eb3c7[20];
    char s_d4f2cc9b[33];
    char s_160873b5[36];
@@ -947,8 +960,8 @@ static const struct
    char s_8976cc55[26];
    char s_dd9a9026[22];
    char s_d6d350e0[29];
-   char s_bd250a0a[31];
-   char s_1540e1a2[31];
+   char s_bd250a0a[25];
+   char s_1540e1a2[25];
    char s_7bbc8e49[40];
    char s_75408168[29];
    char s_8c477d6f[30];
@@ -971,21 +984,21 @@ static const struct
    char s_803347cb[20];
    char s_6f8b74f8[17];
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
-   char s_6a09c0b1[47];
+   char s_6a09c0b1[50];
 #endif
-   char s_267cef24[44];
+   char s_267cef24[45];
    char s_727b11f4[19];
    char s_b6670eec[19];
    char s_21ec213c[47];
-   char s_030a629f[27];
-   char s_8bc5b398[34];
-   char s_0c353c96[34];
+   char s_030a629f[28];
+   char s_8bc5b398[35];
+   char s_0c353c96[35];
    char s_7997964b[17];
    char s_629528b9[38];
    char s_a67c80f1[28];
-   char s_b662d01f[20];
-   char s_f6cc615c[33];
-   char s_46d040e3[47];
+   char s_b662d01f[21];
+   char s_f6cc615c[34];
+   char s_46d040e3[48];
    char s_8dc6f512[25];
    char s_3dfb1b06[12];
    char s_c4a9bd3e[21];
@@ -1001,13 +1014,13 @@ static const struct
    char s_2be118c6[24];
    char s_9dd66391[17];
    char s_bb673df4[23];
-   char s_d73ce37f[56];
-   char s_3593d1fb[30];
+   char s_d73ce37f[57];
+   char s_3593d1fb[31];
    char s_4c8f0777[22];
    char s_800197ff[27];
    char s_93d13126[7];
-   char s_7785c81e[40];
-   char s_2b64b4ba[37];
+   char s_7785c81e[41];
+   char s_2b64b4ba[38];
    char s_2c3e5e41[7];
    char s_4c280c7b[20];
    char s_48da9f69[21];
@@ -1024,7 +1037,7 @@ static const struct
    char s_b8abf5ac[27];
    char s_b8b18b90[17];
    char s_efa8d516[46];
-   char s_d7c1d887[19];
+   char s_d7c1d887[14];
    char s_ac419de7[14];
    char s_d87f977f[33];
    char s_8c49943c[14];
@@ -1051,7 +1064,7 @@ static const struct
    char s_da16c634[21];
 #ifdef ANDROID
    char s_4c636851[23];
-   char s_8871e585[50];
+   char s_8871e585[51];
    char s_10996997[46];
    char s_a8f7398d[33];
    char s_16430f5d[57];
@@ -1085,6 +1098,7 @@ static const struct
    char s_bd07998f[18];
    char s_4e2f19db[23];
    char s_9e66791a[26];
+   char s_9b0b4807[31];
    char s_f3076af9[10];
    char s_3e958bb3[22];
    char s_3e981328[17];
@@ -1108,7 +1122,7 @@ static const struct
    char s_6107eb09[26];
    char s_e3d18a3d[20];
    char s_d15b342a[23];
-   char s_fdd6e708[26];
+   char s_fdd6e708[30];
 #ifdef HAVE_LAKKA
    char s_d3e11c2a[26];
 #endif
@@ -1125,6 +1139,7 @@ static const struct
    char s_dc362405[11];
    char s_e2f51ded[7];
    char s_d9685b01[14];
+   char s_88d4b1c5[40];
    char s_74b6dd31[7];
    char s_3e39918c[14];
    char s_96380b84[17];
@@ -1206,6 +1221,8 @@ static const struct
    char s_b6d8f464[17];
    char s_b6e150e1[7];
    char s_b6e22008[14];
+   char s_66994761[25];
+   char s_5f19b813[28];
    char s_55c53b48[13];
    char s_136eaaf4[33];
    char s_8d3a8b68[20];
@@ -1251,7 +1268,7 @@ static const struct
    char s_81589fd5[23];
    char s_26e9cde7[27];
    char s_b539ec6c[10];
-   char s_f89e1cbc[37];
+   char s_f89e1cbc[38];
    char s_26bef802[14];
    char s_9dfc61bc[40];
    char s_bd50c8e2[4];
@@ -1297,6 +1314,7 @@ static const struct
    char s_ac60056b[17];
    char s_54d6b95e[10];
    char s_774e2332[43];
+   char s_1c9e1ceb[40];
    char s_87064238[30];
    char s_2a273dd7[31];
    char s_5e5fc0ee[25];
@@ -1446,7 +1464,7 @@ static const struct
    char s_92e516dc[14];
    char s_3bc50248[17];
    char s_5621f902[40];
-   char s_2c9c9a5d[20];
+   char s_2c9c9a5d[21];
    char s_278d1ecc[20];
    char s_ba69b8b1[33];
    char s_7cfc693e[10];
@@ -1461,11 +1479,11 @@ static const struct
    char s_747a88a0[24];
    char s_6c78e4f7[30];
    char s_c48f08f7[44];
-   char s_7a69d62d[14];
+   char s_7a69d62d[28];
    char s_7ba664e0[32];
    char s_8a8db2b5[38];
    char s_76d26f12[39];
-   char s_d9d847b8[39];
+   char s_d9d847b8[49];
    char s_7a6a492f[27];
    char s_cf28bcf5[25];
    char s_d3e7cd81[17];
@@ -1491,32 +1509,31 @@ static const struct
    char s_a670da0a[29];
    char s_ee71e86e[20];
    char s_46f50d5b[21];
-   char s_d894f9b6[26];
+   char s_d894f9b6[14];
    char s_27b523c8[23];
    char s_164566fb[20];
-   char s_c6e67d8a[23];
-   char s_f0fb57ce[36];
-   char s_e2ff8b88[33];
-   char s_d5e9dd0a[13];
-   char s_e6e43c7d[39];
-   char s_c1ddd207[39];
-   char s_ded83500[40];
+   char s_c6e67d8a[24];
+   char s_f0fb57ce[37];
+   char s_e2ff8b88[34];
+   char s_e6e43c7d[40];
+   char s_c1ddd207[40];
+   char s_ded83500[41];
    char s_69bfecad[10];
    char s_69c06e41[8];
-   char s_7895cc5b[27];
-   char s_e46faa42[23];
-   char s_d654f042[23];
-   char s_568de57c[23];
-   char s_220af7db[36];
-   char s_4f4b99a5[36];
-   char s_2724d7b1[34];
-   char s_fa1dd6bb[34];
-   char s_b86b4820[36];
-   char s_2d10754a[36];
-   char s_153af9d2[34];
-   char s_8cf7b8bc[34];
-   char s_2b1792c1[36];
-   char s_7e1d6fcb[36];
+   char s_7895cc5b[28];
+   char s_e46faa42[24];
+   char s_d654f042[24];
+   char s_568de57c[24];
+   char s_220af7db[37];
+   char s_4f4b99a5[37];
+   char s_2724d7b1[35];
+   char s_fa1dd6bb[35];
+   char s_b86b4820[37];
+   char s_2d10754a[37];
+   char s_153af9d2[35];
+   char s_8cf7b8bc[35];
+   char s_2b1792c1[37];
+   char s_7e1d6fcb[37];
    char s_babe2132[31];
    char s_babfc9e6[34];
    char s_a0c2e468[37];
@@ -1592,11 +1609,11 @@ static const struct
    char s_bcc17320[44];
    char s_ce39f356[37];
    char s_a8618aba[41];
-   char s_5bbcf84b[8];
+   char s_5bbcf84b[11];
    char s_62c35c34[15];
    char s_9d544d44[47];
    char s_3dabafc0[18];
-   char s_aaccb3e6[14];
+   char s_aaccb3e6[12];
    char s_f51dc087[48];
    char s_f80f9c54[27];
    char s_20d15d46[45];
@@ -1711,6 +1728,7 @@ static const struct
    char s_6d08238d[7];
    char s_8076aea7[18];
    char s_a00583cf[21];
+   char s_e8a86d57[8];
    char s_725702e3[20];
    char s_30834c9e[11];
    char s_20e22740[50];
@@ -1778,22 +1796,23 @@ static const struct
 #ifdef HAVE_GAME_AI
    char s_1ff7947b[19];
 #endif
-   char s_ab4776a4[23];
+   char s_6e4aca84[30];
+   char s_ab4776a4[33];
    char s_ae4fb605[32];
    char s_a81b969f[33];
    char s_f0ba9657[19];
    char s_35dc82a3[22];
-   char s_f128ee26[35];
+   char s_f128ee26[36];
    char s_198913d1[46];
    char s_9a4eff21[37];
    char s_3b5c8db2[37];
-   char s_bbfba1e6[35];
+   char s_bbfba1e6[36];
    char s_5df4f448[30];
    char s_cb2c6b22[19];
    char s_4931fd42[23];
    char s_ffb12f4f[29];
    char s_5cfaa89a[29];
-   char s_a7cc047b[48];
+   char s_a7cc047b[49];
    char s_3f33ad82[14];
    char s_f5b2df8f[20];
    char s_d61df2ba[14];
@@ -1840,7 +1859,7 @@ static const struct
    char s_a90c6e87[28];
    char s_a90e173b[33];
    char s_a6b615f1[27];
-   char s_00873ba1[45];
+   char s_00873ba1[38];
    char s_a2e7d931[31];
    char s_a2e9ce82[28];
    char s_cb3862de[24];
@@ -1931,27 +1950,27 @@ static const struct
 #ifdef HAVE_LAKKA
    char s_ec2fae92[13];
 #endif
-   char s_8dec52be[51];
+   char s_8dec52be[52];
    char s_8fa632ab[17];
-   char s_7614d29f[44];
-   char s_827ceb62[35];
-   char s_b191aa47[38];
-   char s_71fe510f[34];
-   char s_7201eede[28];
-   char s_fe3e1d48[21];
-   char s_53b632e1[45];
-   char s_df3822f3[32];
-   char s_f246e141[27];
+   char s_7614d29f[45];
+   char s_827ceb62[36];
+   char s_b191aa47[39];
+   char s_71fe510f[35];
+   char s_7201eede[29];
+   char s_fe3e1d48[22];
+   char s_53b632e1[46];
+   char s_df3822f3[33];
+   char s_f246e141[28];
    char s_dff02a9f[34];
    char s_5b997f85[14];
    char s_87ee250e[27];
    char s_91e11405[37];
    char s_04681a15[30];
    char s_046a0f66[30];
-   char s_18fce787[28];
+   char s_18fce787[29];
    char s_6f02b5b0[27];
    char s_a11934f5[24];
-   char s_69b36417[13];
+   char s_69b36417[18];
    char s_fcac9b51[29];
    char s_3b1a2a90[22];
    char s_6aa6b870[27];
@@ -2060,10 +2079,10 @@ static const struct
    char s_b2d073c7[17];
    char s_1cbc2657[17];
 #endif
-   char s_e2ffc38b[58];
-   char s_9d7898f7[58];
-   char s_00ea07cc[51];
-   char s_3be90bd8[51];
+   char s_e2ffc38b[59];
+   char s_9d7898f7[59];
+   char s_00ea07cc[52];
+   char s_3be90bd8[52];
    char s_369df8fa[51];
    char s_467f06c1[7];
    char s_084af156[7];
@@ -2074,7 +2093,7 @@ static const struct
    char s_d7fc4c9c[23];
    char s_9247a1b5[16];
    char s_d21c686b[30];
-   char s_f465878a[18];
+   char s_f465878a[11];
    char s_3aa6b936[35];
    char s_a35a9e13[14];
    char s_8406d44c[7];
@@ -2183,7 +2202,7 @@ static const struct
    char s_48da4695[18];
    char s_2fa1d6ef[42];
    char s_9914967d[27];
-   char s_04f1138c[26];
+   char s_04f1138c[27];
    char s_91887598[15];
    char s_1b88da11[22];
    char s_a685766d[20];
@@ -2196,7 +2215,7 @@ static const struct
    char s_8fa79de5[28];
    char s_5eee10e5[37];
    char s_79a4338e[19];
-   char s_eb3c8b7f[26];
+   char s_eb3c8b7f[27];
    char s_6ae93e68[29];
    char s_7277e127[26];
    char s_a158a19e[31];
@@ -2267,12 +2286,14 @@ static const struct
    char s_cf6bc52a[27];
    char s_05c5a263[17];
    char s_ed22c5f1[24];
+   char s_32c41d0e[31];
    char s_ddc4f021[18];
    char s_ddc6b80f[18];
    char s_f5ab35c0[23];
    char s_3c70d08d[29];
    char s_6083fff7[17];
    char s_44e1c38f[24];
+   char s_8a600be0[37];
    char s_6665b7fc[63];
    char s_2e6ad26e[10];
    char s_43e9897c[27];
@@ -2282,6 +2303,7 @@ static const struct
    char s_020e2bc5[21];
    char s_59f183c8[17];
    char s_59f183c9[20];
+   char s_0187751a[21];
    char s_6b395e21[17];
    char s_00ab7f5e[30];
    char s_71747541[14];
@@ -2302,10 +2324,14 @@ static const struct
    char s_1edeb3df[32];
    char s_e7de97fc[17];
    char s_5c87e95b[13];
+   char s_fad361a0[34];
    char s_bb929824[26];
+   char s_fe2ec9bd[31];
+   char s_1e3a9360[30];
    char s_a1a7717d[24];
    char s_e6ca3876[30];
    char s_c757f528[23];
+   char s_6eca94f8[27];
    char s_edc59557[17];
    char s_1fba8831[24];
    char s_ff960910[14];
@@ -2348,6 +2374,7 @@ static const struct
    char s_0e2c0fca[29];
    char s_93ac5ec8[26];
    char s_6cdf4f07[31];
+   char s_a03f132e[47];
    char s_b3d1e989[17];
    char s_a023adce[10];
    char s_18089aa6[15];
@@ -2370,17 +2397,34 @@ static const struct
    char s_f57f6158[7];
    char s_a40653a7[23];
    char s_52e3d6ea[36];
+   char s_809c4e2a[22];
+   char s_df82c766[27];
    char s_988dcd3a[7];
    char s_0eea4a53[33];
+   char s_e6127d83[24];
+   char s_22e9f400[13];
+   char s_808a8fdc[13];
+   char s_5f628024[15];
+   char s_9b8340cb[31];
+   char s_f387bafb[14];
    char s_2c868ae4[7];
    char s_9c535394[7];
+   char s_6cb21eb6[30];
+   char s_1e161719[10];
+   char s_f2edeac2[10];
    char s_8fb9d92f[16];
    char s_fcdb4d6c[13];
    char s_34a16f69[17];
    char s_7706edf0[14];
    char s_0356de68[6];
    char s_0356de69[6];
+   char s_7f065006[7];
    char s_92c235ae[10];
+   char s_044d28f4[27];
+   char s_3c9642f8[25];
+   char s_4ad006ed[17];
+   char s_1e1813f8[24];
+   char s_85a13a6b[24];
    char s_03660a67[30];
    char s_9fd32b8d[28];
    char s_df1fb594[25];
@@ -2410,15 +2454,20 @@ static const struct
    char s_8bf6ccd4[41];
    char s_2cb6ab5c[26];
    char s_552163d9[40];
+   char s_c5055b7f[30];
    char s_ef3d53d8[23];
    char s_6dcc2f9f[24];
+   char s_fffc8ce1[21];
    char s_33fa76bc[44];
    char s_a65bab3e[8];
    char s_dfb2b7fa[8];
+   char s_7a23be94[14];
    char s_07483307[32];
    char s_166f5c6e[16];
    char s_33da1d6d[17];
    char s_33dae115[17];
+   char s_fa98dce0[10];
+   char s_2bf7c29f[21];
    char s_21d7a1f6[7];
    char s_d2fe3ed2[20];
    char s_1edf58ee[21];
@@ -2449,7 +2498,9 @@ static const struct
    char s_574badd6[36];
    char s_258060bf[43];
    char s_3bbc8b05[37];
+   char s_0a06ed6d[41];
    char s_e595f6df[37];
+   char s_2a5f7cd7[43];
    char s_f90edcc2[49];
    char s_ad14307a[13];
 #if defined(RARCH_MOBILE)
@@ -2475,12 +2526,16 @@ static const struct
 #endif
    char s_84c46931[24];
    char s_ebf10493[11];
+   char s_d2c13dc3[35];
    char s_d15bd14f[28];
    char s_79ea50ef[47];
    char s_a64b3a0b[18];
    char s_83e8dc72[18];
    char s_7cf985f0[28];
    char s_cfc4e36b[20];
+   char s_968f118c[18];
+   char s_26b7ebed[27];
+   char s_df4bbfb5[11];
    char s_a458159a[11];
    char s_ea2674d3[24];
    char s_ea2674d4[24];
@@ -2542,9 +2597,9 @@ static const struct
    char s_579b5e71[47];
    char s_0367a7dc[137];
    char s_4f75c71a[45];
-   char s_3e72b1fc[174];
+   char s_3e72b1fc[175];
    char s_911970c1[79];
-   char s_11ba95cf[196];
+   char s_11ba95cf[197];
    char s_28866934[82];
    char s_a61feb54[88];
    char s_820e384e[154];
@@ -2554,8 +2609,8 @@ static const struct
    char s_cee838cc[164];
    char s_31e55c92[48];
    char s_0fd668d7[177];
-   char s_657b9c76[69];
-   char s_703e1cd4[157];
+   char s_657b9c76[72];
+   char s_703e1cd4[158];
    char s_78309ded[63];
    char s_17385b20[66];
    char s_816633c1[196];
@@ -2596,6 +2651,7 @@ static const struct
    char s_f0838a35_1[194];
    char s_95821d83[44];
    char s_bdeebb68[44];
+   char s_84b03e36[177];
    char s_f9005edc[169];
    char s_6ade80dd[56];
    char s_ec7aa7a0[460];
@@ -2604,9 +2660,12 @@ static const struct
    char s_8c6b0fea[64];
    char s_5977d6d8[48];
    char s_f46c7b83_0[500];
-   char s_f46c7b83_1[310];
+   char s_f46c7b83_1[311];
    char s_cb67f2a4[60];
    char s_3c3598a9[47];
+   char s_3bac47bd[203];
+   char s_2c4ea7ed[47];
+   char s_90e7db40[226];
    char s_b07cd572_0[499];
    char s_b07cd572_1[109];
    char s_1b3f0b9a[453];
@@ -2620,7 +2679,7 @@ static const struct
    char s_a8d552a7[58];
    char s_6112ec7c[54];
    char s_f6adf4ee[54];
-   char s_9b87fbf9[133];
+   char s_9b87fbf9[134];
    char s_29a32557[65];
 #ifdef HAVE_LAKKA
    char s_2bab34b2[40];
@@ -2636,7 +2695,7 @@ static const struct
    char s_450ca36f[54];
    char s_1da14b17[57];
    char s_c7690859[54];
-   char s_5c9f8787[179];
+   char s_5c9f8787[180];
    char s_f441f728[58];
 #endif
    char s_3502008f[37];
@@ -2674,7 +2733,7 @@ static const struct
    char s_05186758[70];
    char s_6f85964e[50];
    char s_19918b34[86];
-   char s_6d185794[351];
+   char s_6d185794[352];
    char s_e7f367f5[86];
    char s_ac45efa3[182];
    char s_a175150b[118];
@@ -2692,11 +2751,11 @@ static const struct
    char s_e08d9e1a[117];
    char s_69ad6757[215];
    char s_2e28a155[51];
-   char s_40e095c6[81];
+   char s_40e095c6[71];
    char s_6fc5fb8e[60];
    char s_19b6373a[127];
    char s_f63531f4[79];
-   char s_f83d414f[86];
+   char s_f83d414f[87];
    char s_65e89a5b[56];
    char s_1757ee76[70];
    char s_11fd7702[105];
@@ -2706,7 +2765,7 @@ static const struct
    char s_7ad46c0d[71];
    char s_00f712c9[163];
    char s_555cd658[56];
-   char s_203e9e86[77];
+   char s_203e9e86[78];
    char s_29c35489[161];
    char s_2ae5d737[258];
    char s_2860949b[64];
@@ -2716,9 +2775,9 @@ static const struct
    char s_f496371e[51];
    char s_29a48680[56];
    char s_d0746a0f[62];
-   char s_12bc32b9[66];
-   char s_d20d86c6[59];
-   char s_13c7dae6[66];
+   char s_12bc32b9[69];
+   char s_d20d86c6[62];
+   char s_13c7dae6[69];
    char s_3ecc1739[52];
    char s_2cabe957[61];
    char s_e350bbbd[289];
@@ -2739,7 +2798,7 @@ static const struct
    char s_e9815ce0[42];
    char s_78b01731[36];
    char s_8cd0784d[87];
-   char s_0ce62f85[55];
+   char s_0ce62f85[43];
    char s_c005b3b5[146];
    char s_ef7ad96b[143];
    char s_993d7399[43];
@@ -2754,18 +2813,19 @@ static const struct
    char s_684b0cb1[31];
    char s_1d47af21[50];
    char s_6b3cfbe5[65];
+   char s_1fc320e7[155];
    char s_a64647a4[51];
    char s_67b81e63[173];
-   char s_d5475a6a[166];
+   char s_d5475a6a[167];
    char s_89c3a7db[44];
    char s_35f2309a[37];
    char s_a607c53c[46];
-   char s_35f24807[271];
+   char s_35f24807[272];
    char s_c8781974[126];
 #ifdef HAVE_MIST
    char s_c9c04b6d[70];
 #endif
-   char s_daa8dfca[37];
+   char s_daa8dfca[48];
    char s_d3bff7ab[220];
    char s_d4953ccc[70];
    char s_e00d4e7a[184];
@@ -2814,6 +2874,7 @@ static const struct
    char s_d11127dc[140];
    char s_7b51019e[54];
    char s_ebf9affa[96];
+   char s_f743a358[185];
    char s_50c3fdb9[73];
    char s_aa6534cc[40];
    char s_51d334ea[41];
@@ -2840,14 +2901,14 @@ static const struct
    char s_aa30afc7[57];
    char s_6775eaa0[52];
    char s_37f2ecc0[64];
-   char s_3ecf5d5d[111];
-   char s_60e61f17[114];
+   char s_3ecf5d5d[121];
+   char s_60e61f17[124];
    char s_368efbdf[41];
    char s_b462c6e5[66];
    char s_5bdf892a[51];
    char s_aa39aae6[70];
-   char s_aa771128_0[500];
-   char s_aa771128_1[75];
+   char s_aa771128_0[499];
+   char s_aa771128_1[78];
    char s_e531c55e[163];
    char s_deab66ee[142];
 #ifdef HAVE_GAME_AI
@@ -2855,10 +2916,10 @@ static const struct
    char s_328f4fd8[25];
    char s_328f4fd9[25];
 #endif
-   char s_6563cb1b[67];
-   char s_877a8cd5[67];
-   char s_6ff78e00[67];
-   char s_693db7da[236];
+   char s_6563cb1b[77];
+   char s_877a8cd5[77];
+   char s_6ff78e00[77];
+   char s_693db7da[246];
    char s_d43521db[79];
    char s_44040aad[112];
    char s_64d24441[63];
@@ -2875,11 +2936,16 @@ static const struct
    char s_976074ee[180];
    char s_2269a679[399];
    char s_5c8a1d63[141];
+   char s_56c3b5ab[162];
    char s_744c0f80[84];
+   char s_d69a22ce[161];
+   char s_71d0e309[200];
    char s_2aa39081[50];
+   char s_89e39933[140];
 #ifdef ANDROID
    char s_50f43cfa[312];
 #endif
+   char s_b65270d1[261];
    char s_27fda584[209];
    char s_e85b309d[101];
    char s_cd94bb16[238];
@@ -2902,12 +2968,16 @@ static const struct
    char s_475ff311[157];
    char s_2e4a5d12[55];
    char s_13005dc8[97];
-   char s_6da9b571[242];
+   char s_6da9b571[248];
    char s_c2827177[158];
-   char s_09f2837b[373];
+   char s_09f2837b[382];
+   char s_dac2c1eb[262];
    char s_512d7a8b[93];
-   char s_2c4c27eb[268];
-   char s_bb6fb70d[417];
+   char s_2c4c27eb[271];
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   char s_f07df655[135];
+#endif
+   char s_bb6fb70d[420];
    char s_85147d5c[86];
    char s_0b56ad4c[47];
    char s_c312b1ca[41];
@@ -2920,21 +2990,21 @@ static const struct
    char s_79381041[174];
    char s_5d310fd4[141];
    char s_5d325d72[141];
-   char s_23b87da5_0[498];
-   char s_23b87da5_1[22];
+   char s_23b87da5_0[500];
+   char s_23b87da5_1[41];
    char s_80d9d1fb[113];
    char s_1dc7d995[58];
    char s_24c62bf5[60];
    char s_ecbb9248[70];
    char s_603f8de7[61];
-   char s_a11a7d85[220];
+   char s_a11a7d85[223];
    char s_e25b6b30[197];
    char s_4b347c28[57];
    char s_1aa0e700[97];
    char s_44480960[71];
    char s_0cf12e84[239];
    char s_94c28c23[80];
-   char s_0832c8b3[74];
+   char s_0832c8b3[75];
    char s_109af481[44];
    char s_bcea0a06[37];
    char s_4263d137[107];
@@ -2943,8 +3013,8 @@ static const struct
    char s_07b5d4d6[68];
    char s_f12f9f93[64];
    char s_be33bd85[103];
-   char s_1cff5dd8[50];
-   char s_b8c82a8b[106];
+   char s_1cff5dd8[51];
+   char s_b8c82a8b[94];
    char s_30fd562a[50];
    char s_7cddce75[74];
    char s_8c424989[58];
@@ -2959,7 +3029,7 @@ static const struct
    char s_aa1ea714[138];
    char s_16ee5cf4[48];
    char s_a088b615[72];
-   char s_d9153542[71];
+   char s_d9153542[72];
    char s_8e48ec69[54];
    char s_cd43c108[90];
    char s_cd46e260[351];
@@ -2967,8 +3037,8 @@ static const struct
    char s_49336383[63];
    char s_e92351d4[112];
    char s_8e22cdce[57];
-   char s_86477a78[67];
-   char s_b67ffc50[67];
+   char s_86477a78[61];
+   char s_b67ffc50[61];
    char s_692d0c77[64];
    char s_3e62f1d6[84];
    char s_79b7fb9d[41];
@@ -2982,27 +3052,27 @@ static const struct
    char s_3180dcf5[55];
 #endif
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
-   char s_2c73f69f[73];
+   char s_2c73f69f[76];
 #endif
-   char s_13ed6d52[116];
+   char s_13ed6d52[117];
    char s_ad9b9762[137];
    char s_6db68bda[371];
    char s_623a09ea[144];
-   char s_ba59df8d[103];
-   char s_4b824ac6[160];
-   char s_c384b984[61];
+   char s_ba59df8d[105];
+   char s_4b824ac6[162];
+   char s_c384b984[62];
    char s_42ba06b9[214];
    char s_9db5ae27[120];
    char s_5dcbfddf[324];
-   char s_bc47004d[73];
-   char s_980b7c0a[91];
-   char s_cc27d9d1[128];
+   char s_bc47004d[74];
+   char s_980b7c0a[92];
+   char s_cc27d9d1[129];
 #if defined(ANDROID)
-   char s_8b6fbb71[163];
+   char s_8b6fbb71[165];
 #endif
    char s_9f1584c0[143];
    char s_791ba074[212];
-   char s_8dcc2dac[81];
+   char s_8dcc2dac[82];
    char s_cc3c2510[212];
    char s_d86bb549[172];
    char s_f139b159[57];
@@ -3014,10 +3084,11 @@ static const struct
    char s_3ca0fdf4[71];
    char s_5525e07f[44];
    char s_05723c62[156];
-   char s_c4ad61ad[143];
-   char s_ece34ee9[278];
-   char s_8b8a59ad[127];
-   char s_f426bf8c[80];
+   char s_c4ad61ad[144];
+   char s_ece34ee9[267];
+   char s_8b8a59ad[128];
+   char s_f426bf8c[68];
+   char s_cca3cf68[106];
    char s_8a9a6eda[63];
    char s_a1003f83[69];
    char s_91465929[156];
@@ -3036,7 +3107,7 @@ static const struct
    char s_d6d8d4be[93];
    char s_ff1242c9[45];
    char s_e86d2704[92];
-   char s_dda608b5[327];
+   char s_dda608b5[331];
    char s_bc08c395[274];
    char s_6f5a032a[54];
    char s_9530e802[96];
@@ -3056,7 +3127,7 @@ static const struct
    char s_493a2167[400];
 #ifdef ANDROID
    char s_354b4abf[237];
-   char s_3fc16273[400];
+   char s_3fc16273[389];
    char s_21594ec5[274];
    char s_d1b3c47b[268];
    char s_27919f0b[234];
@@ -3073,6 +3144,7 @@ static const struct
    char s_65b4575d[123];
    char s_dda6a015[157];
 #endif
+   char s_5d044397[178];
    char s_b5bb6ba7[149];
    char s_0e9b7c2d[126];
    char s_2447fa4c[76];
@@ -3086,6 +3158,7 @@ static const struct
    char s_eaa7274b[44];
    char s_10994fc9[116];
    char s_bde8a108[65];
+   char s_e02994b5[178];
 #ifdef HAVE_LAKKA_SWITCH
    char s_c4b1f676[50];
 #endif
@@ -3110,6 +3183,7 @@ static const struct
    char s_e29f9539[119];
    char s_824e2e0c[208];
    char s_c5a7263e[74];
+   char s_8eb8e1f3[183];
    char s_d9b9d57a[64];
    char s_858f09e9[169];
    char s_608f698e[127];
@@ -3138,16 +3212,23 @@ static const struct
    char s_b3c6310f[78];
    char s_b1305e15[60];
    char s_2b2a7762[88];
+   char s_b252f8c1[182];
    char s_091ac904[117];
 #ifdef _3DS
    char s_02c2854f[51];
 #endif
+   char s_07d8620f[186];
+   char s_283c2881[98];
    char s_193e1462[48];
    char s_6895dfd6[59];
    char s_788364f5[68];
-   char s_ff7d19fe[197];
+   char s_8435af60[94];
+   char s_ff7d19fe[198];
    char s_db495a9d[44];
+   char s_0a4c31f4[119];
+   char s_0a4dbbe7[85];
    char s_ddc672a7[60];
+   char s_6fe18880[204];
    char s_ccea261d[157];
    char s_f754a0d3[101];
    char s_4fe7b3d2[126];
@@ -3157,7 +3238,7 @@ static const struct
    char s_a67ad98a[94];
    char s_3b9207be[175];
    char s_823a7f9e[188];
-   char s_ad131006[154];
+   char s_ad131006[158];
    char s_039b790e[62];
    char s_e915aba1[34];
    char s_0bd86aec[50];
@@ -3173,8 +3254,8 @@ static const struct
    char s_d27e63b2[222];
    char s_2297ba83[328];
    char s_32728f95[84];
-   char s_c4eae01a[144];
-   char s_bb0852aa[238];
+   char s_c4eae01a[148];
+   char s_bb0852aa[245];
    char s_09cf66f0[66];
    char s_3f3b7c6a[115];
    char s_782ab67a[77];
@@ -3213,6 +3294,7 @@ static const struct
    char s_8f707459[48];
    char s_5aa622cc[213];
    char s_64bea160[239];
+   char s_2826de99[183];
    char s_97c62766[182];
    char s_6f458a85[120];
    char s_41702fdc[74];
@@ -3322,40 +3404,40 @@ static const struct
    char s_0f860e4a[71];
    char s_474dc3f6[77];
    char s_43927730[75];
-   char s_1a0d188b[80];
+   char s_1a0d188b[81];
    char s_14fd9cfa[67];
    char s_b32e0a9f[67];
    char s_aad983c7[104];
    char s_1e197ffb[179];
    char s_85aab1ad[57];
    char s_f28ded2f[74];
-   char s_5dc056f8[104];
+   char s_5dc056f8[106];
    char s_6b12dfdc[40];
    char s_3fb95f49[58];
-   char s_8fe476a4[53];
+   char s_8fe476a4[73];
    char s_333de576[43];
-   char s_8950b378[57];
-   char s_d9e33a3c[69];
-   char s_281dd836[66];
-   char s_a616c1f4[56];
-   char s_638533eb[197];
-   char s_cd6693b5[197];
-   char s_80174fae[217];
-   char s_4c1871ec[46];
-   char s_2fe54949[70];
-   char s_f4209df0[178];
-   char s_df00cbb0[76];
-   char s_66550b2a[56];
-   char s_27da6149[99];
-   char s_5efc8d53[99];
-   char s_c863f25f[199];
-   char s_b16d53a9[199];
-   char s_c3f409ce[266];
-   char s_c890b938[266];
-   char s_b67a1480[199];
-   char s_444735aa[199];
-   char s_36a0546f[266];
-   char s_199db3b9[266];
+   char s_8950b378[58];
+   char s_d9e33a3c[70];
+   char s_281dd836[67];
+   char s_a616c1f4[57];
+   char s_638533eb[200];
+   char s_cd6693b5[200];
+   char s_80174fae[219];
+   char s_4c1871ec[47];
+   char s_2fe54949[71];
+   char s_f4209df0[179];
+   char s_df00cbb0[77];
+   char s_66550b2a[57];
+   char s_27da6149[100];
+   char s_5efc8d53[100];
+   char s_c863f25f[202];
+   char s_b16d53a9[202];
+   char s_c3f409ce[267];
+   char s_c890b938[267];
+   char s_b67a1480[202];
+   char s_444735aa[202];
+   char s_36a0546f[267];
+   char s_199db3b9[267];
    char s_ffdc6de0[51];
    char s_ffde1694[47];
    char s_632d1a56[58];
@@ -3404,9 +3486,10 @@ static const struct
    char s_d86c49f4[154];
    char s_c84a34ce[163];
    char s_d4095cc4[153];
-   char s_49a0a568[126];
+   char s_49a0a568[119];
    char s_e75f4bb2[195];
    char s_00a68235[175];
+   char s_08cf8182[99];
    char s_e33b9334[107];
    char s_7ff41c9a[146];
    char s_061c8cb7[84];
@@ -3433,33 +3516,34 @@ static const struct
    char s_9b335d3e[36];
    char s_2b888c96[41];
    char s_66ac6d9a[39];
-   char s_3902b07b[91];
+   char s_3902b07b[101];
    char s_b72fefb4[87];
 #ifdef HAVE_GAME_AI
    char s_25c6fde9[39];
 #endif
+   char s_5bbb48b2[50];
    char s_08cb2bec[36];
-   char s_b116e012[43];
+   char s_b116e012[53];
    char s_be00a9b3[61];
    char s_b96a264d[85];
    char s_6d5b8dc5[44];
    char s_41654451[47];
-   char s_19e57914[57];
+   char s_19e57914[58];
    char s_49d3ca7f[105];
    char s_e459fd8f[96];
    char s_85678c20[96];
-   char s_389c9954[53];
+   char s_389c9954[54];
    char s_e95fc076[82];
    char s_d0fbd490[39];
    char s_c5d2f4b0[41];
    char s_7c5226bd[47];
    char s_d99ba008[49];
-   char s_3336d0a9[176];
+   char s_3336d0a9[178];
    char s_e072c830[37];
    char s_96f1fa3d[56];
    char s_8d6d6fa8[37];
    char s_43eca1b5[33];
-   char s_dd51dec4[54];
+   char s_dd51dec4[58];
    char s_00961284[150];
    char s_a5962f42[108];
    char s_0c7750cd[111];
@@ -3486,15 +3570,15 @@ static const struct
    char s_f662e7d3[74];
    char s_24b9a99f[37];
    char s_e391b0d2[162];
-   char s_b464a65a[124];
-   char s_c00d444e[105];
+   char s_b464a65a[125];
+   char s_c00d444e[106];
    char s_c05d1aac[266];
-   char s_caa797e4[54];
+   char s_caa797e4[48];
    char s_72d7857d[61];
    char s_1f084654[53];
-   char s_38daa2f5[100];
+   char s_38daa2f5[54];
    char s_3ca87244[57];
-   char s_01be7381[60];
+   char s_01be7381[47];
    char s_2b36bd4d[40];
    char s_5deae9b2[136];
    char s_c840d2cd[110];
@@ -3512,8 +3596,8 @@ static const struct
 #endif
    char s_5c75640f[50];
    char s_59bd45fa[183];
-   char s_05e0fc7e[121];
-   char s_d3921d65[104];
+   char s_05e0fc7e[122];
+   char s_d3921d65[105];
 #ifdef HAVE_LAKKA
 #ifdef HAVE_RETROFLAG
    char s_96c461f7[125];
@@ -3525,18 +3609,18 @@ static const struct
    char s_0a8d4a2c[58];
    char s_d4c47f59[123];
    char s_86d4b7cd[58];
-   char s_6fed6990[113];
-   char s_b775da75[162];
-   char s_5ae6337d[63];
-   char s_5ae9d14c[197];
-   char s_f207335a[154];
-   char s_9f7d37f6[162];
-   char s_7ede2061[40];
-   char s_98d47f8f[266];
+   char s_6fed6990[114];
+   char s_b775da75[164];
+   char s_5ae6337d[64];
+   char s_5ae9d14c[199];
+   char s_f207335a[155];
+   char s_9f7d37f6[163];
+   char s_7ede2061[82];
+   char s_98d47f8f[269];
    char s_c8200561[96];
-   char s_9385fbef[49];
+   char s_9385fbef[50];
    char s_efb7504d[68];
-   char s_6b4a7333[449];
+   char s_6b4a7333[450];
    char s_70d6077c[41];
    char s_31124733[158];
    char s_2d24a503[132];
@@ -3576,6 +3660,7 @@ static const struct
    char s_a55bf936[42];
    char s_c519f84d[36];
    char s_48aefa30[42];
+   char s_5d383a58[43];
    char s_dcf8bd8b[43];
    char s_bce9b94f[43];
    char s_d32f5a63[36];
@@ -3637,8 +3722,8 @@ static const struct
 #endif
    char s_f3bfa8b9[97];
    char s_5fe2cee5[73];
-   char s_29a692ba[103];
-   char s_4b99ff86[77];
+   char s_29a692ba[104];
+   char s_4b99ff86[78];
    char s_76ebe1a8[103];
 #ifdef HAVE_LAKKA
    char s_6124594a[59];
@@ -3671,8 +3756,9 @@ static const struct
    char s_e74a8da2[59];
    char s_889ada6f[76];
    char s_ffd591e0[44];
-   char s_a51ab538[37];
+   char s_a51ab538[58];
    char s_55d6cc44[53];
+   char s_5a8f7fb9[212];
    char s_f2963d2d[40];
    char s_4c592ae1[92];
    char s_52ac4fb9[121];
@@ -3687,8 +3773,8 @@ static const struct
    char s_bd82a701[436];
    char s_8bb367a2[115];
    char s_2beab583[38];
-   char s_a1c071eb[88];
-   char s_0d9ceefa[85];
+   char s_a1c071eb[89];
+   char s_0d9ceefa[86];
    char s_c4acbf9b[37];
    char s_6e9f0493[70];
    char s_78474a95[53];
@@ -3704,7 +3790,7 @@ static const struct
    char s_adc676fb[68];
    char s_c6e32f19[153];
 #ifdef _3DS
-   char s_d4fe834f[207];
+   char s_d4fe834f[211];
    char s_f64dfe3c[125];
 #endif
    char s_dcdfbf2c[243];
@@ -3744,10 +3830,12 @@ static const struct
    char s_a5c9a6e5[124];
    char s_c5e08911[398];
    char s_135d20b8[62];
+   char s_62e196a9[172];
    char s_17663212[215];
    char s_e4aa2e10[61];
    char s_b853a798[113];
    char s_d60aa85f[70];
+   char s_38a84d3c[137];
    char s_2d09f049[40];
    char s_e670cb8f[54];
    char s_e672937d[147];
@@ -3755,6 +3843,7 @@ static const struct
    char s_fc2d67bb[211];
    char s_43946ee5[71];
    char s_5492b73d[56];
+   char s_15cad80e[207];
    char s_01e5fbea[338];
    char s_0653bf6a_0[498];
    char s_0653bf6a_1[14];
@@ -3763,6 +3852,7 @@ static const struct
    char s_0d96ed73[47];
    char s_9f0fd076[130];
    char s_9f0fd077[133];
+   char s_caa9e588[133];
    char s_c315b54c_0[499];
    char s_c315b54c_1[31];
    char s_7a2050af[47];
@@ -3779,11 +3869,16 @@ static const struct
    char s_cfa51e8c_0[498];
    char s_cfa51e8c_1[84];
    char s_b62c2f7e[462];
+   char s_456fcbc9[137];
+   char s_ba8ff8ce[150];
    char s_82fab47a[41];
    char s_72e21512[326];
+   char s_9f6de46b[93];
+   char s_26e66ece[157];
    char s_66f2b57e[56];
    char s_a776daeb[89];
    char s_0c7641d6[142];
+   char s_b3e8e1a6[136];
    char s_c0f9a2df[97];
    char s_ed06873e[57];
    char s_e08b7fc8[94];
@@ -3802,6 +3897,7 @@ static const struct
    char s_1eebf4f8[131];
    char s_2f2ca2b6[131];
    char s_2c9be635[134];
+   char s_c8fb9e1c[165];
    char s_05ec12e6[105];
    char s_b5a603de[54];
    char s_d9c2db25[69];
@@ -3814,7 +3910,19 @@ static const struct
    char s_f4e4e921[333];
    char s_7968f59d[44];
    char s_58c80718[332];
+   char s_c86aa9d4[148];
+   char s_14ce7a81[212];
+   char s_c94003ba[177];
+   char s_e5fb73af[205];
+   char s_cefa5ff1[169];
+   char s_a16770f9[113];
+   char s_dc6f9d69[68];
+   char s_72964ee4[148];
+   char s_417085f4[45];
    char s_552c6b9c[83];
+   char s_ed350b62[178];
+   char s_012882e6[154];
+   char s_7311b899[119];
    char s_0eeecc15[65];
    char s_4112463b[86];
    char s_966f3282[86];
@@ -3844,8 +3952,13 @@ static const struct
    char s_3a4b246c[111];
    char s_2ceab671[113];
    char s_5b059407[170];
+   char s_d4b64f2d[189];
    char s_36033606[245];
+   char s_08a8684f[127];
    char s_1ce2592a[276];
+   char s_5d342d82[189];
+   char s_bd0312ce[77];
+   char s_3ba8b64d[59];
    char s_d62ed5dc_0[498];
    char s_d62ed5dc_1[70];
    char s_2e69508b[394];
@@ -3859,8 +3972,12 @@ static const struct
    char s_800838c4[416];
    char s_3547866d_0[500];
    char s_3547866d_1[174];
+   char s_d73ccef3[168];
+   char s_f7776b9b[166];
    char s_81163acd_0[498];
    char s_81163acd_1[34];
+   char s_7ebe0d52[47];
+   char s_ecc9b2c5[176];
    char s_c2314d30[265];
 #if defined(RARCH_MOBILE)
    char s_82c9e375[149];
@@ -3892,11 +4009,15 @@ static const struct
 #endif
    char s_3c13e61f[119];
    char s_d96182c1[38];
+   char s_6e4181b1[156];
    char s_d740017d[64];
    char s_675acf1d[349];
    char s_93bbb839[116];
    char s_4d0b4ce0[116];
    char s_f99a7d5e[221];
+   char s_e09a0ffa[70];
+   char s_e674831b[85];
+   char s_e51b2923[93];
    char s_f83a493c[121];
    char s_ac90aac1[124];
    char s_ac90aac2[124];
@@ -3921,11 +4042,11 @@ static const struct
 #ifdef _3DS
    char s_33e06527[28];
    char s_a69ccdc1[33];
-   char s_f099647c[26];
+   char s_f099647c[27];
    char s_f56f24f2[17];
    char s_0c6847bc[20];
    char s_3d02018d[13];
-   char s_5c75e18b[26];
+   char s_5c75e18b[27];
 #endif
    char s_007587a5[74];
    char s_52c66e88[20];
@@ -3949,9 +4070,9 @@ static const struct
    char s_67ac1ac9[64];
    char s_2a9c73f3[62];
    char s_49ef28fd[13];
-   char s_05e3f715[70];
-   char s_a9f7cc04[35];
-   char s_631c5635[60];
+   char s_05e3f715[71];
+   char s_a9f7cc04[36];
+   char s_631c5635[61];
    char s_6c868497[50];
    char s_ac3c4c54[24];
    char s_a7a47ea6[16];
@@ -3994,9 +4115,9 @@ static const struct
    char s_af4b70f4[49];
    char s_d9afe3b5[57];
    char s_312fd783[69];
-   char s_96df643a[121];
+   char s_96df643a[122];
    char s_150b4ebe[121];
-   char s_0d212ca9[119];
+   char s_0d212ca9[120];
    char s_be02ba0f[152];
    char s_059f98c0[84];
    char s_b077bb95[91];
@@ -4004,7 +4125,7 @@ static const struct
    char s_853088a2[107];
    char s_2e919cd0[106];
    char s_8244c736[126];
-   char s_1af7df08[118];
+   char s_1af7df08[119];
    char s_db1e4390[58];
    char s_27af84c0[123];
    char s_867e4ca5[17];
@@ -4032,11 +4153,12 @@ static const struct
    char s_ca731381[20];
    char s_6b6a247d[45];
    char s_6704b41f[57];
-   char s_a1aa860c[53];
-   char s_e15fc32e[66];
+   char s_a1aa860c[54];
+   char s_e15fc32e[67];
    char s_ac27a0f5[98];
    char s_b678a7e7[48];
    char s_69adb50b[53];
+   char s_82383be8[223];
    char s_adb65fc9[37];
    char s_c0b7091e[45];
    char s_fe3554da[87];
@@ -4047,11 +4169,11 @@ static const struct
    char s_a3940c93[19];
    char s_4b3a4173[45];
    char s_cd621c40[23];
-   char s_a65663f9[63];
-   char s_3290a333[63];
-   char s_42e027a9[25];
-   char s_6d1e6304[39];
-   char s_581bc3a1[66];
+   char s_a65663f9[73];
+   char s_3290a333[73];
+   char s_42e027a9[35];
+   char s_6d1e6304[49];
+   char s_581bc3a1[76];
    char s_04cf17ef[50];
    char s_628fcf0d[55];
    char s_b3f00b45[23];
@@ -4140,10 +4262,10 @@ static const struct
    char s_b69a6428[85];
    char s_720c9bdc[89];
    char s_973bf41d[22];
-   char s_07d69dad[52];
+   char s_07d69dad[62];
    char s_ed18242e[35];
    char s_4c709183[35];
-   char s_ccc5138e[52];
+   char s_ccc5138e[62];
    char s_6b27e52f[42];
    char s_adf53ee4[35];
    char s_1d1dd59f[18];
@@ -4160,7 +4282,7 @@ static const struct
    char s_ffb4111b[49];
    char s_a363d07a[43];
    char s_9e5bd759[22];
-   char s_59c24c04[43];
+   char s_59c24c04[44];
    char s_8d7296ed[26];
    char s_fc5e1d2c[40];
    char s_51b22327[50];
@@ -4168,7 +4290,7 @@ static const struct
    char s_dd3e560b[47];
    char s_805b6635[56];
    char s_2891880f[57];
-   char s_88a97252[34];
+   char s_88a97252[35];
    char s_bcf709c3[29];
    char s_5bd95c11[28];
    char s_ac935d4d[36];
@@ -4182,7 +4304,7 @@ static const struct
    char s_8451049b[41];
    char s_f7a5b540[27];
    char s_53a0a0f2[22];
-   char s_1ea66462[21];
+   char s_1ea66462[22];
    char s_cb85bda0[22];
    char s_21c31f5a[29];
    char s_55479240[41];
@@ -4194,8 +4316,8 @@ static const struct
    char s_e68913bc[25];
    char s_f878311b[22];
    char s_0c40dc73[28];
-   char s_08e69926[41];
-   char s_74c31635[34];
+   char s_08e69926[42];
+   char s_74c31635[35];
    char s_94ba5ea0[18];
    char s_7b7b7f6d[15];
    char s_89c4cc58[29];
@@ -4203,13 +4325,14 @@ static const struct
    char s_e9eb2822[67];
    char s_ed159cd6[14];
    char s_fa458d88[44];
+   char s_f2f8ca3f[193];
    char s_7ccec78e[36];
-   char s_308c47e4[28];
+   char s_308c47e4[29];
    char s_525bf430[24];
-   char s_73cc16ae[28];
+   char s_73cc16ae[29];
    char s_6c57fef6[38];
    char s_f9e55fc7[38];
-   char s_e533ddbb[38];
+   char s_e533ddbb[32];
    char s_b5ca089d[17];
    char s_f18caa49[10];
    char s_076faabe[31];
@@ -4226,6 +4349,8 @@ static const struct
    char s_265dbfa3[58];
    char s_b0e45a57[39];
    char s_543fcabd[14];
+   char s_a4487584[79];
+   char s_8b9891bf[62];
    char s_59212b5f[14];
    char s_f26b6cff[17];
    char s_58909bc7[14];
@@ -4254,6 +4379,7 @@ static const struct
    char s_1492e328[77];
    char s_51df877a[31];
    char s_0f44783d[17];
+   char s_ae6be748[111];
    char s_136098cd[20];
    char s_f482576f[31];
    char s_d2b9475b[91];
@@ -4290,10 +4416,10 @@ static const struct
    char s_03d08020[42];
    char s_e9fb0749[17];
    char s_7d2afbe2[31];
-   char s_55f9c8cd[38];
+   char s_55f9c8cd[39];
    char s_f7c1ff1a[37];
    char s_e01973d9[38];
-   char s_e8e6cf09[30];
+   char s_e8e6cf09[31];
    char s_9033e61a[40];
 #ifdef HAVE_LAKKA
    char s_7924d728[56];
@@ -4368,14 +4494,14 @@ static const struct
    char s_3589d4e0[37];
    char s_2dc9eea7[43];
    char s_844b23eb[27];
-   char s_992592e3[54];
-   char s_52d42c75[54];
+   char s_992592e3[55];
+   char s_52d42c75[55];
    char s_a181214b[46];
    char s_8ab54d62[95];
    char s_aa554847[19];
    char s_ac2c797c[25];
    char s_3fe94404[7];
-   char s_80528b14[56];
+   char s_80528b14[57];
    char s_eae21890[52];
    char s_1451fe0d[29];
    char s_7b63412e[29];
@@ -4396,13 +4522,13 @@ static const struct
    char s_8095226f[62];
    char s_e9681e93[82];
    char s_ca174246[23];
-   char s_5fb718e2[111];
+   char s_5fb718e2[112];
    char s_7475b408[103];
    char s_d4d1097f[56];
    char s_2f4652b2[76];
    char s_958a2152[74];
-   char s_7782b00d[99];
-   char s_e35f2d1c[86];
+   char s_7782b00d[100];
+   char s_e35f2d1c[87];
    char s_9bcb3d77[27];
    char s_c9d43668[54];
    char s_bc890b1b[44];
@@ -4418,7 +4544,7 @@ static const struct
    char s_ada3890a[17];
    char s_bc246801[31];
    char s_a4cc718b[34];
-   char s_73cbad2c[37];
+   char s_73cbad2c[38];
    char s_b8465da9[27];
    char s_28d65904[34];
    char s_26f0c974[35];
@@ -4441,35 +4567,36 @@ static const struct
    char s_5ac9f1fb[14];
    char s_d13f6ed2[65];
    char s_676d783e[51];
-   char s_c9e2427f[28];
+   char s_c9e2427f[29];
    char s_a15486f0[20];
    char s_604cc576[46];
    char s_f38897e5[38];
-   char s_7200d586[41];
+   char s_7200d586[42];
    char s_b076cae0[38];
    char s_f6783947[38];
    char s_670757eb[77];
    char s_ca65c51c[64];
    char s_b2199155[48];
-   char s_b62a855c[92];
+   char s_b62a855c[93];
    char s_f36c86cb[73];
    char s_bc83f4e4[98];
    char s_c6eae7b5[55];
    char s_594be7a3[20];
-   char s_d8a50a58[108];
+   char s_d8a50a58[109];
    char s_3112d333[100];
+   char s_3a74737d[108];
    char s_636e37aa[31];
    char s_1490e77d[73];
    char s_2f16f307[100];
    char s_6f3d7be7[117];
-   char s_424b76b8[96];
-   char s_ae27f3c7[83];
+   char s_424b76b8[97];
+   char s_ae27f3c7[84];
    char s_4ee7da1e[38];
    char s_a9201ac1[39];
    char s_cc502c99[39];
    char s_06066784[15];
    char s_61df6113[26];
-   char s_c49c2d33[17];
+   char s_c49c2d33[18];
    char s_0425885c[11];
    char s_8fd932f3[34];
    char s_489c92d7[21];
@@ -4501,7 +4628,7 @@ static const struct
    char s_914b3efd[42];
    char s_8f35069c[18];
    char s_6cc672f6[25];
-   char s_1a5c7ca6[20];
+   char s_1a5c7ca6[21];
    char s_1a5c880d[18];
    char s_7b23d9e6[25];
    char s_77943569[155];
@@ -4510,8 +4637,8 @@ static const struct
    char s_0110d0c7[23];
    char s_c6156015[26];
    char s_f04eaafb[40];
-   char s_0e625dbe[34];
-   char s_ca50dc6d[33];
+   char s_0e625dbe[35];
+   char s_ca50dc6d[34];
    char s_7675f215[28];
    char s_843b6a7b[57];
    char s_4d7ff150[21];
@@ -4530,11 +4657,32 @@ static const struct
    char s_ae2838e7[28];
    char s_f5c32889[25];
    char s_d085ad84[55];
+   char s_960be97b[79];
    char s_e0f3f7b7[130];
    char s_4f18c9d0[54];
    char s_4f3bb585[57];
    char s_5876788a[62];
    char s_b7248c5d[59];
+   char s_a3e7b13a[128];
+   char s_966a8865[90];
+   char s_057af376[101];
+   char s_364db138[97];
+   char s_8df5cec1[89];
+   char s_2cd32f5c[99];
+   char s_098459c5[67];
+   char s_35e09a43[53];
+   char s_8ea9b2de[138];
+   char s_a27fec29[115];
+   char s_cc487e5f[119];
+   char s_50a4f0bc[20];
+   char s_454e49ac[44];
+   char s_5f9cb68e[47];
+   char s_6457895f[34];
+   char s_5149ee37[61];
+   char s_29f1ac61[59];
+   char s_669c3803[25];
+   char s_70024a05[25];
+   char s_fea43dd2[115];
    char s_a7ae1b42[48];
 #ifdef HAVE_LAKKA
    char s_ebacf443[25];
@@ -4770,19 +4918,20 @@ static const struct
    "\353\220\230\354\247\200 \354\225\212\352\263\240 \353\251\224\353\211\264\353\245\274 \355\221"
    "\234\354\213\234\355\225\240 \354\210\230 \354\236\210\352\262\214 \355\225\251\353\213\210\353"
    "\213\244.",
-   "\355\230\204\354\236\254 \355\225\253\355\202\244\352\260\200 \355\202\244\353\263\264\353\223"
-   "\234\353\202\230 \354\241\260\354\235\264\354\212\244\355\213\261 \353\262\204\355\212\274 \353"
-   "\230\220\353\212\224 \354\241\260\354\235\264\354\212\244\355\213\261\354\227\220 \355\225\240"
-   "\353\213\271\353\220\234 \352\262\275\354\232\260 \354\235\264 \355\225\253\355\202\244\354\231"
-   "\200 \353\217\231\354\213\234\354\227\220 \353\210\204\353\245\264\354\247\200 \354\225\212\354"
-   "\234\274\353\251\264 \353\213\244\353\245\270 \353\252\250\353\223\240 \355\225\253\355\202\244"
-   "\353\212\224 \353\271\204\355\231\234\354\204\261 \353\220\251\353\213\210\353\213\244. \n\354"
-   "\235\264 \352\270\260\353\212\245\354\235\200 \355\202\244\353\263\264\353\223\234\354\235\230 "
-   "\353\214\200\353\266\200\353\266\204\354\235\230 \354\230\201\354\227\255\354\235\204 \354\260"
-   "\250\354\247\200\355\225\230\353\212\224 RETRO_KEYBOARD \352\265\254\355\230\204\354\213\234 "
-   "\354\234\240\354\232\251\355\225\230\353\251\260, \355\225\253\355\202\244\352\260\200 \354\202"
-   "\254\354\232\251\354\227\220 \353\260\251\355\225\264\353\220\230\353\212\224 \352\262\275\354"
-   "\232\260\354\227\220 \354\234\240\354\232\251\355\225\251\353\213\210\353\213\244.",
+   "\355\230\204\354\236\254 \353\213\250\354\266\225\355\202\244\352\260\200 \355\202\244\353\263"
+   "\264\353\223\234\353\202\230 \354\241\260\354\235\264\354\212\244\355\213\261 \353\262\204\355"
+   "\212\274 \353\230\220\353\212\224 \354\241\260\354\235\264\354\212\244\355\213\261\354\227\220 "
+   "\355\225\240\353\213\271\353\220\234 \352\262\275\354\232\260 \354\235\264 \353\213\250\354\266"
+   "\225\355\202\244\354\231\200 \353\217\231\354\213\234\354\227\220 \353\210\204\353\245\264\354"
+   "\247\200 \354\225\212\354\234\274\353\251\264 \353\213\244\353\245\270 \353\252\250\353\223\240 "
+   "\353\213\250\354\266\225\355\202\244\353\212\224 \353\271\204\355\231\234\354\204\261 \353\220"
+   "\251\353\213\210\353\213\244. \n\354\235\264 \352\270\260\353\212\245\354\235\200 \355\202\244"
+   "\353\263\264\353\223\234\354\235\230 \353\214\200\353\266\200\353\266\204\354\235\230 \354\230"
+   "\201\354\227\255\354\235\204 \354\260\250\354\247\200\355\225\230\353\212\224 RETRO_KEYBOARD "
+   "\352\265\254\355\230\204\354\213\234 \354\234\240\354\232\251\355\225\230\353\251\260, \353\213"
+   "\250\354\266\225\355\202\244\352\260\200 \354\202\254\354\232\251\354\227\220 \353\260\251\355"
+   "\225\264\353\220\230\353\212\224 \352\262\275\354\232\260\354\227\220 \354\234\240\354\232\251"
+   "\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\204 \353\271\250\353\246\254 \352\260\220\352\270\260 \355\225"
    "\240 \353\225\214 \354\202\254\354\232\251\353\220\240 \354\265\234\353\214\200 \354\213\244\355"
    "\226\211 \354\206\215\353\217\204 \353\260\260\354\234\250\354\236\205\353\213\210\353\213\244. "
@@ -4825,7 +4974,7 @@ static const struct
    "broadFileSystemAccess \352\266\214\355\225\234\354\235\204 \355\231\234\354\204\261\355\231\224"
    "\355\225\230\352\270\260 \354\234\204\355\225\264 Windows \352\266\214\355\225\234 \354\204\244"
    "\354\240\225\354\235\204 \354\227\275\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\214\214\354\235\274.",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\214\214\354\235\274.",
    "\354\235\274\353\260\230 \355\214\214\354\235\274\354\236\205\353\213\210\353\213\244.",
    "\353\215\260\354\235\264\355\204\260\353\262\240\354\235\264\354\212\244 \355\214\214\354\235"
    "\274.",
@@ -4920,10 +5069,10 @@ static const struct
    "\245\274 \354\240\204\355\230\200 \354\202\254\354\232\251\355\225\240 \355\225\204\354\232\224"
    "\352\260\200 \354\227\206\354\234\274\353\251\260, \354\275\224\354\226\264\353\263\204 \354\236"
    "\205\353\240\245 \353\263\200\352\262\275\354\235\204 \354\234\204\355\225\264\354\204\234\353"
-   "\212\224 \353\271\240\353\245\270",
-   " \353\251\224\353\211\264\354\235\230 '\354\273\250\355\212\270\353\241\244' \355\225\230\354"
-   "\234\204 \353\251\224\353\211\264\353\245\274 \353\214\200\354\213\240 \354\202\254\354\232\251"
-   "\355\225\264\354\225\274 \355\225\251\353\213\210\353\213\244.",
+   "\212\224 \352\262\214\354\236\204",
+   " \354\244\221 \353\251\224\353\211\264\354\235\230 '\354\273\250\355\212\270\353\241\244' \355"
+   "\225\230\354\234\204 \353\251\224\353\211\264\353\245\274 \353\214\200\354\213\240 \354\202\254"
+   "\354\232\251\355\225\264\354\225\274 \355\225\251\353\213\210\353\213\244.",
 #ifdef ANDROID
    "\353\247\214\354\235\274 RetroArch\352\260\200 \355\225\230\353\223\234\354\233\250\354\226\264 "
    "\355\202\244\353\263\264\353\223\234\353\245\274 \352\262\214\354\236\204\355\214\250\353\223"
@@ -5020,11 +5169,11 @@ static const struct
    "\210\353\237\254\354\230\254\353\225\214 \355\225\264\353\213\271 \354\275\224\354\226\264\353"
    "\245\274 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\240\355\203\235\353\220\234 \354\240\200\354\236\245 \354\271"
-   "\270\354\227\220\354\204\234 \354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354"
+   "\270\354\227\220\354\204\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354"
    "\235\274\354\235\204 \353\266\210\353\237\254\354\230\265\353\213\210\353\213\244. \354\260\270"
    "\352\263\240: \353\213\244\353\245\270 \353\262\204\354\240\204\354\235\230 \352\260\231\354\235"
    "\200 \354\275\224\354\226\264\354\227\220\354\204\234 \354\203\235\354\204\261\353\220\234 \354"
-   "\203\201\355\203\234\354\240\200\354\236\245\354\235\200 \354\230\254\353\260\224\353\245\264"
+   "\210\234\352\260\204 \354\240\200\354\236\245\354\235\200 \354\230\254\353\260\224\353\245\264"
    "\352\262\214 \354\236\221\353\217\231\355\225\230\354\247\200 \354\225\212\354\235\204 \354\210"
    "\230\353\217\204 \354\236\210\354\212\265\353\213\210\353\213\244.",
    "\353\252\250\353\260\224\354\235\274 \354\236\245\354\271\230\354\227\220\354\204\234, RetroArch"
@@ -5167,7 +5316,7 @@ static const struct
    "\354\240\234\352\260\200 \352\260\200\353\212\245\355\225\251\353\213\210\353\213\244.",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \354\244\221\352\260\204\354\227\220 \354\235"
    "\274\354\240\225 \352\260\204\352\262\251\354\234\274\353\241\234 \354\240\200\354\236\245\353"
-   "\220\230\354\226\264 \354\236\210\353\212\224 \354\203\201\355\203\234\354\240\200\354\236\245"
+   "\220\230\354\226\264 \354\236\210\353\212\224 \354\210\234\352\260\204 \354\240\200\354\236\245"
    "\354\235\204 \354\236\254\354\203\235 \354\244\221\354\227\220 \353\266\210\353\237\254\354\230"
    "\254 \354\247\200 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244. \353\214\200\353"
    "\266\200\353\266\204\354\235\230 \354\275\224\354\226\264\354\227\220\354\204\234 \355\231\234"
@@ -5177,13 +5326,13 @@ static const struct
    "\354\203\201 \354\246\235\354\203\201\354\235\204 \353\263\264\354\235\274 \354\210\230 \354\236"
    "\210\354\212\265\353\213\210\353\213\244.",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \353\205\271\355\231\224 \354\244\221\354\227"
-   "\220 \352\262\214\354\236\204\354\235\230 \354\203\201\355\203\234\354\240\200\354\236\245\354"
+   "\220 \352\262\214\354\236\204\354\235\230 \354\210\234\352\260\204 \354\240\200\354\236\245\354"
    "\235\204 \354\235\274\354\240\225 \352\260\204\352\262\251\354\234\274\353\241\234 \354\236\220"
    "\353\217\231 \354\213\244\355\226\211\355\225\251\353\213\210\353\213\244. \352\270\260\353\263"
    "\270\352\260\222\354\235\200 \353\271\204\355\231\234\354\204\261\354\235\264\353\251\260 \352"
    "\270\260\352\260\204\354\235\200 \354\264\210 \353\213\250\354\234\204\354\236\205\353\213\210"
    "\353\213\244. 0\354\234\274\353\241\234 \354\204\244\354\240\225\354\213\234 \354\236\220\353"
-   "\217\231 \354\203\201\355\203\234\354\240\200\354\236\245\354\235\264 \353\271\204\355\231\234"
+   "\217\231 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\264 \353\271\204\355\231\234"
    "\354\204\261 \353\220\251\353\213\210\353\213\244.",
    "\353\252\250\353\223\240 \354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274(*.srm)"
    "\354\235\204 \354\235\264 \355\217\264\353\215\224\354\227\220 \354\240\200\354\236\245\355\225"
@@ -5193,7 +5342,7 @@ static const struct
    "\205\353\240\271\354\244\204 \354\230\265\354\205\230\354\234\274\353\241\234 \353\215\256\354"
    "\226\264\354\224\214\354\233\214\354\247\210 \354\210\230 \354\236\210\354\212\265\353\213\210"
    "\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\236\220\353\217\231\354\234"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\236\220\353\217\231\354\234"
    "\274\353\241\234 \354\203\235\354\204\261\355\225\240 \354\235\274\354\240\225\355\225\234 \352"
    "\260\204\352\262\251\354\236\205\353\213\210\353\213\244. \353\213\250\354\234\204\353\212\224 "
    "\354\264\210\354\236\205\353\213\210\353\213\244. \353\260\260\355\204\260\353\246\254 \353\266"
@@ -5204,13 +5353,13 @@ static const struct
    "\231\251\354\235\204 \354\240\225\352\270\260\354\240\201\354\234\274\353\241\234 \353\263\264"
    "\354\241\264\355\225\230\353\212\224 \353\215\260 \354\234\240\354\232\251\355\225\251\353\213"
    "\210\353\213\244. \352\260\222\354\235\204 0\354\234\274\353\241\234 \354\204\244\354\240\225"
-   "\355\225\230\353\251\264 \354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\236"
+   "\355\225\230\353\251\264 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\236"
    "\220\353\217\231\354\234\274\353\241\234 \354\203\235\354\204\261\355\225\230\354\247\200 \354"
    "\225\212\354\212\265\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\240\355\203\235\353\220\234 \354\240\200\354\236\245 \354\271"
-   "\270\354\227\220 \354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354"
+   "\270\354\227\220 \354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354"
    "\235\204 \352\270\260\353\241\235\355\225\251\353\213\210\353\213\244. \354\260\270\352\263\240:"
-   " \354\203\201\355\203\234\354\240\200\354\236\245\354\235\200 \354\235\274\353\260\230\354\240"
+   " \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\200 \354\235\274\353\260\230\354\240"
    "\201\354\234\274\353\241\234 \354\275\224\354\226\264 \352\260\204\354\227\220 \354\203\201\355"
    "\230\270 \355\230\270\355\231\230\353\220\230\354\247\200 \354\225\212\354\234\274\353\251\260 "
    "\352\260\231\354\235\200 \354\275\224\354\226\264\354\235\230 \353\213\244\353\245\270 \353\262"
@@ -5410,7 +5559,7 @@ static const struct
    "\353\235\274\354\246\210\353\262\240\354\235\264 \355\214\214\354\235\264 0~3\354\227\220\354"
    "\204\234 \354\202\254\354\232\251\353\220\230\353\212\224 Videocore IV GPU\354\235\230 DispmanX "
    "API\353\245\274 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244. \354\230\244\353"
-   "\262\204\353\240\210\354\235\264\354\231\200 \354\205\260\354\235\264\353\215\224\353\245\274 "
+   "\262\204\353\240\210\354\235\264\352\263\274 \354\205\260\354\235\264\353\215\224\353\245\274 "
    "\354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213"
    "\244.",
    "DRM \353\271\204\353\224\224\354\230\244 \353\223\234\353\235\274\354\235\264\353\262\204\354"
@@ -5781,6 +5930,8 @@ static const struct
    "\352\262\214\354\236\204 \354\213\244\355\226\211 \354\213\234 \355\225\255\354\203\201 \354\275"
    "\224\354\226\264\353\245\274 \353\213\244\354\213\234 \353\266\210\353\237\254\354\230\264",
 #endif
+   "\354\225\210\353\223\234\353\241\234\354\235\264\353\223\234 \354\227\260\352\262\260 \353\201"
+   "\212\352\271\200 \353\214\200\354\235\221",
    "\354\225\261 \354\225\204\354\235\264\354\275\230",
    "\354\225\240\354\205\213",
    "ASIO \354\240\234\354\226\264\355\214\220 \354\227\264\352\270\260",
@@ -5803,6 +5954,8 @@ static const struct
    "\354\230\244\353\224\224\354\230\244 \355\225\204\355\204\260",
    "\354\230\244\353\224\224\354\230\244 \355\230\225\354\213\235 \355\230\221\354\203\201 (\355\236"
    "\214\355\212\270)",
+   "\354\213\244\354\210\230\355\230\225 (Float)",
+   "16\353\271\204\355\212\270 \354\240\225\354\210\230 (Int16)",
    "\355\227\244\353\223\234\355\217\260 \352\260\200\354\203\201 \354\204\234\353\235\274\354\232"
    "\264\353\223\234",
    "\354\230\244\353\224\224\354\230\244 \354\247\200\354\227\260 (ms)",
@@ -5822,6 +5975,8 @@ static const struct
    "\354\230\244\353\224\224\354\230\244 \354\266\234\353\240\245 \353\240\210\354\235\264\355\212"
    "\270 (Hz)",
    "\354\266\234\353\240\245",
+   "\354\230\244\353\224\224\354\230\244 \353\214\200\352\270\260\354\227\264 \354\247\247\352\262"
+   "\214",
    "\353\217\231\354\240\201 \354\230\244\353\224\224\354\230\244 \353\240\210\354\235\264\355\212"
    "\270 \354\240\234\354\226\264",
    "\354\230\244\353\224\224\354\230\244 \353\246\254\354\203\230\355\224\214\353\237\254 \353\223"
@@ -5841,6 +5996,9 @@ static const struct
    "\354\203\201\355\203\234: \354\236\254\354\203\235 \354\244\221 (\354\210\234\354\260\250)",
    "\354\203\201\355\203\234: \354\240\225\354\247\200\353\220\250",
    "\353\217\231\352\270\260\355\231\224",
+   "\354\230\244\353\224\224\354\230\244 \353\263\204\353\217\204 \354\212\244\353\240\210\353\223"
+   "\234 \354\262\230\353\246\254",
+   "\354\212\244\353\240\210\353\223\234",
    "\354\230\244\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \354\232\260\354\204"
    "\240\354\210\234\354\234\204 \354\203\201\355\226\245",
    "\354\206\215\353\217\204 \353\263\200\352\262\275 \354\213\234 \354\235\214\353\206\222\354\235"
@@ -5854,7 +6012,7 @@ static const struct
    "\264\353\247\201 \354\204\240\355\230\270",
    "WASAPI \352\263\265\354\234\240 \353\262\204\355\215\274 \352\270\270\354\235\264",
    "\354\236\220\353\217\231",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: SaveRAM \354\236\220"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: SaveRAM \354\236\220"
    "\353\217\231 \354\240\200\354\236\245 \352\260\204\352\262\251",
    "\354\232\260\354\204\240 \354\204\244\354\240\225 \355\214\214\354\235\274 \354\236\220\353\217"
    "\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\230\244\352\270\260",
@@ -5873,7 +6031,7 @@ static const struct
    "\355\202\244\353\263\264\353\223\234 \354\240\204\355\231\230",
    "\353\251\224\353\211\264 \354\240\204\355\231\230",
    "\353\260\260\355\204\260\353\246\254 \354\210\230\354\244\200 \355\221\234\354\213\234",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: \353\266\210\353\237"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: \353\266\210\353\237"
    "\254\354\230\254 \353\225\214 SaveRAM \353\215\256\354\226\264\354\223\260\354\247\200 \354\225"
    "\212\352\270\260",
    "\353\270\224\353\243\250\355\210\254\354\212\244",
@@ -6055,7 +6213,7 @@ static const struct
    "\353\217\231\352\270\260\355\231\224 \353\252\250\353\223\234",
    "\354\210\230\353\217\231",
    "\354\247\200\352\270\210 \353\217\231\352\270\260\355\231\224",
-   "\353\217\231\352\270\260\355\231\224: \354\240\200\354\236\245/\354\203\201\355\203\234\354\240"
+   "\353\217\231\352\270\260\355\231\224: \354\240\200\354\236\245/\354\210\234\352\260\204 \354\240"
    "\200\354\236\245",
    "\353\217\231\352\270\260\355\231\224: \354\213\234\354\212\244\355\205\234 \355\214\214\354\235"
    "\274",
@@ -6097,7 +6255,7 @@ static const struct
    "\245 (\354\275\224\354\226\264\353\263\204)",
    "\354\213\244\355\226\211\354\213\234\352\260\204 \353\241\234\352\267\270 \354\240\200\354\236"
    "\245 (\354\242\205\355\225\251)",
-   "\353\271\240\353\245\270 \353\251\224\353\211\264",
+   "\352\262\214\354\236\204 \354\244\221 \353\251\224\353\211\264",
    "'\352\262\214\354\236\204 \352\260\200\354\240\270\354\230\244\352\270\260' \355\221\234\354\213"
    "\234",
    "'\353\213\250\353\217\205 \354\213\244\355\226\211 \354\275\224\354\226\264' \355\221\234\354"
@@ -6111,8 +6269,7 @@ static const struct
    "'\354\247\200\354\227\260\354\213\234\352\260\204' \355\221\234\354\213\234",
    "'\354\235\214\354\225\205' \355\221\234\354\213\234",
    "'\353\204\267\355\224\214\353\240\210\354\235\264' \355\221\234\354\213\234",
-   "'\354\230\250\354\212\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264' \355\221\234\354\213\234",
+   "'\355\231\224\353\251\264 \353\262\204\355\212\274' \355\221\234\354\213\234",
    "'\352\262\214\354\236\204 \353\252\251\353\241\235' \355\221\234\354\213\234",
    "\352\262\214\354\236\204 \353\252\251\353\241\235 \355\203\255 \355\221\234\354\213\234",
    "'\353\222\244\353\241\234 \352\260\220\352\270\260' \355\221\234\354\213\234",
@@ -6130,6 +6287,7 @@ static const struct
    "\354\275\224\354\226\264 \354\202\255\354\240\234",
    "\353\260\261\354\227\205 \354\202\255\354\240\234",
    "\354\275\224\354\226\264 \354\235\264\353\246\204 \355\221\234\354\213\234",
+   "\355\216\214\354\233\250\354\226\264 \354\227\206\354\235\214 \354\225\214\353\246\274",
 #ifdef HAVE_GAME_AI
    "\352\262\214\354\236\204 AI",
 #endif
@@ -6153,7 +6311,7 @@ static const struct
    "\352\267\270\353\236\230\355\224\275 API \355\225\204\354\232\224",
    "\352\270\260\353\263\270 (\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260)",
-   "\354\275\224\354\226\264 \354\240\225\353\263\264 \354\203\201\355\203\234\354\240\200\354\236"
+   "\354\275\224\354\226\264 \354\240\225\353\263\264 \354\210\234\352\260\204 \354\240\200\354\236"
    "\245 \352\270\260\353\212\245 \354\227\254\353\266\200 \353\254\264\354\213\234",
    "\352\262\260\354\240\225\354\213\235 (\354\240\200\354\236\245/\353\266\210\353\237\254\354\230"
    "\244\352\270\260, \353\222\244\353\241\234 \352\260\220\352\270\260, \353\257\270\353\246\254 "
@@ -6161,7 +6319,7 @@ static const struct
    "\354\227\206\354\235\214",
    "\354\247\201\353\240\254 (\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260, \353\222\244\353\241\234 \352\260\220\352\270\260)",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\247\200\354\233\220",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\247\200\354\233\220",
    "\354\247\200\354\233\220 \355\231\225\354\236\245\354\236\220",
    "\354\213\234\354\212\244\355\205\234 \354\240\234\354\241\260\354\202\254",
    "\354\213\234\354\212\244\355\205\234 \354\235\264\353\246\204",
@@ -6173,14 +6331,16 @@ static const struct
 #ifdef HAVE_MIST
    "\354\275\224\354\226\264 \352\264\200\353\246\254",
 #endif
-   "\354\275\224\354\226\264 \354\230\265\354\205\230",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225",
    "\354\230\265\354\205\230 \353\224\224\354\212\244\355\201\254\354\227\220 \354\240\200\354\236"
    "\245",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \354\264\210\352\270\260\355\231\224",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \354\271\264\355\205\214\352\263\240\353\246"
-   "\254",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \354\264"
+   "\210\352\270\260\355\231\224",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \354\271"
+   "\264\355\205\214\352\263\240\353\246\254",
    "\355\231\234\354\204\261 \354\230\265\354\205\230 \355\214\214\354\235\274",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \352\264\200\353\246\254",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \352\264"
+   "\200\353\246\254",
    "\353\260\261\354\227\205 \353\263\265\354\233\220",
    "'\353\213\250\353\217\205 \354\213\244\355\226\211 \354\275\224\354\226\264' \353\251\224\353"
    "\211\264\354\227\220\354\204\234 \354\240\234\354\231\270",
@@ -6234,7 +6394,6 @@ static const struct
    "\354\265\234\352\263\240 \354\206\215\353\217\204",
    "\353\251\224\353\211\264 \352\260\200\353\262\204\353\204\210",
    "\354\265\234\354\240\200 \354\206\215\353\217\204",
-   "\354\212\244\353\240\210\353\223\234",
    "\354\203\210 \352\262\214\354\236\204 \353\252\251\353\241\235 \353\247\214\353\223\244\352\270"
    "\260",
    "\352\263\240\355\225\264\354\203\201\353\217\204 \353\251\224\353\211\264 \354\202\254\354\232"
@@ -6261,8 +6420,8 @@ static const struct
    "\240 \352\262\214\354\236\204 \353\252\251\353\241\235 \352\262\251\354\236\220 \353\213\271 "
    "\354\265\234\353\214\200 \355\221\234\354\213\234 \352\260\234\354\210\230",
    "\353\215\260\354\212\244\355\201\254\355\203\221 \353\251\224\353\211\264: \353\252\250\353\223"
-   "\240 \352\262\214\354\236\204 \353\252\251\353\241\235 \353\252\251\353\241\235 \353\213\271 "
-   "\354\265\234\353\214\200 \355\221\234\354\213\234 \352\260\234\354\210\230",
+   "\240 \352\262\214\354\236\204 \353\252\251\353\241\235 \353\213\271 \354\265\234\353\214\200 "
+   "\355\221\234\354\213\234 \352\260\234\354\210\230",
    "\353\215\260\354\212\244\355\201\254\355\203\221 \353\251\224\353\211\264 (\354\236\254\354\213"
    "\234\354\236\221 \355\225\204\354\232\224)",
    "\353\215\260\354\212\244\355\201\254\355\203\221 \353\251\224\353\211\264: \354\225\204\354\235"
@@ -6484,11 +6643,11 @@ static const struct
 #endif
    "\352\262\214\354\236\204 \354\230\265\354\205\230 \354\240\200\354\236\245",
    "\352\262\214\354\236\204 \354\230\265\354\205\230 \354\240\234\352\261\260",
-   "\352\262\214\354\236\204 \355\212\271\354\240\225 \354\275\224\354\226\264 \354\230\265\354\205"
-   "\230 \354\236\220\353\217\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\230\244\352"
-   "\270\260",
-   "\354\240\204\354\227\255 \354\275\224\354\226\264 \354\230\265\354\205\230 \355\214\214\354\235"
-   "\274 \354\202\254\354\232\251",
+   "\352\262\214\354\236\204 \355\212\271\354\240\225 \352\262\214\354\236\204\352\270\260 \354\204"
+   "\270\353\266\200 \354\204\244\354\240\225 \354\236\220\353\217\231\354\234\274\353\241\234 \353"
+   "\266\210\353\237\254\354\230\244\352\270\260",
+   "\354\240\204\354\227\255 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204"
+   "\244\354\240\225 \355\214\214\354\235\274 \354\202\254\354\232\251",
    "\354\235\264\353\257\270\354\247\200",
    "\354\235\214\354\225\205",
    "\353\271\204\353\224\224\354\230\244",
@@ -6511,16 +6670,24 @@ static const struct
    "\234 \354\241\260\354\244\200",
    "\353\252\250\353\223\240 \354\202\254\354\232\251\354\236\220\352\260\200 \353\251\224\353\211"
    "\264 \354\241\260\354\236\221",
+   "\354\225\204\353\202\240\353\241\234\352\267\270 \354\225\210\355\213\260 \353\215\260\353\223"
+   "\234\354\241\264",
    "\354\225\204\353\202\240\353\241\234\352\267\270 \353\215\260\353\223\234\354\241\264",
    "\354\242\214 \354\225\204\353\202\240\353\241\234\352\267\270 X- (\354\242\214)",
    "\354\242\214 \354\225\204\353\202\240\353\241\234\352\267\270 X+ (\354\232\260)",
    "\354\242\214 \354\225\204\353\202\240\353\241\234\352\267\270 Y- (up)",
    "\354\242\214 \354\225\204\353\202\240\353\241\234\352\267\270 Y+ (down)",
+   "\354\225\204\353\202\240\353\241\234\352\267\270 \353\260\224\352\271\245\354\252\275 \353\215"
+   "\260\353\223\234\354\241\264",
+   "\354\225\204\353\202\240\353\241\234\352\267\270 \353\260\230\354\235\221 \352\263\241\354\204"
+   "\240",
    "\354\232\260 \354\225\204\353\202\240\353\241\234\352\267\270 X- (\354\242\214)",
    "\354\232\260 \354\225\204\353\202\240\353\241\234\352\267\270 X+ (\354\232\260)",
    "\354\232\260 \354\225\204\353\202\240\353\241\234\352\267\270 Y- (\354\203\201)",
    "\354\232\260 \354\225\204\353\202\240\353\241\234\352\267\270 Y+ (\355\225\230)",
    "\354\225\204\353\202\240\353\241\234\352\267\270 \352\260\220\353\217\204",
+   "\354\225\204\353\202\240\353\241\234\352\267\270 \355\212\270\353\246\254\352\261\260 \353\215"
+   "\260\353\223\234\354\241\264",
 #ifdef ANDROID
    "\354\213\234\354\212\244\355\205\234 \355\202\244\353\263\264\353\223\234 \354\202\254\354\232"
    "\251",
@@ -6570,13 +6737,13 @@ static const struct
    "Wii U GameCube \354\226\264\353\214\221\355\204\260 \355\231\234\354\204\261\355\231\224",
    "\355\226\205\355\213\261 \355\224\274\353\223\234\353\260\261/\354\247\204\353\217\231",
    "\352\276\271 \353\210\204\353\245\264\352\270\260",
-   "\355\225\253\355\202\244 \354\204\244\354\240\225",
-   "\355\225\253\355\202\244 \354\247\200\354\227\260 \354\213\234\352\260\204 (\355\224\204\353\240"
-   "\210\354\236\204)",
+   "\353\213\250\354\266\225\355\202\244 \354\204\244\354\240\225",
+   "\353\213\250\354\266\225\355\202\244 \354\247\200\354\227\260 \354\213\234\352\260\204 (\355\224"
+   "\204\353\240\210\354\236\204)",
    "\353\213\250\354\266\225\355\202\244 \354\236\245\354\271\230 \354\234\240\355\230\225 \353\263"
    "\221\355\225\251",
-   "\355\224\214\353\240\210\354\235\264\354\226\264 1\354\235\264 \355\225\253\355\202\244 \354\202"
-   "\254\354\232\251",
+   "\355\224\214\353\240\210\354\235\264\354\226\264 1\354\235\264 \353\213\250\354\266\225\355\202"
+   "\244 \354\202\254\354\232\251",
    "\353\213\250\354\266\225\355\202\244 \355\231\234\354\204\261 \353\262\204\355\212\274 \355\203"
    "\255 \354\247\200\354\227\260 (ms)",
    "\355\202\244\353\263\264\353\223\234 \354\273\250\355\212\270\353\241\244\353\237\254 \353\247"
@@ -6604,6 +6771,10 @@ static const struct
    "X \353\262\204\355\212\274 (\354\203\201)",
    "Y \353\262\204\355\212\274 (\354\242\214)",
    "\355\202\244 %s",
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   "\353\260\261\352\267\270\353\235\274\354\232\264\353\223\234 \355\202\244\353\263\264\353\223"
+   "\234 \354\236\205\353\240\245",
+#endif
    "\355\202\244\353\263\264\353\223\234 \354\273\250\355\212\270\353\241\244\353\237\254 \353\247"
    "\265\355\225\221 \355\203\200\354\236\205",
    "\355\202\244\353\263\264\353\223\234 \354\235\270\353\215\261\354\212\244",
@@ -6637,7 +6808,7 @@ static const struct
    "\205\355\225\230\352\270\260",
    "\353\213\244\354\235\214 \353\224\224\354\212\244\355\201\254",
    "\354\235\264\354\240\204 \353\224\224\354\212\244\355\201\254",
-   "\355\225\253\355\202\244 \354\202\254\354\232\251",
+   "\353\213\250\354\266\225\355\202\244 \354\202\254\354\232\251",
    "\353\271\250\353\246\254 \352\260\220\352\270\260 (\355\231\200\353\223\234)",
    "\353\271\250\353\246\254 \352\260\220\352\270\260 (\354\274\234\352\270\260/\353\201\204\352\270"
    "\260)",
@@ -6670,9 +6841,9 @@ static const struct
    "\264 \354\261\204\355\214\205",
    "\353\213\244\354\235\214 \353\246\254\355\224\214\353\240\210\354\235\264 \354\262\264\355\201"
    "\254\355\217\254\354\235\270\355\212\270",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264 (\355\206"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274 (\355\206"
    "\240\352\270\200)",
-   "\353\213\244\354\235\214 \354\230\244\353\262\204\353\240\210\354\235\264",
+   "\353\213\244\354\235\214 \355\231\224\353\251\264 \353\262\204\355\212\274",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \354\236\254\354\203\235",
    "\354\204\240\354\240\234 \355\224\204\353\240\210\354\236\204 (\354\202\254\354\232\251/\355\225"
    "\264\354\240\234)",
@@ -6691,7 +6862,7 @@ static const struct
    "\234)",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \354\262\264\355\201\254\355\217\254\354\235"
    "\270\355\212\270 \354\240\200\354\236\245",
-   "\354\203\201\355\203\234 \354\240\200\354\236\245",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245",
    "\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245",
    "\354\205\260\354\235\264\353\215\224 (\355\231\200\353\223\234)",
    "\353\213\244\354\235\214 \354\205\260\354\235\264\353\215\224",
@@ -6700,10 +6871,8 @@ static const struct
    "\354\212\254\353\241\234\353\252\250\354\205\230 (\355\231\200\353\223\234)",
    "\354\212\254\353\241\234\353\252\250\354\205\230 (\354\274\234\352\270\260/\353\201\204\352\270"
    "\260)",
-   "\354\235\264\354\240\204 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240\200\354\236"
-   "\245 \354\271\270",
-   "\353\213\244\354\235\214 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240\200\354\236"
-   "\245 \354\271\270",
+   "\354\235\264\354\240\204 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271\270",
+   "\353\213\244\354\235\214 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271\270",
    "\352\270\260\354\210\240\354\240\201 \355\206\265\352\263\204 \355\221\234\354\213\234 (\354\274"
    "\234\352\270\260/\353\201\204\352\270\260)",
    "\354\212\244\355\212\270\353\246\254\353\260\215 (\354\213\234\354\236\221/\354\244\221\354\247"
@@ -6734,31 +6903,31 @@ static const struct
    "\353\247\210\354\232\260\354\212\244 \355\234\240\353\213\244\354\232\264",
    "\353\247\210\354\232\260\354\212\244 \355\234\240\354\227\205",
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
-   "Windows \355\225\253\355\202\244 \353\271\204\355\231\234\354\204\261\355\231\224 (\354\236\254"
-   "\354\213\234\354\236\221 \355\225\204\354\232\224)",
+   "Windows \353\213\250\354\266\225\355\202\244 \353\271\204\355\231\234\354\204\261\355\231\224 ("
+   "\354\236\254\354\213\234\354\236\221 \355\225\204\354\232\224)",
 #endif
    "\354\236\220\353\217\231 \355\201\254\352\270\260 \354\241\260\354\240\225 \355\202\244\353\263"
-   "\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264",
+   "\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274",
    "ABXY \352\262\271\354\271\250 \352\260\220\353\217\204",
    "ABXY \354\236\205\353\240\245 \353\260\251\354\213\235",
    "\354\225\204\353\202\240\353\241\234\352\267\270 \354\244\221\354\213\254\354\240\220 \354\236"
    "\254\354\240\225\354\235\230 \352\265\254\354\227\255 \353\262\224\354\234\204",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \354\236\220\353\217\231 \355\232\214\354\240"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \354\236\220\353\217\231 \355\232\214\354\240"
    "\204",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\201\254\352\270\260 \354\236\220\353\217"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\201\254\352\270\260 \354\236\220\353\217"
    "\231 \354\241\260\354\240\225",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\251\224\353\211\264 \353\222\244\354\227"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\251\224\353\211\264 \353\222\244\354\227"
    "\220 \355\221\234\354\213\234",
    "\354\240\221\354\264\211\353\251\264 \355\201\254\352\270\260",
    "\353\260\251\355\226\245 \355\214\250\353\223\234 \353\214\200\352\260\201\354\204\240 \353\260"
    "\251\355\226\245 \352\260\220\353\217\204",
    "\353\260\251\355\226\245 \355\214\250\353\223\234 \354\236\205\353\240\245 \353\260\251\354\213"
    "\235",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\221\234\354\213\234",
-   "\353\251\224\353\211\264\354\227\220\354\204\234 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264 \354\210\250\352\271\200",
-   "\354\273\250\355\212\270\353\241\244\353\237\254 \354\227\260\352\262\260 \354\213\234 \354\230"
-   "\244\353\262\204\353\240\210\354\235\264 \354\210\250\352\270\260\352\270\260",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\221\234\354\213\234",
+   "\353\251\224\353\211\264\354\227\220\354\204\234 \355\231\224\353\251\264 \353\262\204\355\212"
+   "\274 \354\210\250\352\271\200",
+   "\354\273\250\355\212\270\353\241\244\353\237\254 \354\227\260\352\262\260 \354\213\234 \355\231"
+   "\224\353\251\264 \353\262\204\355\212\274 \354\210\250\352\270\260\352\270\260",
    "\355\231\224\353\251\264 \353\260\226 \354\227\220\354\236\204 \355\227\210\354\232\251",
    "4\354\240\220 \354\236\205\353\240\245",
    "\353\235\274\354\235\264\355\212\270 \352\261\264 \355\217\254\355\212\270",
@@ -6777,19 +6946,19 @@ static const struct
    "\352\270\270\352\262\214 \353\210\214\353\237\254 \353\223\234\353\236\230\352\267\270",
    "\353\247\210\354\232\260\354\212\244 \354\206\215\353\217\204",
    "\354\212\244\354\231\200\354\235\264\355\224\204 \354\236\204\352\263\204\352\260\222",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\235\274\354\235\264\355\212\270 \352\261"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\235\274\354\235\264\355\212\270 \352\261"
    "\264, \353\247\210\354\232\260\354\212\244, \355\217\254\354\235\270\355\204\260 \354\202\254"
    "\354\232\251",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\227\220 \354\236\205\353\240\245 \355\221"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\227\220 \354\236\205\353\240\245 \355\221"
    "\234\354\213\234",
    "\353\254\274\353\246\254 (\354\273\250\355\212\270\353\241\244\353\237\254)",
    "\354\236\205\353\240\245\354\235\204 \355\221\234\354\213\234\355\225\240 \355\217\254\355\212"
    "\270",
    "\355\204\260\354\271\230",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\227\220 \353\247\210\354\232\260\354\212"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\227\220 \353\247\210\354\232\260\354\212"
    "\244 \354\273\244\354\204\234 \355\221\234\354\213\234",
-   "\355\204\260\354\271\230 \355\231\224\353\251\264\354\227\220 \354\230\244\353\262\204\353\240"
-   "\210\354\235\264 \355\221\234\354\213\234",
+   "\355\204\260\354\271\230 \355\231\224\353\251\264\354\227\220 \355\231\224\353\251\264 \353\262"
+   "\204\355\212\274 \355\221\234\354\213\234",
    "\353\210\204\353\246\204",
    "\354\273\250\355\212\270\353\241\244\353\237\254 \354\266\224\352\260\200",
    "%s (\355\224\214\353\240\210\354\235\264\354\226\264 %u)",
@@ -6811,7 +6980,7 @@ static const struct
    "\353\247\244\355\225\221\355\225\240 \355\217\254\355\212\270",
    "\354\236\205\353\240\245\354\204\244\354\240\225\354\235\204 \352\262\214\354\236\204\355\214"
    "\250\353\223\234\354\227\220 \353\224\260\353\235\274 \354\240\201\354\232\251",
-   "RetroPad \353\260\224\354\235\270\353\224\251",
+   "\353\262\204\355\212\274 \354\227\260\352\262\260",
    "\354\236\205\353\240\245 \355\232\214\354\240\204",
    "\354\236\220\353\217\231 (\355\231\224\353\251\264 \355\232\214\354\240\204\354\235\204 \353\224"
    "\260\353\246\204)",
@@ -6844,7 +7013,7 @@ static const struct
 #ifdef ANDROID
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \354\247\200\354\233\220",
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \354\202\254\354\232\251 \354\213"
-   "\234 \354\230\244\353\262\204\353\240\210\354\235\264 \354\210\250\352\270\260\352\270\260",
+   "\234 \355\231\224\353\251\264 \353\262\204\355\212\274 \354\210\250\352\270\260\352\270\260",
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \355\230\270\353\262\204\353\247"
    "\201\354\234\274\353\241\234 \354\273\244\354\204\234 \354\235\264\353\217\231",
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \354\225\225\353\240\245 \353\257"
@@ -6897,6 +7066,8 @@ static const struct
    "\354\273\250\355\212\270\353\241\244\353\237\254 \355\224\204\353\241\234\355\225\204",
    "\354\273\250\355\212\270\353\241\244\353\237\254 \353\223\234\353\235\274\354\235\264\353\262"
    "\204",
+   "\354\227\220\354\205\213\354\235\204 ZIP \355\214\214\354\235\274\353\241\234 \354\234\240\354"
+   "\247\200",
    "\355\202\244\353\263\264\353\223\234",
    "\354\236\245\354\271\230 VID/PID: %d/%d",
    "\355\202\244\353\263\264\353\223\234 %d: %s",
@@ -6923,8 +7094,8 @@ static const struct
    "\260",
    "\352\262\214\354\236\204 \353\266\210\353\237\254\354\230\244\352\270\260",
    "\353\224\224\354\212\244\355\201\254 \353\266\210\353\237\254\354\230\244\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
-   "\260",
+   "\354\240\200\354\236\245\355\225\234 \354\210\234\352\260\204 \353\266\210\353\237\254\354\230"
+   "\244\352\270\260",
 #ifdef HAVE_LAKKA
    "Wi-Fi \354\225\241\354\204\270\354\212\244 \355\217\254\354\235\270\355\212\270",
 #endif
@@ -6943,6 +7114,8 @@ static const struct
    "2 (\352\262\275\352\263\240)",
    "\353\251\224\354\235\270",
    "\353\251\224\354\235\270 \353\251\224\353\211\264",
+   "\353\251\224\354\235\270 \354\212\244\353\240\210\353\223\234 \354\232\260\354\204\240\354\210"
+   "\234\354\234\204 \353\206\222\354\235\264\352\270\260",
    "\352\264\200\353\246\254",
    "\352\270\260\353\263\270 \354\275\224\354\226\264",
    "<\354\247\200\354\240\225 \354\225\210 \355\225\250>",
@@ -7038,6 +7211,9 @@ static const struct
    "\354\210\230\354\240\225\355\225\234 \353\202\240\354\247\234",
    "\355\201\254\352\270\260",
    "\355\214\214\354\235\274 \354\242\205\353\245\230",
+   "\353\260\224\353\200\220 \354\204\244\354\240\225 \352\260\225\354\241\260 \354\203\211",
+   "\353\260\224\353\200\220 \354\204\244\354\240\225 \353\271\204\352\265\220 \352\270\260\354\244"
+   "\200",
    "\352\265\254\354\204\261\355\225\230\352\270\260",
    "\355\202\244\354\230\244\354\212\244\355\201\254 \353\252\250\353\223\234 \353\271\204\355\231"
    "\234\354\204\261\355\231\224",
@@ -7099,7 +7275,7 @@ static const struct
    "\353\257\270\353\246\254\353\263\264\352\270\260 \354\266\225\354\206\214 \353\260\251\353\262"
    "\225",
    "\355\210\254\353\252\205\353\217\204",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\233\204 \352\262\214\354\236\204 \354\235"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\233\204 \352\262\214\354\236\204 \354\235"
    "\264\354\226\264\355\225\230\352\270\260",
    "\355\201\254\352\270\260 \353\260\260\354\234\250",
    "\353\251\224\353\211\264 \355\231\224\353\251\264 \353\263\264\355\230\270\352\270\260 \354\225"
@@ -7162,6 +7338,8 @@ static const struct
    "\353\260\211\353\247\265\355\225\221",
    "\354\233\200\354\247\201\354\235\264\353\212\224 \353\257\270\353\246\254\353\263\264\352\270"
    "\260 \354\230\244\353\224\224\354\230\244 \354\236\254\354\203\235",
+   "\354\233\200\354\247\201\354\235\264\353\212\224 \353\257\270\353\246\254\353\263\264\352\270"
+   "\260 \354\212\244\353\240\210\353\223\234 \354\210\230",
    "\353\257\270\353\246\254\353\263\264\352\270\260 \355\231\225\353\214\200 \354\236\204\352\263"
    "\204\352\260\222",
    "\353\266\200\353\223\234\353\237\254\354\232\264 \355\225\234 \354\244\204 \355\205\215\354\212"
@@ -7375,7 +7553,7 @@ static const struct
    "\354\243\274\354\202\254\354\234\250 \354\225\214\353\246\274",
    "\354\236\205\353\240\245 \354\204\244\354\240\225\355\214\214\354\235\274 \353\266\210\353\237"
    "\254\354\230\244\352\270\260 \354\225\214\353\246\274",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\225\214\353\246\274",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\225\214\353\246\274",
    "\354\212\244\355\201\254\353\246\260\354\203\267 \354\225\214\353\246\274",
    "\354\212\244\355\201\254\353\246\260\354\203\267 \354\225\214\353\246\274 \354\247\200\354\206"
    "\215\354\213\234\352\260\204",
@@ -7396,15 +7574,16 @@ static const struct
    "\206\354\235\214",
    "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \353\270\224\353\243\250\355\210"
    "\254\354\212\244 \352\270\260\352\270\260 \354\227\206\354\235\214",
-   "\354\275\224\354\226\264 \354\227\206\354\235\214",
+   "\354\213\244\355\226\211 \354\244\221\354\235\270 \352\262\214\354\236\204 \354\227\206\354\235"
+   "\214",
    "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \354\275\224\354\226\264 \354\227"
    "\206\354\235\214.",
    "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \354\275\224\354\226\264 \353\260"
    "\261\354\227\205 \354\227\206\354\235\214",
    "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \354\275\224\354\226\264 \354\240"
    "\225\353\263\264 \354\227\206\354\235\214.",
-   "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \354\275\224\354\226\264 \354\230"
-   "\265\354\205\230 \354\227\206\354\235\214.",
+   "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \352\262\214\354\236\204\352\270"
+   "\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \354\227\206\354\235\214.",
    "\354\204\240\355\203\235\353\220\234 \353\224\224\354\212\244\355\201\254 \354\227\206\354\235"
    "\214",
    "\355\221\234\354\213\234\355\225\240 \355\225\255\353\252\251 \354\227\206\354\235\214.",
@@ -7441,49 +7620,47 @@ static const struct
    "\210\354\235\264",
    "\354\230\250\354\212\244\355\201\254\353\246\260 \354\225\214\353\246\274",
    "\354\225\214\353\246\274 \355\221\234\354\213\234 \354\204\244\354\240\225",
-   "\354\230\250\354\212\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274",
    "\353\271\204\353\224\224\354\230\244 \353\240\210\354\235\264\354\225\204\354\233\203",
    "\354\225\225\354\266\225\355\214\214\354\235\274 \355\203\220\354\203\211",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264 \353\266"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274",
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274 \353\266"
    "\210\355\210\254\353\252\205\353\217\204",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264 \355\224"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274 \355\224"
    "\204\353\246\254\354\205\213",
-   "\354\230\244\353\262\204\353\240\210\354\235\264",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \355\231\224\353\251"
-   "\264\353\271\204 \354\241\260\354\240\225",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \355\231\224\353\251"
-   "\264\353\271\204 \354\241\260\354\240\225",
-   "\354\204\240\355\230\270 \354\230\244\353\262\204\353\240\210\354\235\264 \354\236\220\353\217"
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \355\231\224\353"
+   "\251\264\353\271\204 \354\241\260\354\240\225",
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \355\231\224\353"
+   "\251\264\353\271\204 \354\241\260\354\240\225",
+   "\354\204\240\355\230\270 \355\231\224\353\251\264 \353\262\204\355\212\274 \354\236\220\353\217"
    "\231 \353\266\210\353\237\254\354\230\244\352\270\260",
    "\354\240\221\354\264\211\353\251\264",
    "\353\221\230 \353\213\244",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\235\274\354\235\264\355\212\270 \352\261"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\235\274\354\235\264\355\212\270 \352\261"
    "\264",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\247\210\354\232\260\354\212\244",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\210\254\353\252\205\353\217\204",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\224\204\353\246\254\354\205\213",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \355\201\254\352\270"
-   "\260 \354\241\260\354\240\210",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \355\201\254\352\270"
-   "\260 \354\241\260\354\240\210",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 X \354\230\244\355"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\247\210\354\232\260\354\212\244",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\210\254\353\252\205\353\217\204",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\224\204\353\246\254\354\205\213",
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \355\201\254\352"
+   "\270\260 \354\241\260\354\240\210",
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \355\201\254\352"
+   "\270\260 \354\241\260\354\240\210",
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 X \354\230\244\355"
    "\224\204\354\205\213",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 X \354\230\244\355"
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 X \354\230\244\355"
    "\224\204\354\205\213",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \352\260\200\353\241"
-   "\234 \353\266\204\355\225\240",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \352\260\200\353\241"
-   "\234 \353\266\204\355\225\240",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 Y \354\230\244\355"
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \352\260\200\353"
+   "\241\234 \353\266\204\355\225\240",
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \352\260\200\353"
+   "\241\234 \353\266\204\355\225\240",
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 Y \354\230\244\355"
    "\224\204\354\205\213",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 Y \354\230\244\355"
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 Y \354\230\244\355"
    "\224\204\354\205\213",
-   "(\352\260\200\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \354\204\270\353\241"
-   "\234 \353\266\204\355\225\240",
-   "(\354\204\270\353\241\234) \354\230\244\353\262\204\353\240\210\354\235\264 \354\204\270\353\241"
-   "\234 \353\266\204\355\225\240",
+   "(\352\260\200\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \354\204\270\353"
+   "\241\234 \353\266\204\355\225\240",
+   "(\354\204\270\353\241\234) \355\231\224\353\251\264 \353\262\204\355\212\274 \354\204\270\353"
+   "\241\234 \353\266\204\355\225\240",
    "\354\232\260\354\204\240 \354\204\244\354\240\225 \355\214\214\354\235\274 \355\231\234\354\204"
    "\261\355\231\224",
    "\354\232\260\354\204\240 \354\204\244\354\240\225 \355\214\214\354\235\274 \353\266\210\353\237"
@@ -7591,12 +7768,12 @@ static const struct
    "\250 \353\263\264\354\235\264\352\270\260",
    "\352\262\214\354\236\204 \353\252\251\353\241\235 \354\225\214\355\214\214\353\262\263 \354\210"
    "\234\354\204\234\353\241\234 \354\240\225\353\240\254",
-   "\354\275\224\354\226\264:",
+   "\352\262\214\354\236\204\352\270\260:",
    "\354\265\234\352\267\274 \354\213\244\355\226\211:",
    "'\354\265\234\352\267\274 \354\213\244\355\226\211' \353\202\240\354\247\234 \353\260\217 \354"
    "\213\234\352\260\204 \355\221\234\354\213\234\355\230\225\354\213\235",
    "\355\224\214\353\240\210\354\235\264 \355\232\237\354\210\230:",
-   "\354\213\244\355\226\211\354\213\234\352\260\204:",
+   "\355\225\234 \354\213\234\352\260\204:",
    "\352\262\214\354\236\204 \353\252\251\353\241\235 \355\225\230\354\234\204 \354\213\244\355\226"
    "\211\354\213\234\352\260\204 \353\235\274\353\262\250 \355\230\225\354\213\235",
    "\353\213\244\353\245\270 \354\247\200\354\227\255\354\235\230 \354\215\270\353\204\244\354\235"
@@ -7766,6 +7943,7 @@ static const struct
    "\354\240\234\353\252\251",
    "\354\203\210 \352\262\214\354\236\204 \353\252\251\353\241\235",
    "\352\262\214\354\236\204 \353\252\251\353\241\235 \355\225\255\353\252\251",
+   "\354\275\224\354\226\264:",
    "\353\215\260\354\235\264\355\204\260\353\262\240\354\235\264\354\212\244:",
    "\355\231\225\354\236\245\354\236\220:",
    "(\354\212\244\355\216\230\354\235\264\354\212\244\353\241\234 \352\265\254\353\266\204; \352\270"
@@ -7877,14 +8055,17 @@ static const struct
 #ifdef HAVE_GAME_AI
    "'\352\262\214\354\236\204 AI' \355\221\234\354\213\234",
 #endif
-   "'\354\275\224\354\226\264 \354\230\265\354\205\230' \355\221\234\354\213\234",
+   "'\352\262\214\354\236\204 \355\231\224\353\251\264 \353\260\260\354\271\230' \355\221\234\354"
+   "\213\234",
+   "'\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225' \355"
+   "\221\234\354\213\234",
    "'\353\246\254\355\224\214\353\240\210\354\235\264 \354\273\250\355\212\270\353\241\244' \355\221"
    "\234\354\213\234",
    "'\354\275\224\354\226\264 \354\227\260\352\262\260 \354\264\210\352\270\260\355\231\224' \355"
    "\221\234\354\213\234",
    "'\354\264\210\352\270\260\355\231\224' \355\221\234\354\213\234",
    "'\354\235\264\354\226\264\355\225\230\352\270\260' \355\221\234\354\213\234",
-   "'\354\203\201\355\203\234\354\240\200\354\236\245' \355\225\230\354\234\204\353\251\224\353\211"
+   "'\354\210\234\352\260\204 \354\240\200\354\236\245' \355\225\230\354\234\204\353\251\224\353\211"
    "\264 \355\221\234\354\213\234",
    "'\352\262\214\354\236\204 \355\217\264\353\215\224 \354\236\254\354\240\225\354\235\230 \354\240"
    "\200\354\236\245\355\225\230\352\270\260' \355\221\234\354\213\234",
@@ -7892,7 +8073,7 @@ static const struct
    "\245' \355\221\234\354\213\234",
    "'\352\262\214\354\236\204 \354\232\260\354\204\240 \354\204\244\354\240\225 \354\240\200\354\236"
    "\245' \355\221\234\354\213\234",
-   "'\354\203\201\355\203\234\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
+   "'\354\210\234\352\260\204 \354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260' \355\221\234\354\213\234",
    "'\354\275\224\354\226\264 \354\227\260\352\262\260 \354\204\244\354\240\225' \355\221\234\354"
    "\213\234",
@@ -7902,7 +8083,7 @@ static const struct
    "\234",
    "'\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245' \355\221\234\354\213"
    "\234",
-   "'\354\203\201\355\203\234\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
+   "'\354\210\234\352\260\204 \354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260 \353\220\230\353\217\214\353\246\254\352\270\260' \355\221\234\354\213\234",
    "\353\205\271\355\231\224 \354\213\234\354\236\221",
    "\354\212\244\355\212\270\353\246\254\353\260\215 \354\213\234\354\236\221",
@@ -7957,8 +8138,8 @@ static const struct
    "\254\354\230\244\352\270\260",
    "\354\236\205\353\240\245\354\204\244\354\240\225 \355\214\214\354\235\274 \352\264\200\353\246"
    "\254",
-   "\352\262\214\354\236\204 \352\262\214\354\236\204 \355\217\264\353\215\224 \353\246\254\353\247"
-   "\244\355\225\221 \355\214\214\354\235\274 \354\240\234\352\261\260",
+   "\352\262\214\354\236\204 \355\217\264\353\215\224 \353\246\254\353\247\244\355\225\221 \355\214"
+   "\214\354\235\274 \354\240\234\352\261\260",
    "\354\275\224\354\226\264 \353\246\254\353\247\244\355\225\221 \355\214\214\354\235\274 \354\240"
    "\234\352\261\260",
    "\352\262\214\354\236\204 \353\246\254\353\247\265 \355\214\214\354\235\274 \354\240\234\352\261"
@@ -8076,25 +8257,25 @@ static const struct
 #ifdef HAVE_LAKKA
    "SAMBA \354\202\254\354\232\251",
 #endif
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: \352\262\214\354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: \352\262\214\354\236"
    "\204 \355\217\264\353\215\224\354\227\220 \354\240\200\354\236\245\355\225\230\352\270\260",
    "\354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \352\262\214\354\236\204 \355\217\264\353\215"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \352\262\214\354\236\204 \355\217\264\353\215"
    "\224\354\227\220 \354\240\200\354\236\245\355\225\230\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\236\220\353\217\231 \354\240\200\354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\236\220\353\217\231 \354\240\200\354\236"
    "\245 \352\260\204\352\262\251",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\235\270\353\215\261\354\212\244 \354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\235\270\353\215\261\354\212\244 \354\236"
    "\220\353\217\231 \354\246\235\352\260\200",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\236\220\353\217\231 \353\266\210\353\237"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\236\220\353\217\231 \353\266\210\353\237"
    "\254\354\230\244\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\236\220\353\217\231 \354\240\200\354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\236\220\353\217\231 \354\240\200\354\236"
    "\245",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\225\225\354\266\225",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\235\270\353\215\261\354\212\244 \354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\225\225\354\266\225",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\235\270\353\215\261\354\212\244 \354\236"
    "\220\353\217\231 \354\246\235\352\260\200 \354\203\201\355\225\234",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\240\200\354\236\245 \354\271\270 \352\260"
-   "\234\354\210\230",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \353\257\270\353\246\254\353\263\264\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\240\200\354\236\245 \354\271\270 \352"
+   "\260\234\354\210\230",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \353\257\270\353\246\254\353\263\264\352\270"
    "\260",
    "\353\213\244\353\245\270 \354\235\264\353\246\204\354\234\274\353\241\234 \352\265\254\354\204"
    "\261 \354\240\200\354\236\245",
@@ -8107,12 +8288,12 @@ static const struct
    "\230\352\270\260",
    "\352\262\214\354\236\204 \354\236\254\354\240\225\354\235\230 \354\240\200\354\236\245\355\225"
    "\230\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: \354\225\225\354\266"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: \354\225\225\354\266"
    "\225",
    "\353\251\224\354\235\270 \352\265\254\354\204\261 \354\240\200\354\236\245\355\225\230\352\270"
    "\260",
    "\354\203\210 \352\265\254\354\204\261 \354\240\200\354\236\245\355\225\230\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245",
+   "\354\235\264 \354\210\234\352\260\204 \354\240\200\354\236\245",
    "\355\231\225\354\235\270\355\225\240 \353\215\260\354\235\264\355\204\260\353\262\240\354\235"
    "\264\354\212\244",
    "<\354\236\220\353\217\231/\354\225\204\353\254\264\353\215\260\353\202\230>",
@@ -8236,15 +8417,15 @@ static const struct
    "SMB \354\202\254\354\232\251\354\236\220\353\252\205",
    "SMB \354\233\214\355\201\254\352\267\270\353\243\271",
 #endif
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: \352\262\214\354\236"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: \352\262\214\354\236"
    "\204 \355\217\264\353\215\224\353\263\204\353\241\234 \355\217\264\353\215\224\354\227\220 \354"
    "\240\225\353\240\254",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274: \354\275\224\354\226"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274: \354\275\224\354\226"
    "\264 \354\235\264\353\246\204\353\263\204\353\241\234 \355\217\264\353\215\224\354\227\220 \354"
    "\240\225\353\240\254",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \352\262\214\354\236\204 \355\217\264\353\215"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \352\262\214\354\236\204 \355\217\264\353\215"
    "\224\353\263\204\353\241\234 \355\217\264\353\215\224\354\227\220 \354\240\225\353\240\254",
-   "\354\203\201\355\203\234\354\240\200\354\236\245: \354\275\224\354\226\264 \354\235\264\353\246"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245: \354\275\224\354\226\264 \354\235\264\353\246"
    "\204\353\263\204\353\241\234 \355\217\264\353\215\224\354\227\220 \354\240\225\353\240\254",
    "\354\212\244\355\201\254\353\246\260\354\203\267: \352\262\214\354\236\204 \355\217\264\353\215"
    "\224\353\263\204\353\241\234 \355\217\264\353\215\224\354\227\220 \354\240\225\353\240\254",
@@ -8258,7 +8439,7 @@ static const struct
    "\354\213\234\354\236\221 + \354\204\240\355\203\235",
    "\353\271\204\353\224\224\354\230\244 \355\224\204\353\241\234\354\204\270\354\204\234 \354\213"
    "\244\355\226\211",
-   "\354\240\200\354\236\245 \354\240\200\354\236\245 \354\271\270",
+   "\354\240\200\354\236\245 \354\271\270",
    "\353\251\224\353\211\264 \355\221\234\354\213\234 \354\244\221 \355\206\265\352\263\204 \354\210"
    "\250\352\270\260\352\270\260",
    "\355\206\265\352\263\204 \355\221\234\354\213\234",
@@ -8386,7 +8567,7 @@ static const struct
    "\230 \354\227\206\354\212\265\353\213\210\353\213\244.",
    "\354\203\201\355\203\234 \353\266\210\353\237\254\354\230\244\352\270\260 \354\267\250\354\206"
    "\214",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\352\270"
    "\260",
    "\354\225\214 \354\210\230 \354\227\206\354\235\214",
    "\354\225\214 \354\210\230 \354\227\206\353\212\224 \352\262\214\354\236\204",
@@ -8404,7 +8585,7 @@ static const struct
    "\354\204\244\354\271\230\353\220\234 \354\275\224\354\226\264 \353\252\250\353\221\220 \354\227"
    "\205\353\215\260\354\235\264\355\212\270",
    "Lakka \354\227\205\353\215\260\354\235\264\355\212\270",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \354\227\205\353\215\260\354\235\264\355\212"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \354\227\205\353\215\260\354\235\264\355\212"
    "\270",
    "Slang \354\205\260\354\235\264\353\215\224 \354\227\205\353\215\260\354\235\264\355\212\270",
    "\354\202\254\354\232\251\354\236\220 \354\235\270\355\204\260\355\216\230\354\235\264\354\212"
@@ -8499,12 +8680,16 @@ static const struct
    "\224",
    "\352\271\234\353\271\241\354\236\204 \355\225\204\355\204\260",
    "\353\271\204\353\224\224\354\230\244 \355\225\204\355\204\260 \354\240\234\352\261\260",
+   "\353\271\204\353\224\224\354\230\244 \355\225\204\355\204\260 \354\212\244\353\240\210\353\223"
+   "\234 \354\210\230",
    "OSD \354\225\214\353\246\274 \355\217\260\355\212\270",
    "OSD \354\225\214\353\246\274 \355\201\254\352\270\260",
    "\355\225\264\354\203\201\353\217\204 \352\260\225\354\240\234 (UWP)",
    "sRGB FBO \352\260\225\354\240\234 \354\202\254\354\232\251\355\225\264\354\240\234",
    "\355\224\204\353\240\210\354\236\204 \354\247\200\354\227\260",
    "\354\236\220\353\217\231 \355\224\204\353\240\210\354\236\204 \354\247\200\354\227\260",
+   "\355\231\224\353\251\264\354\227\220\354\204\234 \355\224\204\353\240\210\354\236\204 \354\213"
+   "\234\352\260\204 \354\270\241\354\240\225",
    "\355\224\204\353\240\210\354\236\204 \355\203\200\354\236\204\354\235\204 \354\225\210\354\240"
    "\225\353\220\234 \354\203\201\355\203\234\354\235\274 \353\225\214\353\247\214 \354\203\230\355"
    "\224\214\353\247\201\355\225\230\352\270\260",
@@ -8517,6 +8702,7 @@ static const struct
    "\354\240\204\354\262\264 \355\231\224\353\251\264 \353\252\250\353\223\234",
    "\354\240\204\354\262\264\355\231\224\353\251\264 \355\217\255",
    "\354\240\204\354\262\264\355\231\224\353\251\264 \353\206\222\354\235\264",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 \353\260\260\354\271\230",
    "\353\271\204\353\224\224\354\230\244 \352\260\220\353\247\210",
    "SPIR-V \354\247\201\354\240\221 \354\247\200\354\233\220 (\355\236\214\355\212\270)",
    "GPU \354\235\270\353\215\261\354\212\244",
@@ -8540,12 +8726,20 @@ static const struct
    "\244\221",
    "%s \354\202\254\354\232\251 \353\266\210\352\260\200",
    "\354\212\244\354\272\224\353\235\274\354\235\270",
+   "\355\224\204\353\240\210\354\236\204 \353\260\235\352\270\260 \354\240\225\353\263\264 \353\263"
+   "\264\353\202\264\352\270\260",
    "\354\204\234\353\270\214\355\224\275\354\205\200 \353\240\210\354\235\264\354\225\204\354\233"
    "\203",
+   "\355\231\224\353\251\264\354\235\230 \354\265\234\353\214\200 \353\260\235\352\270\260 \354\202"
+   "\254\354\232\251",
+   "\355\225\230\353\223\234\354\233\250\354\226\264 \354\230\201\354\203\201 \353\224\224\354\275"
+   "\224\353\224\251",
    "\354\265\234\353\214\200 \355\224\204\353\240\210\354\236\204 \354\247\200\354\227\260",
    "\354\265\234\353\214\200 \354\212\244\354\231\221\354\262\264\354\235\270 \354\235\264\353\257"
    "\270\354\247\200",
    "\353\251\224\353\211\264 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264",
+   "\353\251\224\353\211\264\352\260\200 \353\224\260\353\235\274\352\260\210 \355\231\224\353\251"
+   "\264",
    "\352\262\214\354\236\204 \355\231\224\353\251\264 %u",
    "\354\225\214\353\246\274 \353\260\260\352\262\275 \355\214\214\353\236\200\354\203\211",
    "\354\225\214\353\246\274 \353\260\260\352\262\275",
@@ -8594,6 +8788,8 @@ static const struct
    "\354\230\244\353\262\204\354\212\244\354\272\224 \353\263\264\354\240\225 (\354\234\204)",
    "\355\225\204\355\204\260 \354\240\201\354\232\251\353\220\234 \353\205\271\355\231\224 \354\202"
    "\254\354\232\251",
+   "\355\231\224\353\251\264 \352\270\260\354\244\200\354\234\274\353\241\234 \353\260\230\353\263"
+   "\265 \355\224\204\353\240\210\354\236\204 \353\247\236\354\266\224\352\270\260",
    "\354\202\254\354\232\251\354\236\220 \354\247\200\354\240\225",
    "\353\254\264\354\206\220\354\213\244",
    "WebM \352\263\240\354\204\261\353\212\245",
@@ -8622,18 +8818,37 @@ static const struct
    "\354\212\244\354\272\224\353\235\274\354\235\270 \353\217\231\352\270\260\355\231\224",
    "\353\241\244\353\247\201 \354\212\244\354\272\224\353\235\274\354\235\270 \354\213\234\353\256"
    "\254\353\240\210\354\235\264\354\205\230",
+   "%s (\354\275\224\354\226\264 \352\270\260\353\263\270\352\260\222)",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \353\252\250\354\204\234\353\246\254",
    "\354\225\204\353\236\230",
    "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \353\224\224\354\212\244\355\224\214\353"
    "\240\210\354\235\264",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \355\225\204\355\204\260",
+   "\354\204\240\353\252\205\355\225\230\352\262\214",
+   "\353\266\200\353\223\234\353\237\275\352\262\214",
+   "\352\270\260\353\263\270\352\260\222 (%s)",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \354\240\225\354\210\230 \353\260\260\354"
+   "\234\250",
+   "\355\231\224\353\251\264 \353\260\260\354\271\230",
    "\352\260\200\353\241\234",
    "\354\204\270\353\241\234",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \353\266\210\355\210\254\353\252\205\353"
+   "\217\204",
+   "%s \354\234\204\354\227\220",
+   "\353\252\250\354\204\234\353\246\254",
    "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264",
    "\354\240\204\354\262\264\355\231\224\353\251\264",
    "\354\234\210\353\217\204\354\232\260 \353\206\222\354\235\264",
    "\354\234\210\353\217\204\354\232\260 \355\217\255",
    "\354\260\275 X",
    "\354\260\275 Y",
+   "\355\231\224\353\251\264",
    "\355\231\224\353\251\264 %u",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \354\205\260\354\235\264\353\215\224",
+   "%s (\353\266\210\353\237\254\354\230\244\354\247\200 \353\252\273\355\225\250)",
+   "\352\262\214\354\236\204\352\263\274 \352\260\231\352\262\214",
+   "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \355\201\254\352\270\260",
+   "\355\231\224\353\251\264 \354\260\275 \353\220\230\354\202\264\353\246\254\352\270\260",
    "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \354\240\204\354\262\264\355\231\224\353"
    "\251\264",
    "\352\262\214\354\236\204 \355\231\224\353\251\264 %u \354\260\275 \353\206\222\354\235\264",
@@ -8672,17 +8887,23 @@ static const struct
    "\204",
    "\355\225\230\353\223\234\354\233\250\354\226\264 \352\263\265\354\234\240 \354\273\250\355\205"
    "\215\354\212\244\355\212\270 \354\202\254\354\232\251",
+   "\354\244\221\353\263\265 \355\224\204\353\240\210\354\236\204 \352\261\264\353\204\210\353\233"
+   "\260\352\270\260",
    "\354\235\264\354\244\221\354\204\240\355\230\225 \355\225\204\355\204\260\353\247\201",
    "\354\206\214\355\224\204\355\212\270 \355\225\204\355\204\260 \354\202\254\354\232\251",
+   "\355\231\224\353\251\264 \354\202\254\354\235\264 \352\260\204\352\262\251",
    "\355\225\234 \355\224\204\353\240\210\354\236\204\354\235\204 \354\227\254\353\237\254 \355\231"
    "\224\353\251\264\354\234\274\353\241\234 \353\266\204\355\225\240",
    "\354\242\214/\354\232\260",
    "\354\203\201/\355\225\230",
+   "\354\236\205\354\262\264 \353\260\251\354\213\235",
    "\354\225\240\353\204\210\352\270\200\353\246\254\355\224\204 (\353\271\250\352\260\225/\354\262"
    "\255\353\241\235)",
    "\354\235\270\355\204\260\353\240\210\354\235\264\354\212\244",
    "\354\242\214/\354\232\260 (\354\240\204\354\262\264)",
    "\354\242\214/\354\232\260 (\354\240\210\353\260\230)",
+   "\354\236\205\354\262\264 3D",
+   "\354\242\214\354\232\260 \353\210\210 \353\260\224\352\276\270\352\270\260",
    "\353\241\234\354\273\254",
    "\354\212\244\355\212\270\353\246\254\353\260\215 \355\222\210\354\247\210",
    "\354\266\234\353\240\245 \353\271\204\355\212\270 \352\271\212\354\235\264",
@@ -8723,8 +8944,12 @@ static const struct
    "\270 \354\212\244\353\240\210\353\223\234 \354\262\230\353\246\254",
    "\354\212\244\353\240\210\353\223\234 \353\271\204\353\224\224\354\230\244 \355\221\234\354\213"
    "\234 \355\216\230\354\235\264\354\213\261",
+   "VBlank \354\213\240\355\230\270\353\241\234 \355\231\224\353\251\264 \354\206\215\353\217\204 "
+   "\353\247\236\354\266\224\352\270\260",
    "\354\212\244\353\240\210\353\223\234 \353\271\204\353\224\224\354\230\244 \355\224\204\353\240"
    "\210\354\236\204 \353\260\230\353\263\265",
+   "\353\271\204\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \354\232\260\354\204"
+   "\240\354\210\234\354\234\204 \353\206\222\354\235\264\352\270\260",
    "Metal Argument Buffers \354\202\254\354\232\251 (\354\236\254\354\213\234\354\236\221 \355\225"
    "\204\354\232\224)",
    "\353\224\224\355\224\214\353\246\254\354\273\244",
@@ -8762,6 +8987,8 @@ static const struct
 #endif
    "\354\240\204\354\262\264 \354\260\275\355\231\224\353\251\264 \353\252\250\353\223\234",
    "\354\260\275 \353\252\250\353\223\234",
+   "\354\260\275 \353\252\250\353\223\234 \352\260\200\353\263\200 \354\243\274\354\202\254\354\234"
+   "\250 \353\214\200\354\235\221",
    "\353\263\204\353\217\204 \354\260\275\354\227\220 \355\231\224\353\251\264 \355\221\234\354\213"
    "\234",
    "\353\213\244\353\245\270 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\354\227"
@@ -8771,6 +8998,10 @@ static const struct
    "\354\202\254\354\232\251\354\236\220 \354\240\225\354\235\230 \354\260\275 \355\201\254\352\270"
    "\260",
    "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264: %s",
+   "\354\260\275 \355\231\224\353\251\264 \353\271\204\354\234\250",
+   "\354\260\275\354\235\204 \355\231\224\353\251\264\354\227\220 \353\247\236\354\266\224\352\270"
+   "\260",
+   "\354\260\275 \354\227\254\353\260\261",
    "\353\251\224\354\235\270 \354\260\275",
    "\355\231\224\353\251\264 \352\260\200\353\241\234 \354\230\244\355\224\204\354\205\213",
    "\355\231\224\353\251\264 \354\204\270\353\241\234 \354\230\244\355\224\204\354\205\213",
@@ -8855,8 +9086,8 @@ static const struct
    "\204\354\240\204\352\263\274\354\240\234 \355\225\230\353\223\234\354\275\224\354\226\264 \353"
    "\252\250\353\223\234\353\245\274 \354\235\274\354\213\234 \354\240\225\354\247\200\355\225\251"
    "\353\213\210\353\213\244. \354\271\230\355\212\270, \353\222\244\353\241\234 \352\260\220\352"
-   "\270\260, \354\212\254\353\241\234\354\232\260 \353\252\250\354\205\230, \354\203\201\355\203"
-   "\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \355"
+   "\270\260, \354\212\254\353\241\234\354\232\260 \353\252\250\354\205\230, \354\210\234\352\260"
+   "\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \355"
    "\231\234\354\204\261\355\231\224\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\270\354\205\230\354\227\220 \355\225\234\355\225\264 \353\217"
    "\204\354\240\204\352\263\274\354\240\234 \355\225\230\353\223\234\354\275\224\354\226\264 \353"
@@ -8866,8 +9097,8 @@ static const struct
    "\204\354\240\204\352\263\274\354\240\234 \355\225\230\353\223\234\354\275\224\354\226\264 \353"
    "\252\250\353\223\234\353\245\274 \354\236\254\352\260\234\355\225\251\353\213\210\353\213\244. "
    "\354\271\230\355\212\270, \353\222\244\353\241\234 \352\260\220\352\270\260, \354\212\254\353"
-   "\241\234\354\232\260 \353\252\250\354\205\230, \354\203\201\355\203\234\354\240\200\354\236\245 "
-   "\353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \353\271\204\355\231\234\354\204"
+   "\241\234\354\232\260 \353\252\250\354\205\230, \354\210\234\352\260\204 \354\240\200\354\236\245"
+   " \353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \353\271\204\355\231\234\354\204"
    "\261\355\231\224\355\225\230\352\263\240 \352\262\214\354\236\204\354\235\204 \354\264\210\352"
    "\270\260\355\231\224\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\270\354\205\230\354\227\220 \355\225\234\355\225\264 \353\217"
@@ -8911,11 +9142,11 @@ static const struct
    "\200 \354\230\250\353\224\224\353\260\224\354\235\264\354\212\244 OCR \353\260\217 \353\262\210"
    "\354\227\255(macOS/iOS)\354\235\204 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244"
    ".",
-   "AI \354\204\234\353\271\204\354\212\244 \355\225\253\355\202\244\352\260\200 \353\210\214\353"
-   "\237\254\354\247\200\353\251\264 AI \354\204\234\353\271\204\354\212\244\353\245\274 \354\213"
-   "\244\355\226\211\355\225\251\353\213\210\353\213\244.",
-   "\353\262\210\354\227\255\354\235\204 \355\205\215\354\212\244\355\212\270 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264(\354\235\264\353\257\270\354\247\200 \353\252\250\353\223\234), "
+   "AI \354\204\234\353\271\204\354\212\244 \353\213\250\354\266\225\355\202\244\352\260\200 \353"
+   "\210\214\353\237\254\354\247\200\353\251\264 AI \354\204\234\353\271\204\354\212\244\353\245\274"
+   " \354\213\244\355\226\211\355\225\251\353\213\210\353\213\244.",
+   "\353\262\210\354\227\255\354\235\204 \355\205\215\354\212\244\355\212\270 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274(\354\235\264\353\257\270\354\247\200 \353\252\250\353\223\234), "
    "\354\235\214\354\204\261\355\225\251\354\204\261(\354\235\214\354\204\261 \353\252\250\353\223"
    "\234), NVDA \353\223\261\354\235\230 \354\213\234\354\212\244\355\205\234 \353\202\230\353\240"
    "\210\354\235\264\355\204\260(\353\202\230\353\240\210\354\235\264\355\204\260 \353\252\250\353"
@@ -9181,6 +9412,13 @@ static const struct
    "\210\354\235\264\355\212\270\354\236\205\353\213\210\353\213\244.",
    "\354\230\244\353\224\224\354\230\244 \354\266\234\353\240\245 \354\204\244\354\240\225\354\235"
    "\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\354\230\244\353\224\224\354\230\244 \353\214\200\352\270\260\354\227\264\354\235\204 \354\247"
+   "\247\352\262\214 \354\234\240\354\247\200\355\225\264 \354\206\214\353\246\254 \354\247\200\354"
+   "\227\260\354\235\204 \352\260\200\354\236\245 \353\202\256\354\266\245\353\213\210\353\213\244. "
+   "\353\214\200\354\213\240 \355\224\204\353\240\210\354\236\204\354\235\264 \353\212\246\354\235"
+   "\204 \353\225\214 \354\206\214\353\246\254\352\260\200 \353\201\212\352\270\260\354\247\200 \354"
+   "\225\212\352\262\214 \355\225\264 \354\243\274\353\212\224 \354\227\254\354\234\240\353\266\204"
+   "\354\235\264 \354\244\204\354\226\264\353\223\255\353\213\210\353\213\244.",
    "\354\230\244\353\224\224\354\230\244\354\231\200 \353\271\204\353\224\224\354\230\244\353\245"
    "\274 \353\217\231\352\270\260\355\231\224 \355\225\240 \353\225\214 \353\266\210\354\231\204\354"
    "\240\204\355\225\234 \355\203\200\354\235\264\353\260\215\354\235\204 \354\231\204\355\231\224"
@@ -9254,14 +9492,33 @@ static const struct
    "\353\237\260 \355\232\250\352\263\274\352\260\200 \354\227\206\354\212\265\353\213\210\353\213"
    "\244. \354\203\230\355\224\214 \354\206\214\353\271\204\353\237\211\354\235\204 \353\263\264\352"
    "\263\240\355\225\230\353\212\224 \353\223\234\353\235\274\354\235\264\353\262\204\354\227\220"
-   "\354\204\234\353\247\214 \354\236\221\353\217\231\355\225\230\353\251\260, \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\354\227\220 \353\240\210\354\235\264\355\212\270\352\260\200 '\354"
+   "\354\204\234\353\247\214 \354\236\221\353\217\231\355\225\230\353\251\260, \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\227\220 \353\240\210\354\235\264\355\212\270\352\260\200 '\354"
    "\213\261\355\201\254'\353\241\234 \355\221\234\354\213\234\353\220\251\353\213\210\353\213\244.",
    "\354\230\244\353\224\224\354\230\244\353\245\274 \353\217\231\352\270\260\355\231\224\355\225"
    "\251\353\213\210\353\213\244. \354\202\254\354\232\251\354\235\264 \352\266\214\354\236\245\353"
    "\220\251\353\213\210\353\213\244.",
    "\354\230\244\353\224\224\354\230\244 \353\217\231\352\270\260\355\231\224 \354\204\244\354\240"
    "\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\354\206\214\353\246\254\354\235\230 \353\246\254\354\203\230\355\224\214\353\247\201, \355\225"
+   "\204\355\204\260, \353\257\271\354\213\261\354\235\204 \355\224\204\353\240\210\354\236\204 \354"
+   "\225\210\354\235\264 \354\225\204\353\213\210\353\235\274 \354\230\244\353\224\224\354\230\244 "
+   "\354\212\244\353\240\210\353\223\234\354\227\220\354\204\234 \354\262\230\353\246\254\355\225"
+   "\251\353\213\210\353\213\244. \354\235\264\353\245\274 \354\247\200\354\233\220\355\225\230\354"
+   "\247\200 \354\225\212\353\212\224 \354\230\244\353\224\224\354\230\244 \353\223\234\353\235\274"
+   "\354\235\264\353\262\204\353\212\224 \352\270\260\354\241\264 \353\260\251\354\213\235\354\235"
+   "\204 \352\267\270\353\214\200\353\241\234 \354\224\201\353\213\210\353\213\244.",
+   "\354\230\244\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \354\204\244\354\240"
+   "\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\354\232\264\354\230\201\354\262\264\354\240\234\354\227\220 \354\230\244\353\224\224\354\230"
+   "\244 \354\212\244\353\240\210\353\223\234\353\245\274 \353\250\274\354\240\200 \354\262\230\353"
+   "\246\254\355\225\264 \353\213\254\353\235\274\352\263\240 \354\232\224\354\262\255\355\225\251"
+   "\353\213\210\353\213\244. \353\260\224\354\201\234 \355\224\204\353\240\210\354\236\204\354\227"
+   "\220\354\204\234\353\217\204 \354\206\214\353\246\254\352\260\200 \353\201\212\352\270\270 \352"
+   "\260\200\353\212\245\354\204\261\354\235\264 \354\244\204\354\226\264\353\223\255\353\213\210"
+   "\353\213\244. \354\213\234\354\212\244\355\205\234\354\235\264 \352\261\260\353\266\200\355\225"
+   "\230\353\251\264 \352\270\260\353\263\270 \354\232\260\354\204\240\354\210\234\354\234\204\353"
+   "\245\274 \352\267\270\353\214\200\353\241\234 \354\224\201\353\213\210\353\213\244.",
    "\354\212\254\353\241\234\354\232\260 \353\252\250\354\205\230 \353\260\217 \353\271\250\353\246"
    "\254 \352\260\220\352\270\260 \354\213\234 \354\235\214\353\206\222\354\235\264\353\245\274 \354"
    "\234\240\354\247\200\355\225\251\353\213\210\353\213\244. \354\212\244\353\240\210\353\223\234 "
@@ -9358,7 +9615,7 @@ static const struct
    "\353\251\224\353\211\264\354\227\220 \355\230\204\354\236\254 \353\260\260\355\204\260\353\246"
    "\254 \354\203\201\355\203\234\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210\353"
    "\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266"
    "\210\353\237\254\354\230\254 \353\225\214 SaveRAM\354\235\204 \353\215\256\354\226\264\354\223"
    "\260\353\212\224 \352\261\270 \353\260\251\354\247\200\355\225\251\353\213\210\353\213\244. \352"
    "\262\214\354\236\204\354\227\220\354\204\234 \353\262\204\352\267\270\352\260\200 \353\260\234"
@@ -9400,7 +9657,7 @@ static const struct
    "\260\355\212\270\353\245\274 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244. \355"
    "\231\234\354\204\261\355\231\224\355\225\230\353\251\264 \354\225\204\353\236\230 \355\231\224"
    "\353\251\264\354\227\220 \353\262\204\355\212\274 \354\204\244\353\252\205\354\235\264 \355\221"
-   "\234\354\213\234\353\220\251\353\213\210\353\213\244. \354\203\201\355\203\234\354\240\200\354"
+   "\234\354\213\234\353\220\251\353\213\210\353\213\244. \354\210\234\352\260\204 \354\240\200\354"
    "\236\245 \354\235\274\354\236\220 \355\221\234\354\213\234\353\212\224 \354\230\201\355\226\245"
    "\354\235\204 \353\260\233\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244.",
    "\354\225\204\353\236\230 \355\231\224\353\251\264 \355\217\260\355\212\270\354\235\230 \355\201"
@@ -9521,8 +9778,8 @@ static const struct
    "\251\264\354\227\220 \354\247\200\355\221\234\353\245\274 \355\221\234\354\213\234\355\225\251"
    "\353\213\210\353\213\244.",
    "\354\271\230\355\212\270, \353\222\244\353\241\234 \352\260\220\352\270\260, \354\212\254\353"
-   "\241\234\354\232\260 \353\252\250\354\205\230, \354\203\201\355\203\234\354\240\200\354\236\245 "
-   "\353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \353\271\204\355\231\234\354\204"
+   "\241\234\354\232\260 \353\252\250\354\205\230, \354\210\234\352\260\204 \354\240\200\354\236\245"
+   " \353\266\210\353\237\254\354\230\244\352\270\260\353\245\274 \353\271\204\355\231\234\354\204"
    "\261\355\231\224\355\225\251\353\213\210\353\213\244. \355\225\230\353\223\234\354\275\224\354"
    "\226\264 \353\252\250\353\223\234\354\227\220\354\204\234 \353\213\254\354\204\261\355\225\234 "
    "\353\217\204\354\240\204\352\263\274\354\240\234\354\227\220\353\212\224 \355\212\271\353\263"
@@ -9599,10 +9856,9 @@ static const struct
    "\225\251\353\213\210\353\213\244.",
    "\353\217\204\354\240\204\352\263\274\354\240\234 \353\213\254\354\204\261 \354\213\234 \354\225"
    "\214\353\246\274\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\352\262\214\354\236\204\354\235\204 \354\242\205\353\243\214\355\225\251\353\213\210\353\213"
-   "\244. \354\240\200\354\236\245\353\220\230\354\247\200 \354\225\212\354\235\200 \353\202\264\354"
-   "\232\251\354\235\200 \354\202\254\353\235\274\354\247\200\352\262\214 \353\220\251\353\213\210"
-   "\353\213\244.",
+   "\352\262\214\354\236\204\354\235\204 \353\201\235\353\203\205\353\213\210\353\213\244. \354\240"
+   "\200\354\236\245\355\225\230\354\247\200 \354\225\212\354\235\200 \354\247\204\355\226\211\354"
+   "\235\200 \354\202\254\353\235\274\354\247\221\353\213\210\353\213\244.",
    "\355\201\264\353\235\274\354\232\260\353\223\234 \354\240\200\354\236\245\354\206\214 \352\263"
    "\204\354\240\225\354\235\230 \354\225\241\354\204\270\354\212\244 \355\202\244 ID\354\236\205"
    "\353\213\210\353\213\244.",
@@ -9615,7 +9871,7 @@ static const struct
    "\200\354\236\245\354\206\214 \353\204\244\355\212\270\354\233\214\355\201\254 \355\224\204\353"
    "\241\234\355\206\240\354\275\234\354\235\204 \354\204\240\355\203\235\355\225\251\353\213\210"
    "\353\213\244.",
-   "\354\204\244\354\240\225, SRAM, \354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 "
+   "\354\204\244\354\240\225, SRAM, \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 "
    "\355\201\264\353\235\274\354\232\260\353\223\234 \354\240\200\354\236\245\354\206\214 \354\240"
    "\234\352\263\265\354\236\220\354\227\220 \353\217\231\352\270\260\355\231\224\355\225\251\353"
    "\213\210\353\213\244.",
@@ -9650,8 +9906,8 @@ static const struct
    "\354\210\230\353\217\231\354\234\274\353\241\234 \355\201\264\353\235\274\354\232\260\353\223"
    "\234 \353\217\231\352\270\260\355\231\224\353\245\274 \354\210\230\355\226\211\355\225\251\353"
    "\213\210\353\213\244.",
-   "\354\202\254\354\232\251\355\225\240 \352\262\275\354\232\260, \354\240\200\354\236\245/\354\203"
-   "\201\355\203\234\354\240\200\354\236\245\354\235\264 \355\201\264\353\235\274\354\232\260\353"
+   "\354\202\254\354\232\251\355\225\240 \352\262\275\354\232\260, \354\240\200\354\236\245/\354\210"
+   "\234\352\260\204 \354\240\200\354\236\245\354\235\264 \355\201\264\353\235\274\354\232\260\353"
    "\223\234\354\227\220 \353\217\231\352\270\260\355\231\224\353\220\251\353\213\210\353\213\244.",
    "\354\202\254\354\232\251\355\225\240 \352\262\275\354\232\260, \354\213\234\354\212\244\355\205"
    "\234 \355\214\214\354\235\274\354\235\264 \355\201\264\353\235\274\354\232\260\353\223\234\354"
@@ -9690,15 +9946,15 @@ static const struct
    "\354\242\205\353\243\214 \354\213\234 \352\265\254\354\204\261 \355\214\214\354\235\274\354\235"
    "\230 \353\263\200\352\262\275 \353\202\264\354\232\251\354\235\204 \354\240\200\354\236\245\355"
    "\225\251\353\213\210\353\213\244.",
-   "\352\262\214\354\236\204 \354\242\205\353\243\214 \355\225\253\355\202\244\353\245\274 \353\221"
-   "\220 \353\262\210 \353\210\214\353\237\254\354\225\274 \354\236\221\353\217\231\355\225\230\352"
-   "\262\214 \355\225\251\353\213\210\353\213\244.",
-   "\354\242\205\353\243\214 \355\225\253\355\202\244\353\245\274 \353\221\220 \353\262\210 \353\210"
-   "\214\353\237\254\354\225\274 \354\236\221\353\217\231\355\225\230\352\262\214 \355\225\251\353"
-   "\213\210\353\213\244.",
-   "\353\213\244\354\213\234 \354\213\234\354\236\221 \355\225\253\355\202\244\353\245\274 \353\221"
-   "\220 \353\262\210 \353\210\214\353\237\254\354\225\274 \354\236\221\353\217\231\355\225\230\352"
-   "\262\214 \355\225\251\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204 \354\242\205\353\243\214 \353\213\250\354\266\225\355\202\244\353\245"
+   "\274 \353\221\220 \353\262\210 \353\210\214\353\237\254\354\225\274 \354\236\221\353\217\231\355"
+   "\225\230\352\262\214 \355\225\251\353\213\210\353\213\244.",
+   "\354\242\205\353\243\214 \353\213\250\354\266\225\355\202\244\353\245\274 \353\221\220 \353\262"
+   "\210 \353\210\214\353\237\254\354\225\274 \354\236\221\353\217\231\355\225\230\352\262\214 \355"
+   "\225\251\353\213\210\353\213\244.",
+   "\353\213\244\354\213\234 \354\213\234\354\236\221 \353\213\250\354\266\225\355\202\244\353\245"
+   "\274 \353\221\220 \353\262\210 \353\210\214\353\237\254\354\225\274 \354\236\221\353\217\231\355"
+   "\225\230\352\262\214 \355\225\251\353\213\210\353\213\244.",
    "\353\215\260\354\235\264\355\204\260\353\262\240\354\235\264\354\212\244\352\260\200 \354\240"
    "\200\354\236\245\353\220\230\353\212\224 \355\217\264\353\215\224\354\236\205\353\213\210\353"
    "\213\244.",
@@ -9772,9 +10028,8 @@ static const struct
    "\204 \353\252\251\353\241\235 \353\251\224\353\211\264\354\227\220 '\353\204\267\355\224\214\353"
    "\240\210\354\235\264' \355\225\255\353\252\251\354\235\204 \355\221\234\354\213\234\355\225\251"
    "\353\213\210\353\213\244.",
-   "'\354\230\250\354\212\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264' \354\230\265\354\205\230\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353"
-   "\213\244.",
+   "'\355\231\224\353\251\264 \353\262\204\355\212\274' \354\230\265\354\205\230\354\235\204 \355"
+   "\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\353\251\224\354\235\270 \353\251\224\353\211\264\354\227\220 \352\262\214\354\236\204 \353\252"
    "\251\353\241\235\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. GLUI"
    "\354\227\220\354\204\234\353\212\224 \352\262\214\354\236\204 \353\252\251\353\241\235 \355\203"
@@ -9821,6 +10076,12 @@ static const struct
    "\353\251\224\353\211\264\354\227\220 \355\230\204\354\236\254 \354\202\254\354\232\251 \354\244"
    "\221\354\235\270 \354\275\224\354\226\264 \354\235\264\353\246\204\354\235\204 \355\221\234\354"
    "\213\234\355\225\251\353\213\210\353\213\244.",
+   "\355\225\204\354\232\224\355\225\234 \355\216\214\354\233\250\354\226\264\352\260\200 \354\227"
+   "\206\353\212\224 \354\275\224\354\226\264\353\245\274 \354\213\244\355\226\211\355\225\240 \353"
+   "\225\214 \354\225\214\353\246\274 \354\260\275\354\235\204 \355\221\234\354\213\234\355\225\251"
+   "\353\213\210\353\213\244. \353\202\264\353\240\244\353\260\233\354\235\204 \354\210\230 \354\236"
+   "\210\353\212\224 \355\216\214\354\233\250\354\226\264\353\212\224 \353\202\264\353\240\244\353"
+   "\260\233\352\270\260\353\245\274 \354\240\234\354\225\210\355\225\251\353\213\210\353\213\244.",
    "\354\225\261/\354\275\224\354\226\264\354\227\220 \352\264\200\353\240\250\353\220\234 \354\240"
    "\225\353\263\264\353\245\274 \355\231\225\354\235\270\355\225\251\353\213\210\353\213\244.",
    "\354\204\244\354\271\230\353\220\234 \354\275\224\354\226\264 \354\240\225\353\263\264\354\227"
@@ -9830,7 +10091,7 @@ static const struct
    "\214\353\236\253\355\217\274\354\227\220\354\204\234 \353\266\210\353\237\254\354\230\244\353"
    "\212\224 \354\213\234\352\260\204\354\235\204 \355\201\254\352\262\214 \354\244\204\354\235\274 "
    "\354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
-   "\354\275\224\354\226\264 \354\240\225\353\263\264\354\235\230 \354\203\201\355\203\234\354\240"
+   "\354\275\224\354\226\264 \354\240\225\353\263\264\354\235\230 \354\210\234\352\260\204 \354\240"
    "\200\354\236\245 \352\270\260\353\212\245 \354\240\234\352\263\265 \354\227\254\353\266\200\353"
    "\245\274 \353\254\264\354\213\234\355\225\240\354\247\200 \354\204\244\354\240\225\355\225\251"
    "\353\213\210\353\213\244. \352\264\200\353\240\250 \352\270\260\353\212\245(\353\257\270\353\246"
@@ -9848,8 +10109,8 @@ static const struct
    "\213\244. \352\262\214\354\236\204\354\227\220 \355\212\271\354\240\225 \353\262\204\354\240\204"
    "\354\235\230 \354\275\224\354\226\264\352\260\200 \355\225\204\354\232\224\355\225\234 \352\262"
    "\275\354\232\260(\354\230\210: \354\225\204\354\274\200\354\235\264\353\223\234 \353\241\254\354"
-   "\205\213) \353\230\220\353\212\224 \354\275\224\354\226\264\354\235\230 \354\203\201\355\203\234"
-   "\354\240\200\354\236\245 \355\217\254\353\247\267\354\235\264 \353\263\200\352\262\275\353\220"
+   "\205\213) \353\230\220\353\212\224 \354\275\224\354\226\264\354\235\230 \354\210\234\352\260\204"
+   " \354\240\200\354\236\245 \355\217\254\353\247\267\354\235\264 \353\263\200\352\262\275\353\220"
    "\234 \352\262\275\354\232\260 \353\223\261, \354\233\220\354\271\230 \354\225\212\353\212\224 "
    "\354\227\205\353\215\260\354\235\264\355\212\270\353\245\274 \353\260\251\354\247\200\355\225"
    "\230\353\212\224 \353\215\260 \354\202\254\354\232\251\355\225\240 \354\210\230 \354\236\210\354"
@@ -9864,8 +10125,8 @@ static const struct
    "\275\224\354\226\264\353\245\274 \354\204\244\354\271\230 \353\230\220\353\212\224 \354\202\255"
    "\354\240\234\355\225\251\353\213\210\353\213\244.",
 #endif
-   "\352\262\214\354\236\204\354\235\230 \354\230\265\354\205\230\354\235\204 \353\263\200\352\262"
-   "\275\355\225\251\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204\352\270\260\354\235\230 \354\204\270\353\266\200 \354\204"
+   "\244\354\240\225\354\235\204 \353\260\224\352\277\211\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\244\354\240\225\354\235\204 \355\231\234\354\204\261 \354\230"
    "\265\354\205\230 \355\214\214\354\235\274\354\227\220 \352\260\225\354\240\234\353\241\234 \354"
    "\236\221\354\204\261\355\225\251\353\213\210\353\213\244. \354\275\224\354\226\264\354\235\230 "
@@ -10083,6 +10344,14 @@ static const struct
    "\210\353\241\234\354\232\264 \353\224\224\354\212\244\355\201\254\353\245\274 \354\204\240\355"
    "\203\235\355\225\234 \353\222\244 \354\235\270\353\215\261\354\212\244 \353\252\251\353\241\235"
    "\354\227\220 \354\266\224\352\260\200\355\225\251\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\355\225\240 \353\224\224\354\212\244\355\201\254\353\245\274 \352\263"
+   "\240\353\246\205\353\213\210\353\213\244. \355\212\270\353\240\210\354\235\264\352\260\200 \354"
+   "\227\264\353\240\244 \354\236\210\354\234\274\353\251\264 \352\263\240\353\245\270 \353\222\244"
+   "\354\227\220 \353\204\243\354\234\274\354\204\270\354\232\224. '\354\204\240\355\203\235\355\225"
+   "\234 \353\224\224\354\212\244\355\201\254 \354\236\220\353\217\231 \354\202\275\354\236\205'\354"
+   "\235\264 \352\272\274\354\240\270 \354\236\210\354\234\274\353\251\264 \353\250\274\354\240\200 "
+   "\353\224\224\354\212\244\355\201\254\353\245\274 \352\272\274\353\202\264\354\204\270\354\232"
+   "\224.",
    "\352\262\214\354\236\204\354\234\274\353\241\234 \353\217\214\354\225\204\352\260\200\353\251"
    "\264 \353\224\224\354\212\244\355\201\254 \352\265\220\354\262\264\352\260\200 \354\236\220\353"
    "\217\231\354\234\274\353\241\234 \353\201\235\353\202\251\353\213\210\353\213\244.",
@@ -10178,13 +10447,13 @@ static const struct
    "\355\230\204\354\236\254 \355\214\214\354\235\274\352\263\274 \353\217\231\354\235\274\355\225"
    "\234 \355\217\264\353\215\224\354\227\220\354\204\234 \353\241\234\353\223\234\353\220\234 \353"
    "\252\250\353\223\240 \352\262\214\354\236\204\354\227\220 \354\240\201\354\232\251\353\220\230"
-   "\353\212\224 \354\275\224\354\226\264 \354\230\265\354\205\230 \354\240\200\354\236\245\354\236"
-   "\205\353\213\210\353\213\244.",
+   "\353\212\224 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240"
+   "\225 \354\240\200\354\236\245\354\236\205\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \355\214\214\354\235\274\352\263\274 \353\217\231\354\235\274\355\225"
    "\234 \355\217\264\353\215\224\354\227\220\354\204\234 \353\241\234\353\223\234\353\220\234 \353"
    "\252\250\353\223\240 \352\262\214\354\236\204\354\227\220 \354\240\201\354\232\251\353\220\230"
-   "\353\212\224 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \354\202\255\354\240"
-   "\234\355\225\251\353\213\210\353\213\244.",
+   "\353\212\224 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240"
+   "\225\354\235\204 \354\202\255\354\240\234\355\225\251\353\213\210\353\213\244.",
    "\355\231\224\353\251\264\354\227\220 \355\230\204\354\236\254 FPS\353\245\274 \355\221\234\354"
    "\213\234\355\225\251\353\213\210\353\213\244.",
    "\355\224\204\353\240\210\354\236\204\353\240\210\354\235\264\355\212\270 \355\221\234\354\213"
@@ -10197,8 +10466,8 @@ static const struct
    "\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
    "'\354\230\210\354\203\201\353\220\230\353\212\224 \355\231\224\353\251\264 \354\243\274\354\202"
    "\254\354\234\250' \354\203\230\355\224\214 \353\262\204\355\215\274\353\245\274 \353\271\250\353"
-   "\246\254 \352\260\220\352\270\260, \354\203\201\355\203\234\354\240\200\354\236\245, \354\203"
-   "\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270\260 \354"
+   "\246\254 \352\260\220\352\270\260, \354\210\234\352\260\204 \354\240\200\354\236\245, \354\210"
+   "\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270\260 \354"
    "\235\264\355\233\204 \354\264\210\352\270\260\355\231\224\355\225\251\353\213\210\353\213\244. "
    "\354\235\264\353\237\254\355\225\234 \354\236\221\354\227\205\353\223\244\354\235\200 \354\235"
    "\274\353\260\230\354\240\201\354\235\270 \355\224\204\353\240\210\354\236\204 \352\260\204\352"
@@ -10214,10 +10483,10 @@ static const struct
    "\354\236\204\354\235\204 \354\225\210\354\240\225\353\220\234 \354\203\201\355\203\234\354\235"
    "\274 \353\225\214\353\247\214 \354\203\230\355\224\214\353\247\201\355\225\230\352\270\260'\352"
    "\260\200 \355\231\234\354\204\261\355\232\214\353\220\234 \352\262\275\354\232\260 (\354\230\244"
-   "\354\227\274\353\220\234 \354\203\230",
-   "\355\224\214\354\235\264 \354\210\230\354\247\221\353\220\230\354\247\200 \354\225\212\354\234"
-   "\274\353\257\200\353\241\234) \354\235\264 \354\204\244\354\240\225\354\235\200 \354\236\221\353"
-   "\217\231\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244.",
+   "\354\227\274\353\220\234 ",
+   "\354\203\230\355\224\214\354\235\264 \354\210\230\354\247\221\353\220\230\354\247\200 \354\225"
+   "\212\354\234\274\353\257\200\353\241\234) \354\235\264 \354\204\244\354\240\225\354\235\200 \354"
+   "\236\221\353\217\231\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244.",
    "\355\224\204\353\240\210\354\236\204 \355\203\200\354\236\204 \354\271\264\354\232\264\355\204"
    "\260\354\227\220 \354\230\201\355\226\245\354\235\204 \354\243\274\353\212\224 \354\204\244\354"
    "\240\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244. \354\212\244"
@@ -10238,22 +10507,23 @@ static const struct
    "\355\224\214\353\240\210\354\235\264\354\226\264 2\354\227\220 \355\225\240\353\213\271",
 #endif
    "\355\230\204\354\236\254 \352\262\214\354\236\204\354\227\220\353\247\214 \354\240\201\354\232"
-   "\251\353\220\230\353\212\224 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \354"
-   "\240\200\354\236\245\355\225\251\353\213\210\353\213\244.",
+   "\251\353\220\230\353\212\224 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354"
+   "\204\244\354\240\225\354\235\204 \354\240\200\354\236\245\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \352\262\214\354\236\204\354\227\220\353\247\214 \354\240\201\354\232"
-   "\251\353\220\230\353\212\224 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \354"
-   "\202\255\354\240\234\355\225\251\353\213\210\353\213\244.",
+   "\251\353\220\230\353\212\224 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354"
+   "\204\244\354\240\225\354\235\204 \354\202\255\354\240\234\355\225\251\353\213\210\353\213\244.",
    "\354\213\234\354\236\221 \354\213\234 \354\273\244\354\212\244\355\204\260\353\247\210\354\235"
-   "\264\354\246\210\353\220\234 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \353"
-   "\266\210\353\237\254\354\230\265\353\213\210\353\213\244.",
-   "\353\252\250\353\223\240 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \352\263"
-   "\265\355\206\265 \354\204\244\354\240\225 \355\214\214\354\235\274(retroarch-core-options.cfg)"
-   "\354\227\220 \354\240\200\354\236\245\355\225\251\353\213\210\353\213\244. \353\271\204\355\231"
-   "\234\354\204\261\355\231\224\355\225\230\353\251\264 \352\260\201 \354\275\224\354\226\264\354"
-   "\227\220 \353\214\200\355\225\234 \354\230\265\354\205\230\354\235\264 RetroArch\354\235\230 '"
-   "\352\265\254\354\204\261' \355\217\264\353\215\224\354\227\220 \354\236\210\353\212\224 \353\263"
-   "\204\353\217\204\354\235\230 \354\275\224\354\226\264\353\263\204 \355\217\264\353\215\224/\355"
-   "\214\214\354\235\274\354\227\220 \354\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\264\354\246\210\353\220\234 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354"
+   "\204\244\354\240\225\354\235\204 \353\266\210\353\237\254\354\230\265\353\213\210\353\213\244.",
+   "\353\252\250\353\223\240 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204"
+   "\244\354\240\225\354\235\204 \352\263\265\355\206\265 \354\204\244\354\240\225 \355\214\214\354"
+   "\235\274(retroarch-core-options.cfg)\354\227\220 \354\240\200\354\236\245\355\225\251\353\213"
+   "\210\353\213\244. \353\271\204\355\231\234\354\204\261\355\231\224\355\225\230\353\251\264 \352"
+   "\260\201 \354\275\224\354\226\264\354\227\220 \353\214\200\355\225\234 \354\230\265\354\205\230"
+   "\354\235\264 RetroArch\354\235\230 '\352\265\254\354\204\261' \355\217\264\353\215\224\354\227"
+   "\220 \354\236\210\353\212\224 \353\263\204\353\217\204\354\235\230 \354\275\224\354\226\264\353"
+   "\263\204 \355\217\264\353\215\224/\355\214\214\354\235\274\354\227\220 \354\240\200\354\236\245"
+   "\353\220\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204 \354\227\206\354\235\264 \353\213\250\353\217\205 \354\213\244\355\226"
    "\211\353\220\240 \354\210\230 \354\236\210\353\212\224 \354\275\224\354\226\264\352\260\200 \354"
    "\235\264\352\263\263\354\227\220 \355\221\234\354\213\234\353\220\251\353\213\210\353\213\244.",
@@ -10324,12 +10594,40 @@ static const struct
    "\354\204\261 \354\213\234 1\353\262\210 \354\202\254\354\232\251\354\236\220\353\247\214 \353"
    "\251\224\353\211\264\353\245\274 \354\240\234\354\226\264\355\225\240 \354\210\230 \354\236\210"
    "\354\212\265\353\213\210\353\213\244.",
+   "\354\212\244\355\213\261\354\235\264 \353\215\260\353\223\234\354\241\264\354\235\204 \353\262"
+   "\227\354\226\264\353\202\230\354\236\220\353\247\210\354\236\220 \354\235\264 \353\271\204\354"
+   "\234\250\353\247\214\355\201\274 \354\233\200\354\247\201\354\235\270 \352\262\203\354\234\274"
+   "\353\241\234 \354\213\234\354\236\221\355\225\251\353\213\210\353\213\244. \354\275\224\354\226"
+   "\264\354\227\220 \354\236\220\354\262\264 \353\215\260\353\223\234\354\241\264\354\235\264 \354"
+   "\236\210\354\235\204 \353\225\214 \352\267\270 \352\260\222\354\227\220 \353\247\236\354\266\224"
+   "\354\204\270\354\232\224.",
    "\354\204\244\354\240\225\355\225\234 \353\215\260\353\223\234\354\241\264 \352\260\222 \353\257"
    "\270\353\247\214\354\235\230 \354\225\204\353\202\240\353\241\234\352\267\270 \354\212\244\355"
    "\213\261 \354\233\200\354\247\201\354\236\204\354\235\200 \353\254\264\354\213\234\353\220\251"
    "\353\213\210\353\213\244.",
+   "\354\212\244\355\213\261\354\235\204 \352\260\200\354\236\245\354\236\220\353\246\254\354\227"
+   "\220 \354\235\264\353\247\214\355\201\274 \352\260\200\352\271\235\352\262\214 \352\270\260\354"
+   "\232\270\354\235\264\353\251\264 \353\201\235\352\271\214\354\247\200 \352\270\260\354\232\270"
+   "\354\235\270 \352\262\203\354\234\274\353\241\234 \353\264\205\353\213\210\353\213\244. \353\213"
+   "\263\354\225\204\354\204\234 \353\201\235\352\271\214\354\247\200 \352\260\200\354\247\200 \354"
+   "\225\212\353\212\224 \354\212\244\355\213\261\354\227\220 \354\202\254\354\232\251\355\225\230"
+   "\354\204\270\354\232\224.",
+   "\354\212\244\355\213\261\354\235\204 \352\270\260\354\232\270\354\235\270 \354\240\225\353\217"
+   "\204\354\227\220 \353\224\260\353\235\274 \354\233\200\354\247\201\354\236\204\354\235\264 \354"
+   "\273\244\354\247\200\353\212\224 \353\260\251\354\213\235\354\236\205\353\213\210\353\213\244. 1"
+   ".0\354\235\200 \354\247\201\354\204\240\354\236\205\353\213\210\353\213\244. 1.0\353\263\264\353"
+   "\213\244 \355\201\254\353\251\264 \352\260\200\354\232\264\353\215\260 \352\267\274\354\262\230"
+   "\354\227\220\354\204\234 \353\215\224 \354\204\270\353\260\200\355\225\230\352\262\214, \354\236"
+   "\221\354\234\274\353\251\264 \353\215\224 \353\271\240\353\245\264\352\262\214 \353\260\230\354"
+   "\235\221\355\225\251\353\213\210\353\213\244.",
    "\354\225\204\353\202\240\353\241\234\352\267\270 \354\212\244\355\213\261\354\235\230 \352\260"
    "\220\353\217\204\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244.",
+   "\354\225\204\353\202\240\353\241\234\352\267\270 \355\212\270\353\246\254\352\261\260\353\245"
+   "\274 \353\213\271\352\270\260\352\270\260 \354\213\234\354\236\221\355\225\230\353\212\224 \354"
+   "\225\236\353\266\200\353\266\204\354\235\204 \353\254\264\354\213\234\355\225\251\353\213\210"
+   "\353\213\244. \353\202\230\353\250\270\354\247\200 \352\265\254\352\260\204\354\235\264 \354\240"
+   "\204\354\262\264 \353\262\224\354\234\204\353\241\234 \353\213\244\354\213\234 \353\247\236\354"
+   "\266\260\354\247\221\353\213\210\353\213\244.",
 #ifdef ANDROID
    "\353\251\224\353\211\264\354\227\220\354\204\234 \355\205\215\354\212\244\355\212\270 \354\236"
    "\205\353\240\245 \354\213\234 \353\202\264\354\236\245 \354\230\250\354\212\244\355\201\254\353"
@@ -10344,6 +10642,16 @@ static const struct
    "\354\232\251 \352\260\200\353\212\245\355\225\234 \352\260\200\354\203\201 \355\202\244\353\263"
    "\264\353\223\234\352\260\200 \355\225\204\354\232\224\355\225\251\353\213\210\353\213\244.",
 #endif
+   "'\354\262\253 \353\262\204\355\212\274 \354\236\205\353\240\245 \354\213\234 \355\217\254\355"
+   "\212\270 \355\225\240\353\213\271'\354\235\204 \354\223\270 \353\225\214 \355\217\254\355\212"
+   "\270\354\227\220 \354\227\260\352\262\260\353\220\234 \355\202\244\353\263\264\353\223\234 \355"
+   "\202\244\352\260\200 \355\225\240 \354\235\274\354\236\205\353\213\210\353\213\244. '\355\217"
+   "\254\355\212\270 \355\225\240\353\213\271'\354\235\200 \354\273\250\355\212\270\353\241\244\353"
+   "\237\254 \353\262\204\355\212\274\354\262\230\353\237\274 \355\217\254\355\212\270\353\245\274 "
+   "\355\225\240\353\213\271\355\225\230\352\263\240, '\354\273\250\355\212\270\353\241\244\353\237"
+   "\254\353\245\274 \352\270\260\353\213\244\353\246\274'\354\235\200 \354\273\250\355\212\270\353"
+   "\241\244\353\237\254 \353\262\204\355\212\274\354\235\264 \353\210\214\353\246\264 \353\225\214"
+   "\352\271\214\354\247\200 \352\270\260\353\213\244\353\246\275\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\264 \354\213\234\354\236\221\353\220\240 \353\225\214\353\212"
    "\224 \354\226\264\353\226\244 \354\273\250\355\212\270\353\241\244\353\237\254\353\217\204 \355"
    "\217\254\355\212\270\354\227\220 \354\227\260\352\262\260\353\220\230\354\247\200 \354\225\212"
@@ -10449,15 +10757,16 @@ static const struct
    "\264 \355\206\240\352\270\200 \353\223\261 \353\213\250\354\266\225\355\202\244\354\227\220 \353"
    "\214\200\355\225\234 \354\204\244\354\240\225 \353\260\217 \355\225\240\353\213\271\354\235\204 "
    "\353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
-   "\355\225\253\355\202\244\353\245\274 \353\210\214\353\240\200\354\235\204 \353\225\214 \354\235"
-   "\274\353\260\230 \354\236\205\353\240\245\354\235\264 \354\240\234\355\225\234\353\220\230\352"
-   "\270\260 \354\240\204\354\227\220 \354\225\275\352\260\204\354\235\230 \354\247\200\354\227\260"
-   "\354\235\204 \354\266\224\352\260\200\355\225\251\353\213\210\353\213\244. \355\225\253\355\202"
-   "\244\352\260\200 \353\213\244\353\245\270 \353\217\231\354\236\221(\354\230\210: RetroPad '\354"
-   "\204\240\355\203\235' \353\262\204\355\212\274)\352\263\274 \352\262\271\354\263\220\354\204\234"
-   " \353\247\244\355\225\221\353\220\230\354\226\264 \354\236\210\354\235\204 \352\262\275\354\232"
-   "\260 \355\225\264\353\213\271 \354\236\205\353\240\245\354\235\264 \354\235\270\354\213\235\353"
-   "\220\240 \354\210\230 \354\236\210\352\262\214 \355\225\251\353\213\210\353\213\244.",
+   "\353\213\250\354\266\225\355\202\244\353\245\274 \353\210\214\353\240\200\354\235\204 \353\225"
+   "\214 \354\235\274\353\260\230 \354\236\205\353\240\245\354\235\264 \354\240\234\355\225\234\353"
+   "\220\230\352\270\260 \354\240\204\354\227\220 \354\225\275\352\260\204\354\235\230 \354\247\200"
+   "\354\227\260\354\235\204 \354\266\224\352\260\200\355\225\251\353\213\210\353\213\244. \353\213"
+   "\250\354\266\225\355\202\244\352\260\200 \353\213\244\353\245\270 \353\217\231\354\236\221(\354"
+   "\230\210: RetroPad '\354\204\240\355\203\235' \353\262\204\355\212\274)\352\263\274 \352\262\271"
+   "\354\263\220\354\204\234 \353\247\244\355\225\221\353\220\230\354\226\264 \354\236\210\354\235"
+   "\204 \352\262\275\354\232\260 \355\225\264\353\213\271 \354\236\205\353\240\245\354\235\264 \354"
+   "\235\270\354\213\235\353\220\240 \354\210\230 \354\236\210\352\262\214 \355\225\251\353\213\210"
+   "\353\213\244.",
    "\353\221\220 \354\234\240\355\230\225 \354\244\221 \355\225\230\353\202\230\354\227\220 '\353"
    "\213\250\354\266\225\355\202\244 \355\231\234\354\204\261\355\231\224'\352\260\200 \354\204\244"
    "\354\240\225\353\220\234 \352\262\275\354\232\260 \355\202\244\353\263\264\353\223\234 \353\260"
@@ -10465,21 +10774,31 @@ static const struct
    "\230\225 \353\252\250\353\221\220\354\227\220\354\204\234 \353\252\250\353\223\240 \353\213\250"
    "\354\266\225\355\202\244\353\245\274 \354\260\250\353\213\250\355\225\251\353\213\210\353\213"
    "\244.",
-   "\355\225\253\355\202\244 \354\236\205\353\240\245\354\235\204 \354\275\224\354\226\264\354\235"
-   "\230 1\353\262\210 \355\217\254\355\212\270\354\227\220 \355\225\240\353\213\271\355\225\251\353"
-   "\213\210\353\213\244. \354\275\224\354\226\264\354\235\230 1\353\262\210 \355\217\254\355\212"
-   "\270\354\227\220 \355\225\240\353\213\271\353\220\234 \354\202\254\354\232\251\354\236\220\352"
-   "\260\200 \355\225\253\355\202\244\353\245\274 \354\202\254\354\232\251\355\225\240 \354\210\230 "
-   "\354\236\210\352\262\214 \353\220\251\353\213\210\353\213\244. \354\243\274\354\235\230: \354"
-   "\275\224\354\226\264\354\235\230 1\353\262\210 \355\217\254\355\212\270\352\260\200 1\353\262"
-   "\210 \354\202\254\354\232\251\354\236\220\352\260\200 \354\225\204\353\213\214 \353\213\244\353"
-   "\245\270 \354\202\254\354\232\251\354\236\220\354\227\220\352\262\214 \355\225\240\353\213\271"
-   "\353\220\240 \352\262\275\354\232\260 \355\202\244\353\263\264\353\223\234\354\227\220\354\204"
-   "\234 \355\225\253\355\202\244\353\245\274 \354\202\254\354\232\251\355\225\240 \354\210\230 \354"
-   "\227\206\352\262\214 \353\220\251\353\213\210\353\213\244(\355\202\244\353\263\264\353\223\234 "
-   "\354\236\205\353\240\245\354\235\200 1\353\262\210 \354\202\254\354\232\251\354\236\220\354\235"
-   "\230 \354\236\205\353\240\245\354\234\274\353\241\234 \354\262\230\353\246\254\353\220\251\353"
-   "\213\210\353\213\244).",
+   "\353\213\250\354\266\225\355\202\244 \354\236\205\353\240\245\354\235\204 \354\275\224\354\226"
+   "\264\354\235\230 1\353\262\210 \355\217\254\355\212\270\354\227\220 \355\225\240\353\213\271\355"
+   "\225\251\353\213\210\353\213\244. \354\275\224\354\226\264\354\235\230 1\353\262\210 \355\217"
+   "\254\355\212\270\354\227\220 \355\225\240\353\213\271\353\220\234 \354\202\254\354\232\251\354"
+   "\236\220\352\260\200 \353\213\250\354\266\225\355\202\244\353\245\274 \354\202\254\354\232\251"
+   "\355\225\240 \354\210\230 \354\236\210\352\262\214 \353\220\251\353\213\210\353\213\244. \354"
+   "\243\274\354\235\230: \354\275\224\354\226\264\354\235\230 1\353\262\210 \355\217\254\355\212"
+   "\270\352\260\200 1\353\262\210 \354\202\254\354\232\251\354\236\220\352\260\200 \354\225\204\353"
+   "\213\214 \353\213\244\353\245\270 \354\202\254\354\232\251\354\236\220\354\227\220\352\262\214 "
+   "\355\225\240\353\213\271\353\220\240 \352\262\275\354\232\260 \355\202\244\353\263\264\353\223"
+   "\234\354\227\220\354\204\234 \353\213\250\354\266\225\355\202\244\353\245\274 \354\202\254\354"
+   "\232\251\355\225\240 \354\210\230 \354\227\206\352\262\214 \353\220\251\353\213\210\353\213\244("
+   "\355\202\244\353\263\264\353\223\234 \354\236\205\353\240\245\354\235\200 1\353\262\210 \354\202"
+   "\254\354\232\251\354\236\220\354\235\230 \354\236\205\353\240\245\354\234\274\353\241\234 \354"
+   "\262\230\353\246\254\353\220\251\353\213\210\353\213\244).",
+   "'\353\213\250\354\266\225\355\202\244 \355\231\234\354\204\261' \353\262\204\355\212\274\354\235"
+   "\264 \352\262\214\354\236\204 \353\262\204\355\212\274\354\235\264\352\270\260\353\217\204 \355"
+   "\225\240 \353\225\214(\354\230\210: \354\205\200\353\240\211\355\212\270), \353\213\250\354\266"
+   "\225\355\202\244\354\232\251\354\235\264 \354\225\204\353\213\214 \352\262\203\354\235\264 \355"
+   "\231\225\354\235\270\353\220\240 \353\225\214\352\271\214\354\247\200 \352\262\214\354\236\204"
+   "\354\227\220 \354\240\204\353\213\254\355\225\230\354\247\200 \354\225\212\354\212\265\353\213"
+   "\210\353\213\244. \354\235\264 \354\213\234\352\260\204(\353\260\200\353\246\254\354\264\210) "
+   "\353\217\231\354\225\210 \353\213\250\354\266\225\355\202\244\352\260\200 \354\227\206\354\234"
+   "\274\353\251\264 \352\262\214\354\236\204\354\227\220 \354\240\204\353\213\254\353\220\251\353"
+   "\213\210\353\213\244. 0\354\235\264\353\251\264 \353\201\225\353\213\210\353\213\244.",
    "\352\260\201 \355\217\254\355\212\270\354\235\230 \354\273\250\355\212\270\353\241\244\353\237"
    "\254\354\231\200 \355\225\264\353\213\271 \354\273\250\355\212\270\353\241\244\353\237\254\352"
    "\260\200 \354\202\254\354\232\251\355\225\230\353\212\224 \352\265\254\354\204\261\354\235\204 "
@@ -10491,10 +10810,17 @@ static const struct
    "\354\235\264 \353\271\204\355\231\234\354\204\261\355\231\224\353\220\230\354\226\264 \354\236"
    "\210\354\235\204 \353\225\214\353\212\224 \354\273\250\355\212\270\353\241\244\353\237\254 \354"
    "\236\205\353\240\245\354\235\264 \353\254\264\354\213\234\353\220\230\353\251\260, \353\251\224"
-   "\353\211\264, \355\225\253\355\202\244, \354\213\244\355\226\211\354\244\221\354\235\270 \352"
-   "\262\214\354\236\204 \353\252\250\353\221\220 \354\236\205\353\240\245\354\227\220 \353\260\230"
-   "\354\235\221\355\225\230\354\247\200 \354\225\212\352\262\214 \353\220\251\353\213\210\353\213"
-   "\244.",
+   "\353\211\264, \353\213\250\354\266\225\355\202\244, \354\213\244\355\226\211\354\244\221\354\235"
+   "\270 \352\262\214\354\236\204 \353\252\250\353\221\220 \354\236\205\353\240\245\354\227\220 \353"
+   "\260\230\354\235\221\355\225\230\354\247\200 \354\225\212\352\262\214 \353\220\251\353\213\210"
+   "\353\213\244.",
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   "'raw' \354\236\205\353\240\245 \353\223\234\353\235\274\354\235\264\353\262\204\354\227\220\354"
+   "\204\234 RetroArch \354\260\275\354\235\264 \355\231\234\354\204\261 \354\203\201\355\203\234"
+   "\352\260\200 \354\225\204\353\213\220 \353\225\214\353\217\204 \354\213\244\355\226\211 \354\244"
+   "\221\354\235\270 \352\262\214\354\236\204\354\235\264 \355\202\244\353\263\264\353\223\234\353"
+   "\245\274 \354\235\275\352\262\214 \355\225\251\353\213\210\353\213\244.",
+#endif
    "\354\235\264 \355\217\254\355\212\270\354\227\220 \355\225\240\353\213\271\353\220\234 \355\202"
    "\244\353\245\274 \354\235\275\354\226\264\354\230\254 \355\202\244\353\263\264\353\223\234\354"
    "\236\205\353\213\210\353\213\244. '\353\252\250\353\221\220'\353\212\224 \353\252\250\353\223"
@@ -10508,10 +10834,10 @@ static const struct
    "\235\264 \355\225\264\354\240\234\353\220\220\353\213\244\352\260\200 \353\213\244\354\213\234 "
    "\354\227\260\352\262\260\353\220\240 \352\262\275\354\232\260\354\227\220\353\217\204 \354\235"
    "\264 \355\217\254\355\212\270\354\227\220 \352\263\204\354\206\215 \354\227\260\352\262\260\353"
-   "\220\251\353\213\210\353\213\244. \355\225\253\355\202\244\354\231\200 \353\251\224\353\211\264"
-   "\353\212\224 \355\225\255\354\203\201 \353\252\250\353\223\240 \355\202\244\353\263\264\353\223"
-   "\234 \354\236\205\353\240\245\354\227\220 \353\260\230\354\235\221\355\225\251\353\213\210\353"
-   "\213\244.",
+   "\220\251\353\213\210\353\213\244. \353\213\250\354\266\225\355\202\244\354\231\200 \353\251\224"
+   "\353\211\264\353\212\224 \355\225\255\354\203\201 \353\252\250\353\223\240 \355\202\244\353\263"
+   "\264\353\223\234 \354\236\205\353\240\245\354\227\220 \353\260\230\354\235\221\355\225\251\353"
+   "\213\210\353\213\244.",
    "RetroArch\354\227\220\354\204\234 \354\247\200\354\233\220\355\225\240 \354\265\234\353\214\200 "
    "\354\202\254\354\232\251\354\236\220 \354\210\230\353\245\274 \354\204\244\354\240\225\355\225"
    "\251\353\213\210\353\213\244. (\354\236\254\354\213\234\354\236\221 \355\225\204\354\232\224)",
@@ -10563,25 +10889,26 @@ static const struct
    "\275\354\232\260 \354\247\200\354\227\260 \354\202\275\354\236\205\354\235\204 \354\210\230\355"
    "\226\211\355\225\251\353\213\210\353\213\244.",
    "\355\225\240\353\213\271\353\220\234 \352\262\275\354\232\260, \353\213\244\353\245\270 \353\252"
-   "\250\353\223\240 \355\225\253\355\202\244\353\212\224 '\355\225\253\355\202\244 \354\202\254\354"
-   "\232\251' \355\202\244\353\245\274 \353\210\204\353\245\270 \354\261\204\353\241\234 \354\236"
-   "\205\353\240\245\355\225\264\354\225\274 \355\225\251\353\213\210\353\213\244. \354\235\274\353"
-   "\260\230 \354\236\205\353\240\245\354\227\220 \354\230\201\355\226\245\354\235\204 \353\201\274"
-   "\354\271\230\354\247\200 \354\225\212\354\234\274\353\251\264\354\204\234 \354\273\250\355\212"
-   "\270\353\241\244\353\237\254 \353\262\204\355\212\274\354\235\204 \355\225\253\355\202\244\353"
-   "\241\234 \355\225\240\353\213\271\355\225\240 \354\210\230 \354\236\210\352\262\214 \355\225\251"
-   "\353\213\210\353\213\244. '\355\225\253\355\202\244 \354\202\254\354\232\251' \355\202\244\353"
-   "\245\274 \354\273\250\355\212\270\353\241\244\353\237\254\354\227\220\353\247\214 \355\225\240"
-   "\353\213\271\355\225\240 \352\262\275\354\232\260 \355\202\244\353\263\264\353\223\234 \355\225"
-   "\253\355\202\244\353\212\224 \354\273\250\355\212\270\353\241\244\353\237\254\354\235\230 '\355"
-   "\225\253\355\202\244 \354\202\254\354\232\251' \355\202\244\353\245\274 \353\210\204\353\245\264"
-   "\354\247\200 \354\225\212\354\225\204\353\217\204 \354\202\254\354\232\251\355\225\240 \354\210"
-   "\230 \354\236\210\354\234\274\353\251\260, \354\273\250\355\212\270\353\241\244\353\237\254\354"
-   "\231\200 \355\202\244\353\263\264\353\223\234 \353\252\250\353\221\220 \355\225\240\353\213\271"
-   "\355\225\240 \352\262\275\354\232\260 \353\221\220 \354\236\245\354\271\230\354\235\230 '\355"
-   "\225\253\355\202\244 \354\202\254\354\232\251' \355\202\244\353\212\224 \353\221\220 \354\236"
-   "\245\354\271\230 \353\252\250\353\221\220\354\227\220\354\204\234 \354\202\254\354\232\251",
-   "\353\220\240 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
+   "\250\353\223\240 \353\213\250\354\266\225\355\202\244\353\212\224 '\353\213\250\354\266\225\355"
+   "\202\244 \354\202\254\354\232\251' \355\202\244\353\245\274 \353\210\204\353\245\270 \354\261"
+   "\204\353\241\234 \354\236\205\353\240\245\355\225\264\354\225\274 \355\225\251\353\213\210\353"
+   "\213\244. \354\235\274\353\260\230 \354\236\205\353\240\245\354\227\220 \354\230\201\355\226\245"
+   "\354\235\204 \353\201\274\354\271\230\354\247\200 \354\225\212\354\234\274\353\251\264\354\204"
+   "\234 \354\273\250\355\212\270\353\241\244\353\237\254 \353\262\204\355\212\274\354\235\204 \353"
+   "\213\250\354\266\225\355\202\244\353\241\234 \355\225\240\353\213\271\355\225\240 \354\210\230 "
+   "\354\236\210\352\262\214 \355\225\251\353\213\210\353\213\244. '\353\213\250\354\266\225\355\202"
+   "\244 \354\202\254\354\232\251' \355\202\244\353\245\274 \354\273\250\355\212\270\353\241\244\353"
+   "\237\254\354\227\220\353\247\214 \355\225\240\353\213\271\355\225\240 \352\262\275\354\232\260 "
+   "\355\202\244\353\263\264\353\223\234 \353\213\250\354\266\225\355\202\244\353\212\224 \354\273"
+   "\250\355\212\270\353\241\244\353\237\254\354\235\230 '\353\213\250\354\266\225\355\202\244 \354"
+   "\202\254\354\232\251' \355\202\244\353\245\274 \353\210\204\353\245\264\354\247\200 \354\225\212"
+   "\354\225\204\353\217\204 \354\202\254\354\232\251\355\225\240 \354\210\230 \354\236\210\354\234"
+   "\274\353\251\260, \354\273\250\355\212\270\353\241\244\353\237\254\354\231\200 \355\202\244\353"
+   "\263\264\353\223\234 \353\252\250\353\221\220 \355\225\240\353\213\271\355\225\240 \352\262\275"
+   "\354\232\260 \353\221\220 \354\236\245\354\271\230\354\235\230 '\353\213\250\354\266\225\355\202"
+   "\244 \354\202\254\354\232\251' \355\202\244\353\212\224 \353\221\220 \354\236\245\354\271\230 ",
+   "\353\252\250\353\221\220\354\227\220\354\204\234 \354\202\254\354\232\251\353\220\240 \354\210"
+   "\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
    "\353\210\204\353\245\264\352\263\240 \354\236\210\354\235\204 \352\262\275\354\232\260 \353\271"
    "\250\353\246\254 \352\260\220\352\270\260\353\245\274 \354\202\254\354\232\251\355\225\251\353"
    "\213\210\353\213\244. \355\202\244\353\245\274 \353\226\274\353\251\264 \353\213\244\354\213\234"
@@ -10602,12 +10929,12 @@ static const struct
    "'\352\262\214\354\236\204 \355\217\254\354\273\244\354\212\244' \353\252\250\353\223\234\353\245"
    "\274 \354\274\234\352\261\260\353\202\230 \353\201\225\353\213\210\353\213\244. \352\262\214\354"
    "\236\204 \355\217\254\354\273\244\354\212\244 \353\252\250\353\223\234\352\260\200 \354\274\234"
-   "\354\247\200\353\251\264 \355\225\253\355\202\244\353\245\274 \354\202\254\354\232\251\355\225"
-   "\240 \354\210\230 \354\227\206\352\262\214 \353\220\230\352\263\240(\353\252\250\353\223\240 "
-   "\355\202\244\353\263\264\353\223\234 \354\236\205\353\240\245\354\235\264 \354\275\224\354\226"
-   "\264\353\241\234 \354\240\204\353\213\254\353\220\230\352\263\240) \353\247\210\354\232\260\354"
-   "\212\244\352\260\200 \354\233\200\354\247\201\354\235\264\354\247\200 \354\225\212\352\262\214 "
-   "\353\220\251\353\213\210\353\213\244.",
+   "\354\247\200\353\251\264 \353\213\250\354\266\225\355\202\244\353\245\274 \354\202\254\354\232"
+   "\251\355\225\240 \354\210\230 \354\227\206\352\262\214 \353\220\230\352\263\240(\353\252\250\353"
+   "\223\240 \355\202\244\353\263\264\353\223\234 \354\236\205\353\240\245\354\235\264 \354\275\224"
+   "\354\226\264\353\241\234 \354\240\204\353\213\254\353\220\230\352\263\240) \353\247\210\354\232"
+   "\260\354\212\244\352\260\200 \354\233\200\354\247\201\354\235\264\354\247\200 \354\225\212\352"
+   "\262\214 \353\220\251\353\213\210\353\213\244.",
    "\353\247\210\354\232\260\354\212\244 \354\236\241\352\270\260\353\245\274 \354\202\254\354\232"
    "\251\355\225\230\352\261\260\353\202\230 \354\202\254\354\232\251\355\225\264\354\240\234\355"
    "\225\251\353\213\210\353\213\244. \354\202\254\354\232\251 \354\213\234 \354\213\234\354\212\244"
@@ -10641,7 +10968,7 @@ static const struct
    "\240\204 \354\203\201\355\203\234\353\241\234 \353\220\230\353\217\214\353\246\275\353\213\210"
    "\353\213\244.",
    "\355\230\204\354\236\254 \354\204\240\355\203\235\353\220\234 \354\240\200\354\236\245 \354\271"
-   "\270\354\227\220\354\204\234 \354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354"
+   "\270\354\227\220\354\204\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354"
    "\235\274\354\235\204 \353\266\210\353\237\254\354\230\265\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\352\263\274 \353\251\224\353\211\264 \354\202\254\354\235\264\353\245"
    "\274 \354\240\204\355\231\230\355\225\251\353\213\210\353\213\244.",
@@ -10669,13 +10996,12 @@ static const struct
    "\217\254\354\235\270\355\212\270\352\271\214\354\247\200 \353\246\254\355\224\214\353\240\210"
    "\354\235\264\353\245\274 \353\271\250\353\246\254 \352\260\220\354\212\265\353\213\210\353\213"
    "\244.",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\245"
-   "\274 \354\202\254\354\232\251/\355\225\264\354\240\234\355\225\251\353\213\210\353\213\244.",
-   "\355\230\204\354\236\254 \355\231\234\354\204\261\353\220\234 \354\230\250\354\212\244\355\201"
-   "\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \353\213\244\354"
-   "\235\214 \354\202\254\354\232\251 \352\260\200\353\212\245\355\225\234 \353\240\210\354\235\264"
-   "\354\225\204\354\233\203\354\234\274\353\241\234 \354\240\204\355\231\230\355\225\251\353\213"
-   "\210\353\213\244.",
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
+   "\204 \354\202\254\354\232\251/\355\225\264\354\240\234\355\225\251\353\213\210\353\213\244.",
+   "\355\230\204\354\236\254 \355\231\234\354\204\261\353\220\234 \355\231\224\353\251\264 \353\262"
+   "\204\355\212\274\354\235\230 \353\213\244\354\235\214 \354\202\254\354\232\251 \352\260\200\353"
+   "\212\245\355\225\234 \353\240\210\354\235\264\354\225\204\354\233\203\354\234\274\353\241\234 "
+   "\354\240\204\355\231\230\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\230 \354\235\274\354\213\234\354\240\225\354\247\200\353\245"
    "\274 \354\204\244\354\240\225/\355\225\264\354\240\234\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\240\355\203\235\353\220\234 \354\240\200\354\236\245 \354\271"
@@ -10725,7 +11051,7 @@ static const struct
    "\214\353\240\210\354\235\264\354\227\220 \354\262\264\355\201\254\355\217\254\354\235\270\355"
    "\212\270\353\245\274 \354\203\235\354\204\261\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \354\204\240\355\203\235\353\220\234 \354\240\200\354\236\245 \354\271"
-   "\270\354\227\220 \354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354"
+   "\270\354\227\220 \354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354"
    "\235\204 \352\270\260\353\241\235\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \352\262\214\354\236\204\354\235\230 \355\231\224\353\251\264 \354\235"
    "\264\353\257\270\354\247\200\353\245\274 \354\272\241\354\263\220\355\225\251\353\213\210\353"
@@ -10773,12 +11099,12 @@ static const struct
    "\354\212\254\353\241\234\353\252\250\354\205\230\352\263\274 \354\235\274\353\260\230 \354\206"
    "\215\353\217\204 \354\202\254\354\235\264\353\245\274 \354\240\204\355\231\230\355\225\251\353"
    "\213\210\353\213\244.",
-   "\354\204\240\355\203\235\353\220\234 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240"
-   "\200\354\236\245 \354\271\270 \354\235\270\353\215\261\354\212\244\353\245\274 \352\260\220\354"
-   "\206\214\354\213\234\355\202\265\353\213\210\353\213\244.",
-   "\354\204\240\355\203\235\353\220\234 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240"
-   "\200\354\236\245 \354\271\270 \354\235\270\353\215\261\354\212\244\353\245\274 \354\246\235\352"
-   "\260\200\354\213\234\355\202\265\353\213\210\353\213\244.",
+   "\354\204\240\355\203\235\353\220\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271"
+   "\270 \354\235\270\353\215\261\354\212\244\353\245\274 \352\260\220\354\206\214\354\213\234\355"
+   "\202\265\353\213\210\353\213\244.",
+   "\354\204\240\355\203\235\353\220\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271"
+   "\270 \354\235\270\353\215\261\354\212\244\353\245\274 \354\246\235\352\260\200\354\213\234\355"
+   "\202\265\353\213\210\353\213\244.",
    "\354\230\250\354\212\244\355\201\254\353\246\260 \352\270\260\354\210\240\354\240\201 \355\206"
    "\265\352\263\204 \355\221\234\354\213\234\353\245\274 \354\202\254\354\232\251/\355\225\264\354"
    "\240\234\355\225\251\353\213\210\353\213\244.",
@@ -10819,11 +11145,11 @@ static const struct
 #endif
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
    "\354\234\210\353\217\204\354\232\260 \355\202\244\354\231\200 \355\225\250\352\273\230 \354\236"
-   "\205\353\240\245\353\220\230\353\212\224 \355\225\253\355\202\244\353\223\244\354\235\204 \353"
-   "\271\204\355\231\234\354\204\261\355\231\224\355\225\251\353\213\210\353\213\244.",
+   "\205\353\240\245\353\220\230\353\212\224 \353\213\250\354\266\225\355\202\244\353\223\244\354"
+   "\235\204 \353\271\204\355\231\234\354\204\261\355\231\224\355\225\251\353\213\210\353\213\244.",
 #endif
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\245"
-   "\274 \354\233\220\353\236\230 \355\231\224\353\251\264 \353\271\204\354\234\250\353\241\234 \354"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
+   "\204 \354\233\220\353\236\230 \355\231\224\353\251\264 \353\271\204\354\234\250\353\241\234 \354"
    "\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \355\231\224\353\251\264\354\234\274"
    "\353\241\234 \353\212\230\353\246\254\353\240\244\353\251\264 \353\271\204\355\231\234\354\204"
    "\261\355\231\224\355\225\251\353\213\210\353\213\244.",
@@ -10853,19 +11179,19 @@ static const struct
    "\353\245\274 \354\225\204\353\202\240\353\241\234\352\267\270 \354\212\244\355\213\261 \354\236"
    "\205\353\240\245\354\235\230 \354\244\221\354\213\254\354\240\220\354\234\274\353\241\234 \354"
    "\202\254\354\232\251\355\225\251\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\352\260\200 \355\232\214\354\240\204\354\235"
-   "\204 \354\247\200\354\233\220\355\225\240 \352\262\275\354\232\260 \354\230\244\353\262\204\353"
-   "\240\210\354\235\264\353\245\274 \354\236\220\353\217\231 \355\232\214\354\240\204\355\225\230"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\264 \355\232\214\354\240\204\354\235"
+   "\204 \354\247\200\354\233\220\355\225\240 \352\262\275\354\232\260 \355\231\224\353\251\264 \353"
+   "\262\204\355\212\274\354\235\204 \354\236\220\353\217\231 \355\232\214\354\240\204\355\225\230"
    "\354\227\254 \355\231\224\353\251\264\354\227\220 \353\247\236\354\266\245\353\213\210\353\213"
    "\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \355\201\254\352\270\260\354\231\200 UI \354"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \355\201\254\352\270\260\354\231\200 UI \354"
    "\232\224\354\206\214 \352\260\204 \352\260\204\352\262\251\354\235\204 \355\231\224\353\251\264"
    "\353\271\204\354\227\220 \353\247\236\354\266\260 \354\236\220\353\217\231\354\234\274\353\241"
    "\234 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \354\273\250\355\212\270\353"
-   "\241\244\353\237\254 \354\230\244\353\262\204\353\240\210\354\235\264\354\231\200 \355\225\250"
+   "\241\244\353\237\254 \355\231\224\353\251\264 \353\262\204\355\212\274\352\263\274 \355\225\250"
    "\352\273\230 \354\202\254\354\232\251\355\225\230\353\251\264 \354\242\213\354\212\265\353\213"
    "\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\353\245\274 \353\251\224\353\211\264 \354\225"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \353\251\224\353\211\264 \354\225"
    "\236\354\235\264 \354\225\204\353\213\214 \353\222\244\354\227\220 \355\221\234\354\213\234\355"
    "\225\251\353\213\210\353\213\244.",
    "\355\204\260\354\271\230\354\212\244\355\201\254\353\246\260\354\235\264 \353\263\264\352\263"
@@ -10895,25 +11221,25 @@ static const struct
    "\353\210\214\353\246\275\353\213\210\353\213\244. '\353\221\230 \353\213\244': \353\221\220 \353"
    "\260\251\354\213\235 \353\252\250\353\221\220 \354\202\254\354\232\251\355\225\251\353\213\210"
    "\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\353\212\224 \355\205\214\353\221\220\353\246"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\200 \355\205\214\353\221\220\353\246"
    "\254 \353\260\217 \354\230\250\354\212\244\355\201\254\353\246\260 \354\273\250\355\212\270\353"
    "\241\244\354\227\220 \354\202\254\354\232\251\353\220\251\353\213\210\353\213\244.",
-   "\353\251\224\353\211\264 \355\231\224\353\251\264\354\227\220\354\204\234 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\353\245\274 \354\210\250\352\270\260\352\263\240 \353\251\224\353"
+   "\353\251\224\353\211\264 \355\231\224\353\251\264\354\227\220\354\204\234 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\235\204 \354\210\250\352\270\260\352\263\240 \353\251\224\353"
    "\211\264 \354\242\205\353\243\214 \354\213\234\354\227\220 \353\213\244\354\213\234 \355\221\234"
    "\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\353\254\274\353\246\254\354\240\201 \354\273\250\355\212\270\353\241\244\353\237\254\352\260"
    "\200 1\353\262\210 \355\217\254\355\212\270\354\227\220 \354\227\260\352\262\260\353\220\230\353"
-   "\251\264 \354\230\244\353\262\204\353\240\210\354\235\264\353\245\274 \354\210\250\352\270\260"
+   "\251\264 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354\210\250\352\270\260"
    "\352\263\240, \354\227\260\352\262\260\354\235\264 \355\225\264\354\240\234\353\220\230\353\251"
    "\264 \353\213\244\354\213\234 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
 #if defined(ANDROID)
    "\353\254\274\353\246\254\354\240\201 \354\273\250\355\212\270\353\241\244\353\237\254\352\260"
    "\200 1\353\262\210 \355\217\254\355\212\270\354\227\220 \354\227\260\352\262\260\353\220\230\353"
-   "\251\264 \354\230\244\353\262\204\353\240\210\354\235\264\353\245\274 \354\210\250\352\271\201"
+   "\251\264 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354\210\250\352\271\201"
    "\353\213\210\353\213\244. \354\273\250\355\212\270\353\241\244\353\237\254\353\245\274 \353\266"
-   "\204\353\246\254\355\225\264\353\217\204 \354\230\244\353\262\204\353\240\210\354\235\264\352"
-   "\260\200 \353\213\244\354\213\234 \355\221\234\354\213\234\353\220\230\354\247\200 \354\225\212"
+   "\204\353\246\254\355\225\264\353\217\204 \355\231\224\353\251\264 \353\262\204\355\212\274\354"
+   "\235\264 \353\213\244\354\213\234 \355\221\234\354\213\234\353\220\230\354\247\200 \354\225\212"
    "\354\212\265\353\213\210\353\213\244.",
 #endif
    "\355\231\224\353\251\264 \353\260\226\354\235\204 \354\241\260\354\244\200\355\225\240 \354\210"
@@ -10931,7 +11257,7 @@ static const struct
    "\354\227\260\354\235\264 0 \354\235\264\354\231\270\354\235\230 \352\260\222\354\234\274\353\241"
    "\234 \354\204\244\354\240\225\353\220\230\354\226\264\354\225\274 \355\225\251\353\213\210\353"
    "\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\235\274\354\235\264\355\212\270 \352\261"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\235\274\354\235\264\355\212\270 \352\261"
    "\264 \354\236\205\353\240\245\354\235\204 \353\260\233\354\235\204 \354\275\224\354\226\264\354"
    "\235\230 \355\217\254\355\212\270\353\245\274 \354\204\240\355\203\235\355\225\251\353\213\210"
    "\353\213\244.",
@@ -10992,32 +11318,35 @@ static const struct
    "\354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \355\231\224\353\251\264\354\235"
    "\230 \354\236\221\354\235\200 \354\266\225 \352\270\270\354\235\264\354\235\230 \355\215\274\354"
    "\204\274\355\212\270\353\241\234 \355\221\234\355\230\204\353\220\251\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \354\273\250\355\212\270\353\241\244\354\235"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \354\273\250\355\212\270\353\241\244\354\235"
    "\204 \353\210\204\353\245\264\354\247\200 \354\225\212\353\212\224 \353\252\250\353\223\240 \355"
    "\204\260\354\271\230 \354\236\205\353\240\245\354\235\204 \354\275\224\354\226\264\352\260\200 "
    "\354\235\270\354\213\235\355\225\230\353\212\224 \355\217\254\354\235\270\355\214\205 \353\224"
    "\224\353\260\224\354\235\264\354\212\244 \354\236\205\353\240\245\354\234\274\353\241\234 \354"
    "\202\254\354\232\251\355\225\251\353\213\210\353\213\244.",
-   "\354\235\270\354\213\235\353\220\234 \354\236\205\353\240\245\354\235\204 \354\230\250\354\212"
-   "\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235\264\354\227\220 \355"
-   "\221\234\354\213\234\355\225\251\353\213\210\353\213\244. '\355\204\260\354\271\230'\353\212\224"
-   " \353\210\204\353\245\264\352\261\260\353\202\230 \355\201\264\353\246\255\355\225\234 \354\230"
-   "\244\353\262\204\353\240\210\354\235\264 \354\232\224\354\206\214\353\245\274 \352\260\225\354"
-   "\241\260 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. '\353\254\274\353\246\254"
-   " (\354\273\250\355\212\270\353\241\244\353\237\254)'\353\212\224 \354\227\260\352\262\260\353"
-   "\220\234 \354\273\250\355\212\270\353\241\244\353\237\254/\355\202\244\353\263\264\353\223\234"
-   "\354\227\220\354\204\234 \354\275\224\354\226\264\353\241\234 \354\240\204\353\213\254\353\220"
-   "\230\353\212\224 \354\213\244\354\240\234 \354\236\205\353\240\245\354\235\204 \352\260\225\354"
-   "\241\260 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "'\354\230\244\353\262\204\353\240\210\354\235\264\354\227\220 \354\236\205\353\240\245 \355\221"
+   "\354\235\270\354\213\235\353\220\234 \354\236\205\353\240\245\354\235\204 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\227\220 \355\221\234\354\213\234\355\225\251\353\213\210\353"
+   "\213\244. '\355\204\260\354\271\230'\353\212\224 \353\210\204\353\245\264\352\261\260\353\202"
+   "\230 \355\201\264\353\246\255\355\225\234 \355\231\224\353\251\264 \353\262\204\355\212\274 \354"
+   "\232\224\354\206\214\353\245\274 \352\260\225\354\241\260 \355\221\234\354\213\234\355\225\251"
+   "\353\213\210\353\213\244. '\353\254\274\353\246\254 (\354\273\250\355\212\270\353\241\244\353"
+   "\237\254)'\353\212\224 \354\227\260\352\262\260\353\220\234 \354\273\250\355\212\270\353\241\244"
+   "\353\237\254/\355\202\244\353\263\264\353\223\234\354\227\220\354\204\234 \354\275\224\354\226"
+   "\264\353\241\234 \354\240\204\353\213\254\353\220\230\353\212\224 \354\213\244\354\240\234 \354"
+   "\236\205\353\240\245\354\235\204 \352\260\225\354\241\260 \355\221\234\354\213\234\355\225\251"
+   "\353\213\210\353\213\244.",
+   "'\355\231\224\353\251\264 \353\262\204\355\212\274\354\227\220 \354\236\205\353\240\245 \355\221"
    "\234\354\213\234'\353\245\274 '\353\254\274\353\246\254 (\354\273\250\355\212\270\353\241\244"
    "\353\237\254)'\353\241\234 \354\204\244\354\240\225 \354\213\234 \355\231\224\353\251\264\354"
    "\227\220 \355\221\234\354\213\234\355\225\240 \354\236\205\353\240\245 \355\217\254\355\212\270"
    "\353\245\274 \354\204\240\355\203\235\355\225\251\353\213\210\353\213\244.",
-   "\354\230\250\354\212\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264\353\245\274 \354\202\254\354\232\251\355\225\240 \353\225\214 \353\247\210\354\232\260\354"
-   "\212\244 \354\273\244\354\204\234\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210"
-   "\353\213\244.",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354\202\254\354\232\251\355\225"
+   "\240 \353\225\214 \353\247\210\354\232\260\354\212\244 \354\273\244\354\204\234\353\245\274 \355"
+   "\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \352\262\214\354\236\204 \354\234"
+   "\204\352\260\200 \354\225\204\353\213\210\353\235\274 \352\270\260\352\270\260\354\235\230 \355"
+   "\204\260\354\271\230 \355\231\224\353\251\264(\354\230\210: 3DS \354\225\204\353\236\230 \355"
+   "\231\224\353\251\264)\354\227\220 \352\267\270\353\246\275\353\213\210\353\213\244.",
    "\354\273\250\355\212\270\353\241\244\353\237\254\353\245\274 \354\260\276\354\234\274\353\240"
    "\244\353\251\264 \354\225\204\353\254\264 \353\262\204\355\212\274\354\235\264\353\202\230 \353"
    "\210\204\353\245\264\354\204\270\354\232\224.",
@@ -11087,10 +11416,10 @@ static const struct
    "\212\224 \354\235\264 \353\251\224\353\211\264\353\245\274 \354\202\254\354\232\251\355\225\240 "
    "\355\225\204\354\232\224\352\260\200 \354\227\206\354\212\265\353\213\210\353\213\244.\n\354\260"
    "\270\352\263\240: \354\275\224\354\226\264\353\263\204\353\241\234 \354\236\205\353\240\245\354"
-   "\235\204 \353\263\200\352\262\275\355\225\230\353\240\244\353\251\264 \353\271\240\353\245\270 "
-   "\353\251\224\353\211\264\354\235\230 '\354\273\250\355\212\270\353\241\244' \355\225\230\354\234"
-   "\204 \353\251\224\353\211\264\353\245\274 \353\214\200\354\213\240 \354\202\254\354\232\251\355"
-   "\225\230\354\204\270\354\232\224.",
+   "\235\204 \353\263\200\352\262\275\355\225\230\353\240\244\353\251\264 \352\262\214\354\236\204 "
+   "\354\244\221 \353\251\224\353\211\264\354\235\230 '\354\273\250\355\212\270\353\241\244' \355"
+   "\225\230\354\234\204 \353\251\224\353\211\264\353\245\274 \353\214\200\354\213\240 \354\202\254"
+   "\354\232\251\355\225\230\354\204\270\354\232\224.",
    "\355\231\224\353\251\264\354\235\204 \353\217\214\353\240\244\354\204\234 \353\263\264\353\212"
    "\224 \352\262\214\354\236\204\354\227\220 \353\247\236\354\266\260 \354\213\255\354\236\220\355"
    "\202\244\354\231\200 \354\225\204\353\202\240\353\241\234\352\267\270 \354\212\244\355\213\261 "
@@ -11195,21 +11524,21 @@ static const struct
    "\352\262\275\354\232\260 \353\271\204\355\231\234\354\204\261\355\231\224\355\225\230\354\213"
    "\255\354\213\234\354\230\244.",
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \354\202\254\354\232\251 \354\244"
-   "\221 \354\230\250\354\212\244\355\201\254\353\246\260 \354\230\244\353\262\204\353\240\210\354"
-   "\235\264\353\245\274 \354\210\250\352\270\260\352\263\240, \354\212\244\355\203\200\354\235\274"
-   "\353\237\254\354\212\244 \354\236\205\353\240\245\354\235\264 2\354\264\210\352\260\204 \354\227"
-   "\206\354\235\204 \352\262\275\354\232\260 \353\213\244\354\213\234 \355\221\234\354\213\234\355"
-   "\225\251\353\213\210\353\213\244. \354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 "
-   "\355\230\270\353\262\204 \353\217\231\354\236\221\354\235\200 '\354\212\244\355\203\200\354\235"
-   "\274\353\237\254\354\212\244 \355\230\270\353\262\204\353\247\201\354\234\274\353\241\234 \354"
-   "\273\244\354\204\234 \354\235\264\353\217\231'\354\235\264 \355\231\234\354\204\261\355\231\224"
-   "\353\220\230\354\226\264 \354\236\210\354\235\204 \353\225\214\353\247\214 \354\236\205\353\240"
-   "\245\354\234\274\353\241\234 \354\262\230\353\246\254\353\220\251\353\213\210\353\213\244. \354"
-   "\212\244\355\203\200\354\235\274\353\237\254\354\212\244\353\245\274 \354\202\254\354\232\251"
-   "\355\225\230\353\251\264\354\204\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\217"
-   "\204 \353\217\231\354\213\234\354\227\220 \353\235\204\354\233\214\353\221\220\353\240\244\353"
-   "\251\264 \354\235\264 \354\204\244\354\240\225\354\235\204 \353\271\204\355\231\234\354\204\261"
-   "\355\231\224\355\225\230\354\213\255\354\213\234\354\230\244.",
+   "\221 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354\210\250\352\270\260\352"
+   "\263\240, \354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \354\236\205\353\240\245"
+   "\354\235\264 2\354\264\210\352\260\204 \354\227\206\354\235\204 \352\262\275\354\232\260 \353"
+   "\213\244\354\213\234 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. \354\212\244"
+   "\355\203\200\354\235\274\353\237\254\354\212\244 \355\230\270\353\262\204 \353\217\231\354\236"
+   "\221\354\235\200 '\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \355\230\270\353"
+   "\262\204\353\247\201\354\234\274\353\241\234 \354\273\244\354\204\234 \354\235\264\353\217\231'"
+   "\354\235\264 \355\231\234\354\204\261\355\231\224\353\220\230\354\226\264 \354\236\210\354\235"
+   "\204 \353\225\214\353\247\214 \354\236\205\353\240\245\354\234\274\353\241\234 \354\262\230\353"
+   "\246\254\353\220\251\353\213\210\353\213\244. \354\212\244\355\203\200\354\235\274\353\237\254"
+   "\354\212\244\353\245\274 \354\202\254\354\232\251\355\225\230\353\251\264\354\204\234 \355\231"
+   "\224\353\251\264 \353\262\204\355\212\274\353\217\204 \353\217\231\354\213\234\354\227\220 \353"
+   "\235\204\354\233\214\353\221\220\353\240\244\353\251\264 \354\235\264 \354\204\244\354\240\225"
+   "\354\235\204 \353\271\204\355\231\234\354\204\261\355\231\224\355\225\230\354\213\255\354\213"
+   "\234\354\230\244.",
    "\354\212\244\355\203\200\354\235\274\353\237\254\354\212\244 \355\230\270\353\262\204\353\247"
    "\201(\355\231\224\353\251\264\354\227\220 \353\213\277\354\247\200 \354\225\212\352\263\240 \352"
    "\260\200\352\271\214\354\235\264 \353\214\200\352\270\260)\354\234\274\353\241\234 \354\273\244"
@@ -11305,6 +11634,13 @@ static const struct
    "\227\220 \352\264\200\354\204\261\354\235\264 \354\240\201\354\232\251\353\220\251\353\213\210"
    "\353\213\244.",
 #endif
+   "L2\354\231\200 R2\353\245\274 \353\213\271\352\270\260\353\212\224 \354\240\225\353\217\204\353"
+   "\245\274 \355\212\270\353\246\254\352\261\260\352\260\200 \353\206\223\354\235\270 \354\234\204"
+   "\354\271\230\353\266\200\355\204\260 \354\205\211\353\213\210\353\213\244. \353\201\235\352\271"
+   "\214\354\247\200 \353\213\271\352\270\260\353\251\264 \354\240\204\354\262\264 \354\225\204\353"
+   "\202\240\353\241\234\352\267\270 \353\262\224\354\234\204\352\260\200 \353\220\230\352\263\240, "
+   "\354\240\210\353\260\230\354\235\204 \353\213\271\352\270\260\353\251\264 \353\262\204\355\212"
+   "\274\354\235\264 \353\210\214\353\246\275\353\213\210\353\213\244.",
    "\355\231\234\354\204\261\355\231\224\355\225\240 \352\262\275\354\232\260, \353\224\224\354\247"
    "\200\355\204\270 \353\260\251\355\226\245 \354\236\205\353\240\245(\354\213\255\354\236\220\355"
    "\214\250\353\223\234 \353\230\220\353\212\224 '\355\226\207\354\212\244\354\234\204\354\271\230'"
@@ -11358,6 +11694,13 @@ static const struct
    "\354\202\254\354\232\251\355\225\240 \354\273\250\355\212\270\353\241\244\353\237\254 \353\223"
    "\234\353\235\274\354\235\264\353\262\204\354\236\205\353\213\210\353\213\244. (\354\236\254\354"
    "\213\234\354\236\221 \355\225\204\354\232\224)",
+   "\354\227\205\353\215\260\354\235\264\355\212\270\353\220\234 \353\251\224\353\211\264 \354\227"
+   "\220\354\205\213\352\263\274 \354\273\250\355\212\270\353\241\244\353\237\254 \355\224\204\353"
+   "\241\234\355\225\204\354\235\204 ZIP \355\214\214\354\235\274\354\227\220\354\204\234 \353\260"
+   "\224\353\241\234 \354\235\275\354\212\265\353\213\210\353\213\244. \355\222\200\353\240\244 \354"
+   "\236\210\353\212\224 \355\214\214\354\235\274\354\235\264 \354\232\260\354\204\240\355\225\251"
+   "\353\213\210\353\213\244. \354\240\201\354\232\251\355\225\230\353\240\244\353\251\264 \353\213"
+   "\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224.",
 #ifdef HAVE_LAKKA_SWITCH
    "Nintendo Switch \354\240\204\354\232\251 \354\230\265\354\205\230\354\235\204 \354\204\244\354"
    "\240\225\355\225\251\353\213\210\353\213\244.",
@@ -11436,6 +11779,14 @@ static const struct
    "\355\204\260\353\257\270\353\204\220 \353\230\220\353\212\224 \355\214\214\354\235\274\354\227"
    "\220 \353\241\234\352\267\270\353\245\274 \352\270\260\353\241\235\355\225\240 \352\262\203\354"
    "\235\270\354\247\200 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
+   "\354\232\264\354\230\201\354\262\264\354\240\234\354\227\220 \354\275\224\354\226\264\354\231"
+   "\200 \353\251\224\353\211\264\353\245\274 \354\213\244\355\226\211\355\225\230\353\212\224 \353"
+   "\251\224\354\235\270 \354\212\244\353\240\210\353\223\234\353\245\274 \353\250\274\354\240\200 "
+   "\354\262\230\353\246\254\355\225\264 \353\213\254\353\235\274\352\263\240 \354\232\224\354\262"
+   "\255\355\225\251\353\213\210\353\213\244. \354\213\234\354\212\244\355\205\234\354\235\264 \352"
+   "\261\260\353\266\200\355\225\230\353\251\264 \352\270\260\353\263\270 \354\232\260\354\204\240"
+   "\354\210\234\354\234\204\353\245\274 \352\267\270\353\214\200\353\241\234 \354\224\201\353\213"
+   "\210\353\213\244.",
    "\352\262\200\354\203\211\353\220\234 \352\262\214\354\236\204\354\235\204 \354\213\244\355\226"
    "\211\355\225\240 \352\270\260\353\263\270 \354\275\224\354\226\264\353\245\274 \354\204\240\355"
    "\203\235\355\225\251\353\213\210\353\213\244.",
@@ -11576,6 +11927,14 @@ static const struct
    "\220\354\204\234 \353\222\244\353\241\234 \353\202\230\352\260\200\353\251\264 \353\251\224\354"
    "\235\270 \353\251\224\353\211\264\353\241\234 \353\217\214\354\225\204\354\230\244\352\262\214 "
    "\355\225\251\353\213\210\353\213\244.",
+   "\355\212\270\353\240\210\354\235\264\352\260\200 \353\213\253\355\236\214 \354\203\201\355\203"
+   "\234\354\227\220\354\204\234 \353\213\244\353\245\270 \353\224\224\354\212\244\355\201\254\353"
+   "\245\274 \352\263\240\353\245\264\353\251\264 \354\236\220\353\217\231\354\234\274\353\241\234 "
+   "\352\272\274\353\202\264\352\263\240 \354\203\210 \353\224\224\354\212\244\355\201\254\353\245"
+   "\274 \353\204\243\354\212\265\353\213\210\353\213\244. \353\201\204\353\251\264 \353\224\224\354"
+   "\212\244\355\201\254\353\245\274 \352\263\240\353\245\264\352\270\260 \354\240\204\354\227\220 "
+   "\354\247\201\354\240\221 \352\272\274\353\202\264\354\225\274 \355\225\251\353\213\210\353\213"
+   "\244.",
    "\354\225\214\353\246\274 \354\260\275\352\263\274 \355\231\224\353\251\264 \355\202\244\353\263"
    "\264\353\223\234 \353\222\244\354\235\230 \353\251\224\353\211\264\353\245\274 \355\235\220\353"
    "\246\254\352\262\214 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244 (\353\271\204"
@@ -11585,6 +11944,17 @@ static const struct
    "\354\225\204\353\236\230 \355\231\224\353\251\264 \353\251\224\353\211\264\354\235\230 \354\204"
    "\244\354\240\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
 #endif
+   "\353\260\224\353\200\220 \354\204\244\354\240\225\352\260\222\354\227\220 \354\236\205\355\236"
+   "\220 \354\203\211\354\235\204 \354\240\225\355\225\251\353\213\210\353\213\244. \353\201\204\353"
+   "\251\264 \354\235\274\353\260\230 \352\270\200\354\236\220\354\203\211\354\235\204 \354\224\201"
+   "\353\213\210\353\213\244. \354\236\220\353\217\231\354\235\200 \354\236\230 \353\263\264\354\235"
+   "\264\353\212\224 \354\203\211\354\235\204 \352\263\240\353\245\264\352\263\240, \354\247\201\354"
+   "\240\221 \354\240\225\355\225\230\353\240\244\353\251\264 #RRGGBB \355\230\225\354\213\235\354"
+   "\234\274\353\241\234 \354\236\205\353\240\245\355\225\230\354\204\270\354\232\224.",
+   "\353\260\224\353\200\220 \354\204\244\354\240\225\354\235\204 \354\240\204\354\262\264 \354\204"
+   "\244\354\240\225\352\263\274 \353\271\204\352\265\220\355\225\240\354\247\200, RetroArch \352"
+   "\270\260\353\263\270\352\260\222\352\263\274 \353\271\204\352\265\220\355\225\240\354\247\200 "
+   "\352\263\240\353\246\205\353\213\210\353\213\244.",
    "\353\252\250\353\223\240 \352\265\254\354\204\261 \352\264\200\353\240\250 \354\204\244\354\240"
    "\225\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\354\202\254\354\232\251\355\225\240 \353\251\224\353\211\264 \353\223\234\353\235\274\354\235"
@@ -11593,19 +11963,40 @@ static const struct
    "\353\252\250\353\223\240 \352\265\254\354\204\261 \352\264\200\353\240\250 \354\204\244\354\240"
    "\225\354\235\204 \354\210\250\352\262\250\354\204\234 \354\204\244\354\240\225\354\235\204 \353"
    "\263\264\355\230\270\355\225\251\353\213\210\353\213\244.",
+   "\352\263\240\353\245\270 \354\240\225\353\240\254 \352\270\260\354\244\200\354\227\220 \353\224"
+   "\260\353\235\274 Z\354\227\220\354\204\234 A, \354\265\234\354\213\240\354\210\234, \355\201\260"
+   " \352\262\203\353\266\200\355\204\260 \354\210\234\354\204\234\353\241\234 \355\221\234\354\213"
+   "\234\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204 \355\203\220\354\203\211 \354\244\221 \355\214\214\354\235\274 \355\231"
    "\225\354\236\245\354\236\220\353\245\274 \355\221\234\354\213\234\355\225\240 \354\247\200 \354"
    "\227\254\353\266\200\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244. "
-   "\354\205\260\354\235\264\353\215\224, \354\230\244\353\262\204\353\240\210\354\235\264, \352\265"
-   "\254\354\204\261, \352\270\260\355\203\200 \354\204\244\354\240\225 \355\214\214\354\235\274 "
-   "\353\223\261\354\235\230 \355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260\353\212"
+   "\354\205\260\354\235\264\353\215\224, \355\231\224\353\251\264 \353\262\204\355\212\274, \352"
+   "\265\254\354\204\261, \352\270\260\355\203\200 \354\204\244\354\240\225 \355\214\214\354\235\274"
+   " \353\223\261\354\235\230 \355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260\353\212"
    "\224 \355\225\255\354\203\201 \355\231\225\354\236\245\354\236\220\353\245\274 \355\221\234\354"
    "\213\234\355\225\251\353\213\210\353\213\244.",
    "\355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260 \354\204\244\354\240\225\354\235"
    "\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\355\214\214\354\235\274\354\235\204 \354\235\264\353\246\204, \354\210\230\354\240\225\355\225"
+   "\234 \353\202\240\354\247\234, \355\201\254\352\270\260, \355\231\225\354\236\245\354\236\220 "
+   "\354\210\234\354\234\274\353\241\234 \354\240\225\353\240\254\355\225\251\353\213\210\353\213"
+   "\244. \355\217\264\353\215\224\353\212\224 \355\225\255\354\203\201 \353\250\274\354\240\200 "
+   "\353\202\230\354\230\265\353\213\210\353\213\244.",
+   "\355\214\214\354\235\274\354\235\204 \353\252\251\353\241\235\354\234\274\353\241\234 \353\263"
+   "\274\354\247\200, \353\257\270\353\246\254\353\263\264\352\270\260\352\260\200 \354\236\210\353"
+   "\212\224 \355\203\200\354\235\274\353\241\234 \353\263\274\354\247\200 \352\263\240\353\246\205"
+   "\353\213\210\353\213\244.",
    "\352\270\260\353\263\270 \353\251\224\353\211\264 \353\260\260\352\262\275\355\231\224\353\251"
    "\264\354\235\230 \355\210\254\353\252\205\353\217\204\353\245\274 \353\263\200\352\262\275\355"
    "\225\251\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\354\235\264 \354\213\244\355\226\211 \354\244\221\354\235\274 \353\225"
+   "\214 \353\251\224\353\211\264\352\260\200 \354\233\200\354\247\201\354\235\264\353\212\224 \354"
+   "\206\215\353\217\204\354\236\205\353\213\210\353\213\244. '\355\231\224\353\251\264 \354\206\215"
+   "\353\217\204\354\227\220 \353\247\236\354\266\244'\354\235\200 \355\231\224\353\251\264 \354\243"
+   "\274\354\202\254\354\234\250\353\241\234, '\352\262\214\354\236\204 \354\206\215\353\217\204\354"
+   "\227\220 \353\247\236\354\266\244'\354\235\200 \352\262\214\354\236\204\354\235\230 \355\224\204"
+   "\353\240\210\354\236\204 \354\206\215\353\217\204\353\241\234 \353\251\224\353\211\264\353\245"
+   "\274 \354\213\244\355\226\211\355\225\251\353\213\210\353\213\244.",
    "HDR \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \354\202\254\354\232\251 \354"
    "\213\234 \353\251\224\353\211\264\354\235\230 \353\260\235\352\270\260(cd/m2, \353\213\210\355"
    "\212\270)\354\236\205\353\213\210\353\213\244. \354\204\244\354\240\225 > \353\271\204\353\224"
@@ -11662,9 +12053,10 @@ static const struct
    "\353\251\224\353\211\264\352\260\200 \355\225\255\354\203\201 \354\230\254\353\260\224\353\245"
    "\270 \355\231\224\353\251\264\353\271\204\353\241\234 \355\221\234\354\213\234\353\220\230\353"
    "\217\204\353\241\235 \355\225\264\354\243\274\353\271\204\353\213\244. \355\225\264\354\240\234"
-   "\355\225\230\353\251\264 \353\271\240\353\245\270 \353\251\224\353\211\264\352\260\200 \355\230"
-   "\204\354\236\254 \352\262\214\354\236\204\354\227\220 \353\247\236\354\266\260 \353\212\230\353"
-   "\240\244\354\240\270\354\204\234 \355\221\234\354\213\234\353\220\251\353\213\210\353\213\244.",
+   "\355\225\230\353\251\264 \352\262\214\354\236\204 \354\244\221 \353\251\224\353\211\264\352\260"
+   "\200 \355\230\204\354\236\254 \352\262\214\354\236\204\354\227\220 \353\247\236\354\266\260 \353"
+   "\212\230\353\240\244\354\240\270\354\204\234 \355\221\234\354\213\234\353\220\251\353\213\210"
+   "\353\213\244.",
    "\353\251\224\353\211\264 \353\260\260\352\262\275\354\235\230 \354\262\264\355\201\254 \353\254"
    "\264\353\212\254 \355\214\250\355\204\264\354\235\204 \352\265\265\352\262\214 \352\267\270\353"
    "\246\275\353\213\210\353\213\244.",
@@ -11751,21 +12143,22 @@ static const struct
    "\204 \355\231\224\353\251\264 \355\225\264\354\203\201\353\217\204\354\227\220 \353\247\236\352"
    "\262\214 \354\266\225\354\206\214\355\225\230\353\212\224 \353\260\251\353\262\225\354\236\205"
    "\353\213\210\353\213\244.",
-   "\353\271\240\353\245\270 \353\251\224\353\211\264 \355\231\234\354\204\261 \354\213\234 \352\262"
-   "\214\354\236\204\354\235\204 \353\260\260\352\262\275 \355\231\224\353\251\264\354\234\274\353"
-   "\241\234 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. \354\235\264 \354\204\244"
-   "\354\240\225\354\235\204 \353\263\200\352\262\275\355\225\230\353\251\264 \355\205\214\353\247"
-   "\210 \354\203\211\354\203\201\354\235\264 \353\213\254\353\235\274\354\247\210 \354\210\230 \354"
-   "\236\210\354\212\265\353\213\210\353\213\244.",
-   "\353\271\240\353\245\270 \353\251\224\353\211\264\354\227\220\354\204\234 '\354\203\201\355\203"
-   "\234\354\240\200\354\236\245' \353\230\220\353\212\224 '\354\203\201\355\203\234\354\240\200\354"
-   "\236\245 \353\266\210\353\237\254\354\230\244\352\270\260' \354\213\244\355\226\211 \355\233\204"
-   " \354\236\220\353\217\231\354\234\274\353\241\234 \353\251\224\353\211\264\353\245\274 \353\213"
-   "\253\352\263\240 \355\230\204\354\236\254 \352\262\214\354\236\204\354\235\204 \354\235\264\354"
-   "\226\264\355\225\251\353\213\210\353\213\244. \355\225\264\354\240\234 \354\213\234 \353\202\256"
-   "\354\235\200 \354\204\261\353\212\245\354\235\230 \352\270\260\352\270\260\354\227\220\354\204"
-   "\234 \354\203\201\355\203\234\354\240\200\354\236\245 \354\204\261\353\212\245\354\235\204 \352"
-   "\260\234\354\204\240 \355\225\240 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204 \354\244\221 \353\251\224\353\211\264 \355\231\234\354\204\261 \354\213"
+   "\234 \352\262\214\354\236\204\354\235\204 \353\260\260\352\262\275 \355\231\224\353\251\264\354"
+   "\234\274\353\241\234 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. \354\235\264 "
+   "\354\204\244\354\240\225\354\235\204 \353\263\200\352\262\275\355\225\230\353\251\264 \355\205"
+   "\214\353\247\210 \354\203\211\354\203\201\354\235\264 \353\213\254\353\235\274\354\247\210 \354"
+   "\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204 \354\244\221 \353\251\224\353\211\264\354\227\220\354\204\234 '\354\210"
+   "\234\352\260\204 \354\240\200\354\236\245' \353\230\220\353\212\224 '\354\210\234\352\260\204 "
+   "\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270\260' \354\213\244\355\226"
+   "\211 \355\233\204 \354\236\220\353\217\231\354\234\274\353\241\234 \353\251\224\353\211\264\353"
+   "\245\274 \353\213\253\352\263\240 \355\230\204\354\236\254 \352\262\214\354\236\204\354\235\204 "
+   "\354\235\264\354\226\264\355\225\251\353\213\210\353\213\244. \355\225\264\354\240\234 \354\213"
+   "\234 \353\202\256\354\235\200 \354\204\261\353\212\245\354\235\230 \352\270\260\352\270\260\354"
+   "\227\220\354\204\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\204\261\353\212\245"
+   "\354\235\204 \352\260\234\354\204\240 \355\225\240 \354\210\230 \354\236\210\354\212\265\353\213"
+   "\210\353\213\244.",
    "\353\251\224\353\211\264\354\203\201\354\235\230 \354\202\254\354\232\251\354\236\220 \354\235"
    "\270\355\204\260\355\216\230\354\235\264\354\212\244 \355\201\254\352\270\260\353\245\274 \354"
    "\241\260\354\240\210\355\225\251\353\213\210\353\213\244.",
@@ -11886,6 +12279,14 @@ static const struct
    "\250\352\273\230 \353\260\230\353\263\265 \354\236\254\354\203\235\353\220\230\353\251\260 \353"
    "\257\270\353\246\254\353\263\264\352\270\260\352\260\200 \353\213\253\355\236\210\353\251\264 "
    "\355\225\250\352\273\230 \354\240\225\354\247\200\353\220\251\353\213\210\353\213\244.",
+   "\354\233\200\354\247\201\354\235\264\353\212\224 \353\257\270\353\246\254\353\263\264\352\270"
+   "\260\353\245\274 \353\224\224\354\275\224\353\224\251\355\225\240 \353\225\214 \354\223\270 \354"
+   "\212\244\353\240\210\353\223\234 \354\210\230\354\236\205\353\213\210\353\213\244. \353\247\216"
+   "\354\235\204\354\210\230\353\241\235 \355\201\260 \353\257\270\353\246\254\353\263\264\352\270"
+   "\260\352\260\200 \353\266\200\353\223\234\353\237\275\352\262\214 \354\236\254\354\203\235\353"
+   "\220\251\353\213\210\353\213\244. \352\262\214\354\236\204 \354\213\244\355\226\211 \354\244\221"
+   "\354\227\220\353\212\224 \355\225\234 \352\260\234\353\247\214 \354\224\201\353\213\210\353\213"
+   "\244.",
    "\354\247\200\354\240\225\353\220\234 \352\260\222\353\263\264\353\213\244 \354\236\221\354\235"
    "\200 \355\201\254\352\270\260\354\235\230 \353\257\270\353\246\254\353\263\264\352\270\260 \354"
    "\235\264\353\257\270\354\247\200\353\245\274 \354\236\220\353\217\231\354\234\274\353\241\234 "
@@ -12321,7 +12722,7 @@ static const struct
    "\354\236\205\353\240\245 \353\246\254\353\247\265 \355\214\214\354\235\274\354\235\204 \353\266"
    "\210\353\237\254\354\230\254 \353\225\214 \355\231\224\353\251\264 \353\251\224\354\213\234\354"
    "\247\200\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \355\225\230\352\261\260\353\202"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \355\225\230\352\261\260\353\202"
    "\230 \353\266\210\353\237\254\354\230\254 \353\225\214 \355\231\224\353\251\264\354\227\220 \353"
    "\251\224\354\213\234\354\247\200\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210"
    "\353\213\244.",
@@ -12349,9 +12750,9 @@ static const struct
    "RetroArch\354\232\251 \354\225\240\353\223\234\354\230\250, \352\265\254\354\204\261\354\232\224"
    "\354\206\214 \353\260\217 \352\262\214\354\236\204\354\235\204 \353\213\244\354\232\264\353\241"
    "\234\353\223\234\355\225\251\353\213\210\353\213\244.",
-   "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \354\230\244\353\262\204\353\240"
-   "\210\354\235\264 \353\260\217 \355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353"
-   "\240\210\354\235\264, \354\230\250\354\212\244\355\201\254\353\246\260 \354\225\214\353\246\274 "
+   "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \355\231\224\353\251\264 \353\262"
+   "\204\355\212\274 \353\260\217 \355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353"
+   "\262\204\355\212\274, \354\230\250\354\212\244\355\201\254\353\246\260 \354\225\214\353\246\274 "
    "\354\204\244\354\240\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213"
    "\244.",
    "\354\230\250\354\212\244\355\201\254\353\246\260 \354\225\214\353\246\274\354\235\204 \354\241"
@@ -12359,94 +12760,94 @@ static const struct
    "\355\212\271\354\240\225 \355\230\225\354\213\235\354\235\230 \354\225\214\353\246\274 \355\221"
    "\234\354\213\234 \354\234\240\353\254\264\353\245\274 \354\204\244\354\240\225\355\225\251\353"
    "\213\210\353\213\244.",
-   "\353\262\240\354\240\244\352\263\274 \354\230\250\354\212\244\355\201\254\353\246\260 \354\273"
-   "\250\355\212\270\353\241\244\354\235\204 \354\241\260\354\240\225\355\225\251\353\213\210\353"
-   "\213\244.",
+   "\355\231\224\353\251\264\354\227\220 \353\202\230\354\230\244\353\212\224 \353\262\204\355\212"
+   "\274\354\235\230 \353\252\250\354\226\221, \355\201\254\352\270\260, \354\234\204\354\271\230"
+   "\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244.",
    "\353\271\204\353\224\224\354\230\244 \353\240\210\354\235\264\354\225\204\354\233\203\354\235"
    "\204 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244.",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\212"
-   "\224 \354\235\264 \355\217\264\353\215\224\354\227\220 \354\240\200\354\236\245\353\220\251\353"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
+   "\200 \354\235\264 \355\217\264\353\215\224\354\227\220 \354\240\200\354\236\245\353\220\251\353"
    "\213\210\353\213\244.",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\354\235"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
    "\230 \353\252\250\353\223\240 UI \354\232\224\354\206\214\354\235\230 \353\266\210\355\210\254"
    "\353\252\205\353\217\204\354\236\205\353\213\210\353\213\244.",
    "\355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260\354\227\220\354\204\234 \355\202"
-   "\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\245\274 \354"
+   "\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354"
    "\204\240\355\203\235\355\225\251\353\213\210\353\213\244.",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\353\245"
-   "\274 \354\204\240\355\203\235\355\225\230\352\263\240 \354\241\260\354\240\225\355\225\251\353"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
+   "\204 \354\204\240\355\203\235\355\225\230\352\263\240 \354\241\260\354\240\225\355\225\251\353"
    "\213\210\353\213\244.",
    "\352\260\200\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \355\231\224\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \355\231\224\353"
    "\251\264\353\271\204 \353\263\264\354\240\225 \354\210\230\354\271\230\354\236\205\353\213\210"
-   "\353\213\244. \352\260\222\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\354\235\230 \353\204\210\353\271\204\352\260\200 \353\212\230\354"
+   "\353\213\244. \352\260\222\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\235\230 \353\204\210\353\271\204\352\260\200 \353\212\230\354"
    "\226\264\353\202\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 "
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \353\204\210\353\271\204\352\260"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \353\204\210\353\271\204\352\260"
    "\200 \354\244\204\354\226\264\353\223\255\353\213\210\353\213\244.",
    "\354\204\270\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \355\231\224\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \355\231\224\353"
    "\251\264\353\271\204 \353\263\264\354\240\225 \354\210\230\354\271\230\354\236\205\353\213\210"
-   "\353\213\244. \352\260\222\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\354\235\230 \353\206\222\354\235\264\352\260\200 \353\212\230\354"
+   "\353\213\244. \352\260\222\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\235\230 \353\206\222\354\235\264\352\260\200 \353\212\230\354"
    "\226\264\353\202\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 "
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \353\206\222\354\235\264\352\260"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \353\206\222\354\235\264\352\260"
    "\200 \354\244\204\354\226\264\353\223\255\353\213\210\353\213\244.",
    "\352\270\260\353\263\270 \354\202\254\354\240\204 \354\204\244\354\240\225\354\234\274\353\241"
    "\234 \353\217\214\354\225\204\352\260\200\352\270\260 \354\240\204\354\227\220 \354\213\234\354"
-   "\212\244\355\205\234 \354\235\264\353\246\204\354\227\220 \353\224\260\353\235\274 \354\230\244"
-   "\353\262\204\353\240\210\354\235\264\353\245\274 \353\241\234\353\223\234\355\225\230\353\212"
-   "\224 \352\262\203\354\235\204 \354\204\240\355\230\270\355\225\251\353\213\210\353\213\244. \354"
-   "\230\244\353\262\204\353\240\210\354\235\264 \354\202\254\354\240\204 \354\204\244\354\240\225"
+   "\212\244\355\205\234 \354\235\264\353\246\204\354\227\220 \353\224\260\353\235\274 \355\231\224"
+   "\353\251\264 \353\262\204\355\212\274\354\235\204 \353\241\234\353\223\234\355\225\230\353\212"
+   "\224 \352\262\203\354\235\204 \354\204\240\355\230\270\355\225\251\353\213\210\353\213\244. \355"
+   "\231\224\353\251\264 \353\262\204\355\212\274 \354\202\254\354\240\204 \354\204\244\354\240\225"
    "\354\227\220 \353\214\200\355\225\234 \354\230\244\353\262\204\353\235\274\354\235\264\353\223"
    "\234\352\260\200 \354\204\244\354\240\225\353\220\234 \352\262\275\354\232\260 \353\254\264\354"
    "\213\234\353\220\251\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\352\260\200 \354\240\200\354\236\245\353\220"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\264 \354\240\200\354\236\245\353\220"
    "\230\353\212\224 \355\217\264\353\215\224\354\236\205\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\227\220\354\204\234 \353\263\264\353\202"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\227\220\354\204\234 \353\263\264\353\202"
    "\264\353\212\224 \353\235\274\354\235\264\355\212\270 \352\261\264 \354\236\205\353\240\245\354"
    "\235\204 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\227\220\354\204\234 \353\263\264\353\202"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\227\220\354\204\234 \353\263\264\353\202"
    "\264\353\212\224 \353\247\210\354\232\260\354\212\244 \354\236\205\353\240\245\354\235\204 \354"
    "\204\244\354\240\225\355\225\251\353\213\210\353\213\244. \354\260\270\352\263\240: 1/2/3 \354"
    "\206\220\352\260\200\353\235\275 \353\217\231\354\213\234 \353\210\204\353\245\264\352\270\260"
    "\353\212\224 \352\260\201\352\260\201 \354\231\274\354\252\275/\354\230\244\353\245\270\354\252"
    "\275/\352\260\200\354\232\264\353\215\260 \353\247\210\354\232\260\354\212\244 \353\262\204\355"
    "\212\274\354\235\204 \353\210\204\353\246\205\353\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \353\252\250\353\223\240 UI \354"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \353\252\250\353\223\240 UI \354"
    "\232\224\354\206\214\354\227\220 \353\214\200\355\225\234 \353\266\210\355\210\254\353\252\205"
    "\353\217\204\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
-   "\355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260\354\227\220\354\204\234 \354\230"
-   "\244\353\262\204\353\240\210\354\235\264\353\245\274 \354\204\240\355\203\235\355\225\251\353"
+   "\355\214\214\354\235\274 \355\203\220\354\203\211\352\270\260\354\227\220\354\204\234 \355\231"
+   "\224\353\251\264 \353\262\204\355\212\274\354\235\204 \354\204\240\355\203\235\355\225\251\353"
    "\213\210\353\213\244.",
-   "\352\260\200\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\354\227\220 \354\202\254\354\232\251\355\225\240 \353\252\250\353"
+   "\352\260\200\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\227\220 \354\202\254\354\232\251\355\225\240 \353\252\250\353"
    "\223\240 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \355\201\254\352\270"
    "\260\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
-   "\354\204\270\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\230\244\353\262"
-   "\204\353\240\210\354\235\264\354\227\220 \354\202\254\354\232\251\355\225\240 \353\252\250\353"
+   "\354\204\270\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \355\231\224\353\251"
+   "\264 \353\262\204\355\212\274\354\227\220 \354\202\254\354\232\251\355\225\240 \353\252\250\353"
    "\223\240 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \355\201\254\352\270"
    "\260\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
    "\352\260\200\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \352\260\200\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \352\260\200\353"
    "\241\234 \354\230\244\355\224\204\354\205\213\354\236\205\353\213\210\353\213\244. \352\260\222"
-   "\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264\352\260\200 \354\230\244\353\245\270\354\252\275\354\234\274\353\241\234 \354\235\264\353"
+   "\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251\264 \353\262\204\355\212"
+   "\274\354\235\264 \354\230\244\353\245\270\354\252\275\354\234\274\353\241\234 \354\235\264\353"
    "\217\231\355\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 "
-   "\354\230\244\353\262\204\353\240\210\354\235\264\352\260\200 \354\231\274\354\252\275\354\234"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\264 \354\231\274\354\252\275\354\234"
    "\274\353\241\234 \354\235\264\353\217\231\355\225\251\353\213\210\353\213\244.",
    "\354\204\270\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \352\260\200\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \352\260\200\353"
    "\241\234 \354\230\244\355\224\204\354\205\213\354\236\205\353\213\210\353\213\244. \352\260\222"
-   "\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264\352\260\200 \354\230\244\353\245\270\354\252\275\354\234\274\353\241\234 \354\235\264\353"
+   "\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251\264 \353\262\204\355\212"
+   "\274\354\235\264 \354\230\244\353\245\270\354\252\275\354\234\274\353\241\234 \354\235\264\353"
    "\217\231\355\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 "
-   "\354\230\244\353\262\204\353\240\210\354\235\264\352\260\200 \354\231\274\354\252\275\354\234"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274\354\235\264 \354\231\274\354\252\275\354\234"
    "\274\353\241\234 \354\235\264\353\217\231\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \355\224\204\353\246\254\354\205\213\354\227\220\354\204\234 \354\247"
    "\200\354\233\220\353\220\240 \352\262\275\354\232\260, \352\260\200\353\241\234 \355\231\224\353"
-   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \354\230\244\353\262\204"
-   "\353\240\210\354\235\264 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
+   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \355\231\224\353\251\264 "
+   "\353\262\204\355\212\274 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
    "\231\274\354\252\275 \354\240\210\353\260\230\352\263\274 \354\230\244\353\245\270\354\252\275 "
    "\354\240\210\353\260\230 \354\202\254\354\235\264 \352\260\204\352\262\251\354\235\230 \355\201"
    "\254\352\270\260\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \352"
@@ -12456,8 +12857,8 @@ static const struct
    "\213\210\353\213\244.",
    "\355\230\204\354\236\254 \355\224\204\353\246\254\354\205\213\354\227\220\354\204\234 \354\247"
    "\200\354\233\220\353\220\240 \352\262\275\354\232\260, \354\204\270\353\241\234 \355\231\224\353"
-   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \354\230\244\353\262\204"
-   "\353\240\210\354\235\264 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
+   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \355\231\224\353\251\264 "
+   "\353\262\204\355\212\274 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
    "\231\274\354\252\275 \354\240\210\353\260\230\352\263\274 \354\230\244\353\245\270\354\252\275 "
    "\354\240\210\353\260\230 \354\202\254\354\235\264 \352\260\204\352\262\251\354\235\230 \355\201"
    "\254\352\270\260\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \352"
@@ -12466,25 +12867,25 @@ static const struct
    "\264\353\251\264 \352\260\204\352\262\251\354\235\264 \354\244\204\354\226\264\353\223\255\353"
    "\213\210\353\213\244.",
    "\352\260\200\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \354\204\270\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \354\204\270\353"
    "\241\234 \354\230\244\355\224\204\354\205\213\354\236\205\353\213\210\353\213\244. \352\260\222"
-   "\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264\352\260\200 \354\234\204\354\252\275\354\234\274\353\241\234 \354\235\264\353\217\231\355"
-   "\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 \354\230\244"
-   "\353\262\204\353\240\210\354\235\264\352\260\200 \354\225\204\353\236\230\354\252\275\354\234"
+   "\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251\264 \353\262\204\355\212"
+   "\274\354\235\264 \354\234\204\354\252\275\354\234\274\353\241\234 \354\235\264\353\217\231\355"
+   "\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 \355\231\224"
+   "\353\251\264 \353\262\204\355\212\274\354\235\264 \354\225\204\353\236\230\354\252\275\354\234"
    "\274\353\241\234 \354\235\264\353\217\231\355\225\251\353\213\210\353\213\244.",
    "\354\204\270\353\241\234 \355\231\224\353\251\264\354\227\220\354\204\234 \354\202\254\354\232"
-   "\251\355\225\240 \354\230\244\353\262\204\353\240\210\354\235\264\354\235\230 \354\204\270\353"
+   "\251\355\225\240 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235\230 \354\204\270\353"
    "\241\234 \354\230\244\355\224\204\354\205\213\354\236\205\353\213\210\353\213\244. \352\260\222"
-   "\354\235\204 \355\202\244\354\232\260\353\251\264 \354\230\244\353\262\204\353\240\210\354\235"
-   "\264\352\260\200 \354\234\204\354\252\275\354\234\274\353\241\234 \354\235\264\353\217\231\355"
-   "\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 \354\230\244"
-   "\353\262\204\353\240\210\354\235\264\352\260\200 \354\225\204\353\236\230\354\252\275\354\234"
+   "\354\235\204 \355\202\244\354\232\260\353\251\264 \355\231\224\353\251\264 \353\262\204\355\212"
+   "\274\354\235\264 \354\234\204\354\252\275\354\234\274\353\241\234 \354\235\264\353\217\231\355"
+   "\225\230\352\263\240, \352\260\222\354\235\204 \354\244\204\354\235\264\353\251\264 \355\231\224"
+   "\353\251\264 \353\262\204\355\212\274\354\235\264 \354\225\204\353\236\230\354\252\275\354\234"
    "\274\353\241\234 \354\235\264\353\217\231\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \355\224\204\353\246\254\354\205\213\354\227\220\354\204\234 \354\247"
    "\200\354\233\220\353\220\240 \352\262\275\354\232\260, \352\260\200\353\241\234 \355\231\224\353"
-   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \354\230\244\353\262\204"
-   "\353\240\210\354\235\264 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
+   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \355\231\224\353\251\264 "
+   "\353\262\204\355\212\274 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
    "\234\204\354\252\275 \354\240\210\353\260\230\352\263\274 \354\225\204\353\236\230\354\252\275 "
    "\354\240\210\353\260\230 \354\202\254\354\235\264 \352\260\204\352\262\251\354\235\230 \355\201"
    "\254\352\270\260\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \352"
@@ -12494,8 +12895,8 @@ static const struct
    "\213\210\353\213\244.",
    "\355\230\204\354\236\254 \355\224\204\353\246\254\354\205\213\354\227\220\354\204\234 \354\247"
    "\200\354\233\220\353\220\240 \352\262\275\354\232\260, \354\204\270\353\241\234 \355\231\224\353"
-   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \354\230\244\353\262\204"
-   "\353\240\210\354\235\264 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
+   "\251\264\354\227\220\354\204\234 \354\202\254\354\232\251\355\225\240 \355\231\224\353\251\264 "
+   "\353\262\204\355\212\274 UI \352\265\254\354\204\261\354\232\224\354\206\214\354\235\230 \354"
    "\234\204\354\252\275 \354\240\210\353\260\230\352\263\274 \354\225\204\353\236\230\354\252\275 "
    "\354\240\210\353\260\230 \354\202\254\354\235\264 \352\260\204\352\262\251\354\235\230 \355\201"
    "\254\352\270\260\353\245\274 \354\241\260\354\240\225\355\225\251\353\213\210\353\213\244. \352"
@@ -12732,9 +13133,9 @@ static const struct
    "\235\204 \354\244\204 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
    "'\354\265\234\352\267\274 \354\213\244\355\226\211', '\354\235\264\353\257\270\354\247\200', '"
    "\354\235\214\354\225\205', '\353\217\231\354\230\201\354\203\201'\354\235\204 \354\240\234\354"
-   "\231\270\355\225\234 \352\262\214\354\236\204 \352\262\214\354\236\204 \353\252\251\353\241\235"
-   "\354\235\204 \354\225\214\355\214\214\353\262\263 \354\210\234\354\204\234\353\241\234 \354\240"
-   "\225\353\240\254\355\225\251\353\213\210\353\213\244.",
+   "\231\270\355\225\234 \352\262\214\354\236\204 \353\252\251\353\241\235\354\235\204 \354\225\214"
+   "\355\214\214\353\262\263 \354\210\234\354\204\234\353\241\234 \354\240\225\353\240\254\355\225"
+   "\251\353\213\210\353\213\244.",
    "'\354\265\234\352\267\274 \354\213\244\355\226\211' \355\203\200\354\236\204\354\212\244\355\203"
    "\254\355\224\204 \354\240\225\353\263\264\354\227\220 \355\221\234\354\213\234\353\220\230\353"
    "\212\224 \353\202\240\354\247\234 \353\260\217 \354\213\234\352\260\204\354\235\230 \355\230\225"
@@ -12750,6 +13151,10 @@ static const struct
    "\227\220\354\204\234 \354\213\244\355\226\211\354\213\234\352\260\204 \353\241\234\352\267\270 "
    "\354\240\200\354\236\245\354\235\264 \355\231\234\354\204\261\355\231\224\353\220\230\354\226"
    "\264 \354\236\210\354\226\264\354\225\274\355\225\251\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\354\235\230 \354\247\200\354\227\255\354\227\220 \353\247\236\353\212"
+   "\224 \355\221\234\354\247\200 \352\267\270\353\246\274\354\235\264 \354\227\206\354\234\274\353"
+   "\251\264 \353\213\244\353\245\270 \354\247\200\354\227\255\354\235\230 \352\267\270\353\246\274"
+   "\354\235\204 \353\263\264\354\227\254 \354\244\215\353\213\210\353\213\244.",
    "\355\231\234\354\204\261\355\231\224\355\225\240 \352\262\275\354\232\260, \355\225\255\353\252"
    "\251\354\235\230 \353\257\270\353\246\254\353\263\264\352\270\260\353\245\274 \353\235\274\353"
    "\262\250\354\235\264 \354\225\204\353\213\214 \355\214\214\354\235\274\353\252\205\354\235\204 "
@@ -12863,9 +13268,9 @@ static const struct
    "'\354\273\250\355\212\270\353\241\244' \354\230\265\354\205\230\354\235\204 \355\221\234\354\213"
    "\234\355\225\251\353\213\210\353\213\244.",
    "'\354\230\265\354\205\230 \353\224\224\354\212\244\355\201\254\354\227\220 \354\240\200\354\236"
-   "\245' \355\225\255\353\252\251\354\235\204 '\354\230\265\354\205\230 > \354\275\224\354\226\264 "
-   "\354\230\265\354\205\230 \352\264\200\353\246\254'\354\227\220 \355\221\234\354\213\234\355\225"
-   "\251\353\213\210\353\213\244.",
+   "\245' \355\225\255\353\252\251\354\235\204 '\354\230\265\354\205\230 > \352\262\214\354\236\204"
+   "\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \352\264\200\353\246\254'\354\227"
+   "\220 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204 \354\213\244\355\226\211 \354\244\221\354\235\264 \354\225\204\353\213"
    "\220 \353\225\214 '\353\257\270\353\246\254\353\263\264\352\270\260 \353\213\244\354\232\264\353"
    "\241\234\353\223\234' \355\225\255\353\252\251\354\235\204 \355\221\234\354\213\234\355\225\251"
@@ -12874,10 +13279,12 @@ static const struct
    "'\352\262\214\354\236\204 AI' \354\230\265\354\205\230\354\235\204 \355\221\234\354\213\234\355"
    "\225\251\353\213\210\353\213\244.",
 #endif
+   "'\352\262\214\354\236\204 \355\231\224\353\251\264 \353\260\260\354\271\230' \355\225\255\353"
+   "\252\251\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "'\354\240\225\353\263\264' \354\230\265\354\205\230\354\235\204 \355\221\234\354\213\234\355\225"
    "\251\353\213\210\353\213\244.",
-   "'\354\275\224\354\226\264 \354\230\265\354\205\230' \355\225\255\353\252\251\354\235\204 \355"
-   "\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
+   "'\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225' \355"
+   "\225\255\353\252\251\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \355\214\214\354\235\274\354\235\230 \353\205"
    "\271\355\231\224/\354\236\254\354\203\235 \354\230\265\354\205\230\354\235\204 \353\263\264\354"
    "\236\205\353\213\210\353\213\244.",
@@ -12889,7 +13296,7 @@ static const struct
    "\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204 \354\235\264\354\226\264\355\225\230\352\270\260 \354\230\265\354\205"
    "\230\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\230\265\354\205\230\354\235\204 \355\225"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\230\265\354\205\230\354\235\204 \355\225"
    "\230\354\234\204 \353\251\224\353\211\264\353\241\234 \355\221\234\354\213\234\355\225\251\353"
    "\213\210\353\213\244.",
    "'\352\270\260\354\241\264 \354\204\244\354\240\225 \353\215\256\354\226\264\354\223\260\352\270"
@@ -12904,7 +13311,7 @@ static const struct
    "\260' \353\251\224\353\211\264\354\227\220 '\352\262\214\354\236\204 \354\232\260\354\204\240 "
    "\354\204\244\354\240\225 \354\240\200\354\236\245' \354\230\265\354\205\230\354\235\204 \355\221"
    "\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260 \355\225\255\353\252\251\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353"
    "\213\244.",
    "\352\262\214\354\236\204 \354\213\244\355\226\211 \354\244\221\354\235\264 \354\225\204\353\213"
@@ -12919,11 +13326,11 @@ static const struct
    "\251\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "'\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245' \355\225\255\353\252"
    "\251\354\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245/\353\266\210\353\237\254\354\230\244\352\270"
    "\260\353\245\274 \353\220\230\353\217\214\353\246\254\353\212\224 \354\230\265\354\205\230\354"
    "\235\204 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. \354\230\265\354\205\230"
    "\354\235\204 \354\210\250\352\270\270 \352\262\275\354\232\260 RetroPad \354\213\234\354\236\221"
-   "\354\235\204 \353\210\214\353\237\254 \354\203\201\355\203\234\354\240\200\354\236\245/\353\266"
+   "\354\235\204 \353\210\214\353\237\254 \354\210\234\352\260\204 \354\240\200\354\236\245/\353\266"
    "\210\353\237\254\354\230\244\352\270\260\353\245\274 \353\220\230\353\217\214\353\246\264 \354"
    "\210\230 \354\236\210\354\212\265\353\213\210\353\213\244.",
    "\353\271\204\353\224\224\354\230\244 \353\205\271\355\231\224\353\245\274 \354\213\234\354\236"
@@ -12935,9 +13342,9 @@ static const struct
    "\200\355\225\251\353\213\210\353\213\244.",
    "\354\212\244\355\212\270\353\246\254\353\260\215\354\235\204 \354\242\205\353\243\214\355\225"
    "\251\353\213\210\353\213\244.",
-   "\353\271\240\353\245\270 \353\251\224\353\211\264\354\227\220 \355\221\234\354\213\234\355\225"
-   "\240 \355\225\255\353\252\251\354\235\204 \354\204\240\355\203\235\355\225\251\353\213\210\353"
-   "\213\244.",
+   "\352\262\214\354\236\204 \354\244\221 \353\251\224\353\211\264\354\227\220 \355\221\234\354\213"
+   "\234\355\225\240 \355\225\255\353\252\251\354\235\204 \354\204\240\355\203\235\355\225\251\353"
+   "\213\210\353\213\244.",
    "\352\262\214\354\236\204 \354\242\205\353\243\214 \354\213\234 \354\236\220\353\217\231\354\234"
    "\274\353\241\234 RetroArch\353\245\274 \354\242\205\353\243\214\355\225\251\353\213\210\353\213"
    "\244. 'CLI'\353\241\234 \354\204\244\354\240\225\355\225\240 \352\262\275\354\232\260 \352\262"
@@ -13034,12 +13441,12 @@ static const struct
    "\355\225\251\353\213\210\353\213\244.",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \354\244\221\352\260\204\354\227\220 \354\235"
    "\274\354\240\225 \352\260\204\352\262\251\354\234\274\353\241\234 \354\240\200\354\236\245\353"
-   "\220\230\354\226\264 \354\236\210\353\212\224 \354\203\201\355\203\234\354\240\200\354\236\245"
+   "\220\230\354\226\264 \354\236\210\353\212\224 \354\210\234\352\260\204 \354\240\200\354\236\245"
    "\354\235\204 \354\236\254\354\203\235 \354\244\221\354\227\220 \353\266\210\353\237\254\354\230"
    "\254 \354\247\200 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244.",
    "\353\246\254\355\224\214\353\240\210\354\235\264 \353\205\271\355\231\224 \354\244\221\354\227"
    "\220 \354\236\220\353\217\231\354\234\274\353\241\234 \352\262\214\354\236\204\354\235\230 \354"
-   "\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\210\230\355\226\211\355\225\240 "
+   "\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\210\230\355\226\211\355\225\240 "
    "\354\213\234\352\260\204 \352\260\204\352\262\251(\354\264\210)\354\236\205\353\213\210\353\213"
    "\244.",
    "'\354\235\270\353\215\261\354\212\244 \354\236\220\353\217\231 \354\246\235\352\260\200'\354\227"
@@ -13053,24 +13460,21 @@ static const struct
    "\354\204\244\354\240\225\355\225\230\353\251\264 \352\260\234\354\210\230 \354\240\234\355\225"
    "\234\354\235\204 \354\202\254\354\232\251\355\225\230\354\247\200 \354\225\212\354\212\265\353"
    "\213\210\353\213\244.",
-   "\354\204\240\355\203\235\353\220\234 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240"
-   "\200\354\236\245 \354\271\270\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353"
-   "\213\244.",
+   "\354\204\240\355\203\235\353\220\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271"
+   "\270\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
    "\354\235\264 \352\262\214\354\236\204\354\235\204 \354\213\244\355\226\211\355\225\240 \354\275"
    "\224\354\226\264 \354\204\244\354\240\225\354\235\204 \354\264\210\352\270\260\355\231\224\355"
    "\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \352\265\254\354\204\261\354\235\204 \352\270\260\353\263\270\352\260"
    "\222\354\234\274\353\241\234 \354\236\254\354\204\244\354\240\225\355\225\251\353\213\210\353"
    "\213\244.",
-   "\354\206\214\355\224\204\355\212\270 \353\246\254\354\205\213\354\235\204 \354\210\230\355\226"
-   "\211\355\225\251\353\213\210\353\213\244. RetroPad \354\213\234\354\236\221\354\235\204 \353\210"
-   "\204\353\245\264\353\251\264 \355\225\230\353\223\234 \353\246\254\354\205\213\354\235\204 \354"
-   "\210\230\355\226\211\355\225\251\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\354\235\204 \354\262\230\354\235\214 \355\231\224\353\251\264\353\266"
+   "\200\355\204\260 \353\213\244\354\213\234 \354\213\234\354\236\221\355\225\251\353\213\210\353"
+   "\213\244.",
    "RetroArch \354\235\221\354\232\251 \355\224\204\353\241\234\352\267\270\353\236\250\354\235\204 "
    "\353\213\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224.",
-   "\353\271\240\353\245\270 \353\251\224\353\211\264\353\245\274 \354\242\205\353\243\214\355\225"
-   "\230\352\263\240 \352\262\214\354\236\204\354\234\274\353\241\234 \353\217\214\354\225\204\352"
-   "\260\221\353\213\210\353\213\244.",
+   "\353\251\224\353\211\264\353\245\274 \353\213\253\352\263\240 \352\262\214\354\236\204\354\234"
+   "\274\353\241\234 \353\217\214\354\225\204\352\260\221\353\213\210\353\213\244.",
    "\353\217\204\354\240\204\352\263\274\354\240\234 \354\204\244\354\240\225\354\235\204 \353\263"
    "\200\352\262\275\355\225\251\353\213\210\353\213\244.",
    "\353\220\230\352\260\220\352\270\260 \353\262\204\355\215\274\354\232\251\354\234\274\353\241"
@@ -13156,13 +13560,13 @@ static const struct
    "\262\214\354\236\204\355\224\214\353\240\210\354\235\264\354\227\220 \353\254\270\354\240\234"
    "\352\260\200 \354\203\235\352\270\270 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213"
    "\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225"
    "\230\354\247\200 \354\225\212\353\212\224 \354\275\224\354\226\264\354\227\220\354\204\234 \353"
    "\257\270\353\246\254 \354\213\244\355\226\211 \354\202\254\354\232\251 \354\213\234 \352\262\275"
    "\352\263\240 \353\251\224\354\213\234\354\247\200\353\245\274 \355\221\234\354\213\234\355\225"
    "\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244.",
-   "\354\235\264 \354\275\224\354\226\264\353\212\224 \352\262\260\354\240\225\354\213\235 \354\203"
-   "\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225\230\354"
+   "\354\235\264 \354\275\224\354\226\264\353\212\224 \352\262\260\354\240\225\354\213\235 \354\210"
+   "\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225\230\354"
    "\247\200 \354\225\212\354\225\204 \353\257\270\353\246\254 \354\213\244\355\226\211\352\263\274 "
    "\355\230\270\355\231\230\353\220\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213"
    "\244.",
@@ -13188,51 +13592,53 @@ static const struct
    "\352\262\214\354\236\204 \355\217\264\353\215\224\353\245\274 \354\240\200\354\236\245 \354\203"
    "\201\355\203\234 \355\217\264\353\215\224\353\241\234 \354\202\254\354\232\251\355\225\251\353"
    "\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\236\220\353\217\231\354\234"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\236\220\353\217\231\354\234"
    "\274\353\241\234 \354\203\235\354\204\261\355\225\240 \354\235\274\354\240\225\355\225\234 \352"
    "\260\204\352\262\251(\354\264\210)\354\236\205\353\213\210\353\213\244. 0\354\234\274\353\241"
    "\234 \354\204\244\354\240\225 \354\213\234 \353\271\204\355\231\234\354\204\261\355\231\224\353"
    "\220\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\203\235\354\204\261\355\225"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\203\235\354\204\261\355\225"
    "\240 \353\225\214\353\247\210\353\213\244 \354\236\220\353\217\231\354\234\274\353\241\234 \354"
    "\235\270\353\215\261\354\212\244\353\245\274 \354\246\235\352\260\200\354\213\234\355\202\265"
    "\353\213\210\353\213\244. \353\266\210\353\237\254\354\230\254 \353\225\214\354\227\220\353\212"
    "\224 \352\260\200\354\236\245 \353\206\222\354\235\200 \354\235\270\353\215\261\354\212\244\354"
-   "\235\230 \354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\204\240\355\203\235"
+   "\235\230 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\204\240\355\203\235"
    "\355\225\251\353\213\210\353\213\244.",
-   "\354\213\234\354\236\221\354\213\234 \354\236\220\353\217\231\354\234\274\353\241\234 \354\203"
-   "\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266\210\353"
+   "\354\213\234\354\236\221\354\213\234 \354\236\220\353\217\231\354\234\274\353\241\234 \354\210"
+   "\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266\210\353"
    "\237\254\354\230\265\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\204 \354\242\205\353\243\214\355\225\240 \353\225\214 \354\236"
-   "\220\353\217\231\354\234\274\353\241\234 \354\203\201\355\203\234\354\240\200\354\236\245\354"
+   "\220\353\217\231\354\234\274\353\241\234 \354\210\234\352\260\204 \354\240\200\354\236\245\354"
    "\235\204 \354\203\235\354\204\261\355\225\251\353\213\210\353\213\244. '\354\236\220\353\217\231"
    " \353\266\210\353\237\254\354\230\244\352\270\260'\352\260\200 \355\231\234\354\204\261\355\231"
    "\224\353\220\230\354\226\264 \354\236\210\353\212\224 \352\262\275\354\232\260, \354\235\264 "
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \353\213\244\354\235\214 \354\213"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \353\213\244\354\235\214 \354\213"
    "\234\354\236\221 \354\213\234\354\227\220 \354\236\220\353\217\231\354\234\274\353\241\234 \353"
    "\266\210\353\237\254\354\230\265\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\260\217 \353\246\254\355\224\214\353\240"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\260\217 \353\246\254\355\224\214\353\240"
    "\210\354\235\264 \355\214\214\354\235\274\354\235\264 \354\240\200\354\236\245\353\220\230\353"
    "\212\224 \355\217\264\353\215\224\354\236\205\353\213\210\353\213\244. \354\204\244\354\240\225"
    "\355\225\230\354\247\200 \354\225\212\354\235\204 \352\262\275\354\232\260 \352\262\214\354\236"
    "\204 \355\214\214\354\235\274\354\235\264 \354\241\264\354\236\254\355\225\230\353\212\224 \355"
    "\217\264\353\215\224\354\227\220 \354\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \354\225"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \354\225"
    "\225\354\266\225\353\220\234 \355\230\225\354\213\235\354\234\274\353\241\234 \354\240\200\354"
    "\236\245\355\225\251\353\213\210\353\213\244. \354\240\200\354\236\245/\353\266\210\353\237\254"
    "\354\230\244\352\270\260 \354\213\234\352\260\204\354\235\264 \354\246\235\352\260\200\355\225"
    "\230\353\212\224 \353\214\200\354\213\240 \355\214\214\354\235\274 \355\201\254\352\270\260\353"
    "\245\274 \353\214\200\355\217\255 \354\244\204\354\235\274 \354\210\230 \354\236\210\354\212\265"
    "\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\230\265\354\205\230\354\227\220 \354\240"
-   "\221\352\267\274\355\225\251\353\213\210\353\213\244.",
+   "\354\247\200\352\270\210 \354\235\264 \354\210\234\352\260\204\354\235\204 \354\240\200\354\236"
+   "\245\355\225\230\352\261\260\353\202\230, \354\240\200\354\236\245\355\225\264 \353\221\224 \354"
+   "\210\234\352\260\204\354\234\274\353\241\234 \353\217\214\354\225\204\352\260\221\353\213\210"
+   "\353\213\244.",
    "'\354\235\270\353\215\261\354\212\244 \354\236\220\353\217\231 \354\246\235\352\260\200'\354\227"
-   "\220 \354\202\254\354\232\251\355\225\240 \354\203\201\355\203\234\354\240\200\354\236\245\354"
+   "\220 \354\202\254\354\232\251\355\225\240 \354\210\234\352\260\204 \354\240\200\354\236\245\354"
    "\235\230 \352\260\234\354\210\230 \354\240\234\355\225\234\354\235\204 \354\204\244\354\240\225"
-   "\355\225\251\353\213\210\353\213\244. \354\203\201\355\203\234\354\240\200\354\236\245\354\235"
+   "\355\225\251\353\213\210\353\213\244. \354\210\234\352\260\204 \354\240\200\354\236\245\354\235"
    "\264 \352\260\234\354\210\230 \354\240\234\355\225\234\354\227\220 \353\217\204\353\213\254\355"
    "\225\240 \352\262\275\354\232\260 \352\260\200\354\236\245 \353\202\256\354\235\200 \354\235\270"
-   "\353\215\261\354\212\244\354\235\230 \354\203\201\355\203\234\354\240\200\354\236\245\354\235"
+   "\353\215\261\354\212\244\354\235\230 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235"
    "\264 \354\202\255\354\240\234\353\220\251\353\213\210\353\213\244. '0'\354\234\274\353\241\234 "
    "\354\204\244\354\240\225\355\225\230\353\251\264 \352\260\234\354\210\230 \354\240\234\355\225"
    "\234\354\235\204 \354\202\254\354\232\251\355\225\230\354\247\200 \354\225\212\354\212\265\353"
@@ -13241,12 +13647,12 @@ static const struct
    "\200\354\236\245 \354\271\270 \354\204\244\354\240\225\354\227\220\354\204\234 \353\217\214\354"
    "\225\204\352\260\200\353\251\260 \354\223\270 \354\240\200\354\236\245 \354\271\270\354\235\230 "
    "\352\260\234\354\210\230\354\236\205\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\230 \353\257\270\353\246\254\353\263"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\230 \353\257\270\353\246\254\353\263"
    "\264\352\270\260\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\355\230\204\354\236\254 \352\265\254\354\204\261\354\235\204 \354\202\254\354\232\251\354\236"
    "\220 \354\240\225\354\235\230 \352\265\254\354\204\261 \355\214\214\354\235\274\354\227\220 \354"
    "\240\200\354\236\245\355\225\251\353\213\210\353\213\244.",
-   "\354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274, \354\203\201\355\203\234\354\240"
+   "\354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274, \354\210\234\352\260\204 \354\240"
    "\200\354\236\245, \354\236\254\354\203\235\353\252\251\353\241\235, \354\275\224\354\226\264 "
    "\353\260\261\354\227\205, \354\275\224\354\226\264 \354\240\225\353\263\264 \354\272\220\354\213"
    "\234 \353\223\261 \354\225\225\354\266\225\353\220\230\353\212\224 \353\252\250\353\223\240 \355"
@@ -13423,6 +13829,8 @@ static const struct
    "\251\353\213\210\353\213\244.",
    "'\353\204\244\355\212\270\354\233\214\355\201\254' \354\204\244\354\240\225\354\235\204 \355\221"
    "\234\354\213\234\355\225\251\353\213\210\353\213\244.",
+   "'\355\231\224\353\251\264 \355\221\234\354\213\234' \354\204\244\354\240\225\354\235\204 \355"
+   "\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "'\352\262\214\354\236\204 \353\252\251\353\241\235' \354\204\244\354\240\225\354\235\204 \355"
    "\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "'\354\240\204\353\240\245 \352\264\200\353\246\254' \354\204\244\354\240\225\354\235\204 \355"
@@ -13570,11 +13978,11 @@ static const struct
    "\235\274\354\235\204 \354\240\225\353\240\254\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\264 \354\234\204\354\271\230\355\225\234 \355\217\264\353\215"
    "\224\354\235\230 \354\235\264\353\246\204\354\234\274\353\241\234 \355\217\264\353\215\224\353"
-   "\245\274 \353\247\214\353\223\244\354\226\264 \354\203\201\355\203\234\354\240\200\354\236\245 "
+   "\245\274 \353\247\214\353\223\244\354\226\264 \354\210\234\352\260\204 \354\240\200\354\236\245 "
    "\355\214\214\354\235\274\354\235\204 \354\240\225\353\240\254\355\225\251\353\213\210\353\213"
    "\244.",
    "\354\275\224\354\226\264 \354\235\264\353\246\204 \355\217\264\353\215\224\353\263\204\353\241"
-   "\234 \354\240\200\354\236\245\353\220\234 \354\203\201\355\203\234\354\240\200\354\236\245 \355"
+   "\234 \354\240\200\354\236\245\353\220\234 \354\210\234\352\260\204 \354\240\200\354\236\245 \355"
    "\214\214\354\235\274\354\235\204 \354\240\225\353\240\254\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204\354\235\264 \354\234\204\354\271\230\355\225\234 \355\217\264\353\215"
    "\224\354\235\230 \354\235\264\353\246\204\354\234\274\353\241\234 \355\217\264\353\215\224\353"
@@ -13644,11 +14052,20 @@ static const struct
    "\234 \355\217\264\353\215\224\354\236\205\353\213\210\353\213\244.",
    "\354\213\234\354\212\244\355\205\234 \352\264\200\353\240\250 \354\240\225\353\263\264\353\245"
    "\274 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244.",
-   "\355\231\224\353\251\264 \354\235\264\353\257\270\354\247\200\353\245\274 \354\272\241\354\262"
-   "\230\355\225\251\353\213\210\353\213\244.",
+   "\354\247\200\352\270\210 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\204 \352\267"
+   "\270\353\246\274 \355\214\214\354\235\274\353\241\234 \354\240\200\354\236\245\355\225\251\353"
+   "\213\210\353\213\244.",
    "\353\266\204\355\225\240\353\220\234 \354\212\244\353\240\210\353\223\234\354\227\220\354\204"
    "\234 \354\236\221\354\227\205\354\235\204 \354\210\230\355\226\211\355\225\251\353\213\210\353"
    "\213\244.",
+   "\353\251\224\354\235\270, \353\271\204\353\224\224\354\230\244, \354\230\244\353\224\224\354\230"
+   "\244, \354\236\221\354\227\205 \354\212\244\353\240\210\353\223\234\353\245\274 \352\260\200\354"
+   "\236\245 \353\271\240\353\245\270 CPU \354\275\224\354\226\264\354\227\220\354\204\234 \354\213"
+   "\244\355\226\211\355\225\251\353\213\210\353\213\244. \354\275\224\354\226\264 \354\204\261\353"
+   "\212\245\354\235\264 \353\252\250\353\221\220 \352\260\231\354\235\200 \355\224\204\353\241\234"
+   "\354\204\270\354\204\234\354\227\220\354\204\234\353\212\224 \355\232\250\352\263\274\352\260"
+   "\200 \354\227\206\354\212\265\353\213\210\353\213\244. \353\213\244\354\213\234 \354\213\234\354"
+   "\236\221\355\225\230\353\251\264 \354\240\201\354\232\251\353\220\251\353\213\210\353\213\244.",
    "\355\221\234\354\213\234\355\225\240 \353\257\270\353\246\254\353\263\264\352\270\260 \354\242"
    "\205\353\245\230\354\236\205\353\213\210\353\213\244.",
    "\353\260\225\354\212\244 \354\225\204\355\212\270, \354\212\244\355\201\254\353\246\260\354\203"
@@ -13710,11 +14127,11 @@ static const struct
    "\236\221 \355\225\204\354\232\224)",
    "\354\260\275\354\227\220 \353\251\224\353\211\264 \353\260\224\353\245\274 \355\221\234\354\213"
    "\234\355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\266"
    "\210\353\237\254\354\231\224\354\235\204 \353\225\214, \353\266\210\353\237\254\354\230\244\352"
    "\270\260 \354\235\264\354\240\204 \354\203\201\355\203\234\353\241\234 \353\220\230\353\217\214"
    "\353\246\275\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\215"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274\354\235\204 \353\215"
    "\256\354\226\264\354\224\214\354\233\240\354\235\204 \353\225\214, \354\235\264\354\240\204 \354"
    "\240\200\354\236\245 \354\203\201\355\203\234\353\241\234 \353\220\230\353\217\214\353\246\275"
    "\353\213\210\353\213\244.",
@@ -13792,11 +14209,11 @@ static const struct
    "3D \353\260\217 2D \355\231\224\353\251\264 \353\252\250\353\223\234\353\245\274 \354\204\240"
    "\355\203\235\355\225\251\353\213\210\353\213\244. '3D' \353\252\250\353\223\234\354\227\220\354"
    "\204\240 \355\224\275\354\205\200\354\235\264 \354\202\254\352\260\201\354\234\274\353\241\234 "
-   "\355\221\234\354\213\234\353\220\230\352\263\240 \353\271\240\353\245\270 \353\251\224\353\211"
-   "\264\354\227\220 \354\236\205\354\262\264 \355\232\250\352\263\274\352\260\200 \354\240\201\354"
-   "\232\251\353\220\251\353\213\210\353\213\244. '2D' \353\252\250\353\223\234\353\212\224 \354\265"
-   "\234\354\203\201\354\235\230 \355\215\274\355\217\254\353\250\274\354\212\244\353\245\274 \354"
-   "\240\234\352\263\265\355\225\251\353\213\210\353\213\244.",
+   "\355\221\234\354\213\234\353\220\230\352\263\240 \352\262\214\354\236\204 \354\244\221 \353\251"
+   "\224\353\211\264\354\227\220 \354\236\205\354\262\264 \355\232\250\352\263\274\352\260\200 \354"
+   "\240\201\354\232\251\353\220\251\353\213\210\353\213\244. '2D' \353\252\250\353\223\234\353\212"
+   "\224 \354\265\234\354\203\201\354\235\230 \355\215\274\355\217\254\353\250\274\354\212\244\353"
+   "\245\274 \354\240\234\352\263\265\355\225\251\353\213\210\353\213\244.",
    "\355\225\230\353\213\250 \355\231\224\353\251\264\354\227\220 \354\203\201\355\203\234 \354\240"
    "\225\353\263\264\353\245\274 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. \354"
    "\202\254\354\232\251\355\225\264\354\240\234\354\213\234 \353\260\260\355\204\260\353\246\254 "
@@ -13983,6 +14400,12 @@ static const struct
    "\354\202\254\354\232\251\355\225\240 \353\271\204\353\224\224\354\230\244 \353\223\234\353\235"
    "\274\354\235\264\353\262\204\354\236\205\353\213\210\353\213\244. (\354\236\254\354\213\234\354"
    "\236\221 \355\225\204\354\232\224)",
+   "\352\267\270\353\236\230\355\224\275 \353\223\234\353\235\274\354\235\264\353\262\204\352\260"
+   "\200 \354\236\205\353\240\245\354\235\204 \353\212\246\352\262\214 \353\260\233\352\263\240 \353"
+   "\214\200\352\270\260\354\227\264\354\235\204 \354\247\247\352\262\214 \355\225\230\354\227\254 "
+   "\355\224\204\353\240\210\354\236\204 \354\206\215\353\217\204\353\245\274 \353\247\236\354\266"
+   "\224\352\262\214 \355\225\251\353\213\210\353\213\244. NVIDIA Reflex \353\230\220\353\212\224 AM"
+   "D Anti-Lag\353\245\274 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244.",
    "CPU\352\260\200 \354\262\230\353\246\254\355\225\230\353\212\224 \353\271\204\353\224\224\354"
    "\230\244 \355\225\204\355\204\260\353\245\274 \354\240\201\354\232\251\355\225\251\353\213\210"
    "\353\213\244. \354\204\261\353\212\245\354\227\220 \355\201\260 \355\235\254\354\203\235\354\235"
@@ -14003,6 +14426,11 @@ static const struct
    "\355\231\234\354\204\261\354\244\221\354\235\270 CPU\353\241\234 \353\217\231\354\236\221\355"
    "\225\230\353\212\224 \353\271\204\353\224\224\354\230\244 \355\225\204\355\204\260\353\245\274 "
    "\355\225\264\354\240\234\355\225\251\353\213\210\353\213\244.",
+   "CPU \353\271\204\353\224\224\354\230\244 \355\225\204\355\204\260\352\260\200 \354\223\270 \354"
+   "\212\244\353\240\210\353\223\234 \354\210\230\354\236\205\353\213\210\353\213\244. '\354\236\220"
+   "\353\217\231'\354\235\200 \353\213\244\353\245\270 \354\212\244\353\240\210\353\223\234\352\260"
+   "\200 \354\223\260\352\263\240 \353\202\250\354\235\200 \354\275\224\354\226\264\353\245\274 \354"
+   "\265\234\353\214\200 8\352\260\234\352\271\214\354\247\200 \354\224\201\353\213\210\353\213\244.",
    "\355\231\224\353\251\264\354\227\220 \353\251\224\354\213\234\354\247\200\353\245\274 \355\221"
    "\234\354\213\234\355\225\251\353\213\210\353\213\244.",
    "\355\231\224\353\251\264 \354\225\214\353\246\274\354\227\220 \354\202\254\354\232\251\355\225"
@@ -14033,6 +14461,14 @@ static const struct
    "'\355\224\204\353\240\210\354\236\204 \354\247\200\354\227\260' \352\260\222\354\235\204 \353"
    "\217\231\354\240\201\354\234\274\353\241\234 \354\241\260\354\240\225\355\225\251\353\213\210"
    "\353\213\244.",
+   "'\354\230\210\354\203\201 \355\231\224\353\251\264 \354\243\274\354\202\254\354\234\250'\354\235"
+   "\204 \355\224\204\353\240\210\354\236\204 \353\243\250\355\224\204 \354\213\234\352\260\204\354"
+   "\235\264 \354\225\204\353\213\210\353\235\274 \355\231\224\353\251\264\354\235\264 \354\225\214"
+   "\353\240\244 \354\243\274\353\212\224 \355\221\234\354\213\234 \354\213\234\352\260\201\354\234"
+   "\274\353\241\234 \352\263\204\354\202\260\355\225\251\353\213\210\353\213\244. \355\221\234\354"
+   "\213\234\353\220\230\353\212\224 \354\210\230\354\271\230\353\247\214 \353\260\224\353\200\214"
+   "\353\251\260 \355\224\204\353\240\210\354\236\204 \354\262\230\353\246\254 \353\260\251\354\213"
+   "\235\354\235\200 \352\267\270\353\214\200\353\241\234\354\236\205\353\213\210\353\213\244.",
    "'\354\230\210\354\203\201\353\220\230\353\212\224 \355\231\224\353\251\264 \354\243\274\354\202"
    "\254\354\234\250' \352\260\222 \354\203\230\355\224\214\353\247\201\354\235\204 \352\262\214\354"
    "\236\204\354\235\264 \353\260\251\355\225\264 \354\227\206\354\235\264 \352\265\254\353\217\231"
@@ -14090,6 +14526,12 @@ static const struct
    "\354\247\200 \354\225\212\354\234\274\353\251\264 \353\260\224\355\203\225\355\231\224\353\251"
    "\264 \355\225\264\354\203\201\353\217\204\353\245\274 \354\202\254\354\232\251\355\225\251\353"
    "\213\210\353\213\244.",
+   "\355\231\224\353\251\264\354\235\264 \354\227\254\353\237\254 \352\260\234\354\235\270 \352\262"
+   "\214\354\236\204\354\235\230 \355\231\224\353\251\264\354\235\204 \353\260\260\354\271\230\355"
+   "\225\230\352\263\240 \352\260\201\352\260\201 \354\226\264\353\224\224\354\227\220 \353\202\230"
+   "\354\230\254\354\247\200 \352\263\240\353\245\264\352\261\260\353\202\230, \355\225\234 \355\231"
+   "\224\353\251\264\354\235\204 \353\221\230\353\241\234 \353\202\230\353\210\225\353\213\210\353"
+   "\213\244.",
    "\352\267\270\353\236\230\355\224\275 \353\223\234\353\235\274\354\235\264\353\262\204\354\227"
    "\220 \354\205\260\354\235\264\353\215\224\353\245\274 GLSL\353\241\234 \355\201\254\353\241\234"
    "\354\212\244 \354\273\264\355\214\214\354\235\274\355\225\230\354\247\200 \354\225\212\352\263"
@@ -14208,6 +14650,18 @@ static const struct
    "\225\214\352\271\214\354\247\200 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264"
    "\354\235\230 \353\260\235\352\270\260\353\245\274 \353\202\256\354\266\260\353\263\264\353\212"
    "\224 \352\262\203\353\217\204 \354\242\213\354\212\265\353\213\210\353\213\244.",
+   "HDR \354\212\244\354\272\224\353\235\274\354\235\270\354\235\204 \354\274\255\353\213\210\353"
+   "\213\244. \354\212\244\354\272\224\353\235\274\354\235\270\354\235\200 \355\231\224\353\251\264 "
+   "\353\214\200\353\266\200\353\266\204\354\235\204 \354\226\264\353\221\241\352\262\214 \355\225"
+   "\230\353\212\224\353\215\260, HDR\354\235\264 \352\267\270 \353\260\235\352\270\260\353\245\274 "
+   "\354\235\274\353\266\200 \353\220\230\354\260\276\354\225\204 \354\244\215\353\213\210\353\213"
+   "\244.",
+   "\355\224\204\353\240\210\354\236\204\354\235\264 \353\213\264\352\263\240 \354\236\210\353\212"
+   "\224 \353\260\235\352\270\260 \353\262\224\354\234\204\353\245\274 Wayland \354\273\264\355\217"
+   "\254\354\247\200\355\204\260\354\227\220 \354\225\214\353\240\244 \354\244\215\353\213\210\353"
+   "\213\244. \353\271\204\353\224\224\354\230\244 \353\223\234\353\235\274\354\235\264\353\262\204"
+   "\352\260\200 \353\213\244\354\213\234 \354\213\234\354\236\221\353\220\240 \353\225\214 \354\240"
+   "\201\354\232\251\353\220\251\353\213\210\353\213\244.",
    "\353\271\204\353\224\224\354\230\244 HDR \354\204\244\354\240\225\354\235\204 \353\263\200\352"
    "\262\275\355\225\251\353\213\210\353\213\244.",
    "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\354\235\230 \354\204\234\353\270"
@@ -14223,6 +14677,17 @@ static const struct
    "\210\354\235\264\354\235\230 '\354\204\234\353\270\214\355\224\275\354\205\200 \353\240\210\354"
    "\235\264\354\225\204\354\233\203'\354\235\204 \355\231\225\354\235\270\355\225\240 \354\210\230 "
    "\354\236\210\354\212\265\353\213\210\353\213\244.",
+   "\355\231\224\353\251\264\354\235\264 \354\265\234\353\214\200 \353\260\235\352\270\260\353\245"
+   "\274 \354\225\214\353\240\244 \354\243\274\353\251\264 '\354\265\234\353\214\200 \353\260\235"
+   "\352\270\260' \354\204\244\354\240\225 \353\214\200\354\213\240 \352\267\270 \352\260\222\354"
+   "\235\204 \354\224\201\353\213\210\353\213\244.",
+   "\353\271\204\353\224\224\354\230\244 \353\223\234\353\235\274\354\235\264\353\262\204\352\260"
+   "\200 \354\247\200\354\233\220\355\225\230\353\212\224 \355\225\230\353\223\234\354\233\250\354"
+   "\226\264 \353\224\224\354\275\224\353\215\224\353\245\274 \352\263\240\353\246\205\353\213\210"
+   "\353\213\244. \354\236\220\353\217\231\354\235\200 \354\225\214\354\225\204\354\204\234 \352\263"
+   "\240\353\245\264\352\263\240, \353\201\204\353\251\264 \354\206\214\355\224\204\355\212\270\354"
+   "\233\250\354\226\264 \353\224\224\354\275\224\353\224\251\354\235\204 \354\224\201\353\213\210"
+   "\353\213\244.",
    "\353\271\204\353\224\224\354\230\244 \353\240\210\354\235\264\354\225\204\354\233\203\354\235"
    "\264 \354\240\200\354\236\245\353\220\230\353\212\224 \355\217\264\353\215\224\354\236\205\353"
    "\213\210\353\213\244.",
@@ -14236,6 +14701,12 @@ static const struct
    "\354\236\204 \355\231\224\353\251\264 1\354\235\230 \354\236\220\353\217\231 \354\204\240\355"
    "\203\235\352\263\274 \352\260\231\354\235\200 \355\231\224\353\251\264\354\235\204 \354\202\254"
    "\354\232\251\355\225\251\353\213\210\353\213\244.",
+   "\353\251\224\353\211\264\353\245\274 \354\235\264 \352\262\214\354\236\204 \355\231\224\353\251"
+   "\264\354\235\264 \353\202\230\354\230\244\353\212\224 \353\224\224\354\212\244\355\224\214\353"
+   "\240\210\354\235\264\354\227\220 \355\221\234\354\213\234\355\225\251\353\213\210\353\213\244. '"
+   "\353\224\260\353\241\234'\353\212\224 \353\251\224\353\211\264\354\227\220 \353\263\204\353\217"
+   "\204 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\353\245\274 \354\244\215\353"
+   "\213\210\353\213\244.",
    "OSD \353\260\260\352\262\275\354\203\211\354\235\230 \355\214\214\353\236\200\354\203\211 \352"
    "\260\222\354\235\204 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244. \354\234\240"
    "\355\232\250\355\225\234 \352\260\222\354\235\200 0\354\227\220\354\204\234 255 \354\202\254\354"
@@ -14332,6 +14803,13 @@ static const struct
    "\224\353\251\264\354\203\201\354\227\220 \353\263\264\354\235\264\353\212\224 \352\267\270\353"
    "\214\200\353\241\234 \353\251\213\354\247\200\352\262\214 \354\240\200\354\236\245\353\220\251"
    "\353\213\210\353\213\244.",
+   "\353\260\230\353\263\265 \355\224\204\353\240\210\354\236\204\354\235\230 \354\213\234\352\260"
+   "\204\354\235\204 \355\224\204\353\241\240\355\212\270\354\227\224\353\223\234 \354\213\234\352"
+   "\263\204\352\260\200 \354\225\204\353\213\210\353\235\274 \355\231\224\353\251\264\354\227\220 "
+   "\354\213\244\354\240\234\353\241\234 \355\221\234\354\213\234\353\220\234 \354\213\234\352\260"
+   "\201 \352\270\260\354\244\200\354\234\274\353\241\234 \353\247\236\354\266\245\353\213\210\353"
+   "\213\244. \353\201\204\353\251\264 \355\225\255\354\203\201 \354\213\234\352\263\204\353\245\274"
+   " \354\224\201\353\213\210\353\213\244.",
    "\355\231\224\353\251\264\354\235\230 \354\210\230\354\247\201 \354\243\274\354\202\254\354\234"
    "\250\354\236\205\353\213\210\353\213\244. \354\225\214\353\247\236\354\235\200 \354\230\244\353"
    "\224\224\354\230\244 \354\236\205\353\240\245 \354\206\215\353\217\204\353\245\274 \352\263\204"
@@ -14394,10 +14872,81 @@ static const struct
    "\235\204 \353\240\214\353\215\224\355\225\230\353\212\224 \353\260\251\354\213\235\354\234\274"
    "\353\241\234 \353\241\244\353\247\201 \354\212\244\354\272\224\353\235\274\354\235\270 \355\232"
    "\250\352\263\274\353\245\274 \355\235\211\353\202\264\353\203\205\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\264 \353\213\244\353\245"
+   "\270 \355\231\224\353\251\264 \354\234\204\354\235\230 \354\226\264\353\212\220 \353\252\250\354"
+   "\204\234\353\246\254\354\227\220 \353\206\223\354\235\274\354\247\200 \354\240\225\355\225\251"
+   "\353\213\210\353\213\244. \354\275\224\354\226\264 \354\213\244\355\226\211 \354\244\221\354\227"
+   "\220 \352\263\240\353\245\264\353\251\264 \352\267\270 \354\275\224\354\226\264\354\227\220 \354"
+   "\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\264 \353\202\230\354\230"
+   "\254 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\354\236\205\353\213\210\353"
+   "\213\244. \354\236\220\353\217\231\354\235\200 \354\225\214\354\225\204\354\204\234 \352\263\240"
+   "\353\245\264\352\263\240, \353\221\230 \353\213\244\353\212\224 \354\226\221\354\252\275\354\227"
+   "\220 \355\221\234\354\213\234\355\225\230\352\263\240, \354\234\204\354\227\220\353\212\224 \353"
+   "\213\244\353\245\270 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\230 \353\252\250"
+   "\354\204\234\353\246\254\354\227\220 \352\267\270\353\246\254\352\263\240, \353\201\224\354\235"
+   "\200 \355\221\234\354\213\234\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353"
+   "\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\264 \353\202\230\354\230"
+   "\254 \352\263\263\354\236\205\353\213\210\353\213\244. \353\251\224\354\235\270 \354\260\275, "
+   "\353\252\250\353\213\210\355\204\260\354\235\230 \353\263\204\353\217\204 \354\260\275, \353\221"
+   "\230 \353\213\244, \353\213\244\353\245\270 \352\262\214\354\236\204 \355\231\224\353\251\264"
+   "\354\235\230 \353\252\250\354\204\234\353\246\254(\354\234\204\354\227\220), \353\230\220\353"
+   "\212\224 \355\221\234\354\213\234 \354\225\210 \355\225\250 \354\244\221\354\227\220\354\204\234"
+   " \352\263\240\353\246\205\353\213\210\353\213\244.",
+   "\353\201\224\354\235\200 \354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235"
+   "\204 \355\221\234\354\213\234\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353"
+   "\213\244. \354\234\204\354\227\220\353\212\224 \353\213\244\353\245\270 \352\262\214\354\236\204"
+   " \355\231\224\353\251\264\354\235\230 \353\252\250\354\204\234\353\246\254\354\227\220 \352\267"
+   "\270\353\246\275\353\213\210\353\213\244. \354\236\220\353\217\231\354\235\200 \355\221\234\354"
+   "\213\234\355\225\251\353\213\210\353\213\244. \354\275\224\354\226\264 \354\213\244\355\226\211 "
+   "\354\244\221\354\227\220 \352\263\240\353\245\264\353\251\264 \352\267\270 \354\275\224\354\226"
+   "\264\354\227\220 \354\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\354\205\260\354\235\264\353\215\224 \354\227\206\354\235\264 \352\267\270\353\246\264 \353\225"
+   "\214 \354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\204 \354\262\230\353"
+   "\246\254\355\225\230\353\212\224 \353\260\251\354\213\235\354\236\205\353\213\210\353\213\244. "
+   "\353\266\200\353\223\234\353\237\275\352\262\214\353\212\224 \355\224\275\354\205\200\354\235"
+   "\204 \354\204\236\352\263\240, \354\204\240\353\252\205\355\225\230\352\262\214\353\212\224 \355"
+   "\224\275\354\205\200\354\235\204 \353\204\244\353\252\250\353\202\230\352\262\214 \354\234\240"
+   "\354\247\200\355\225\251\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\204 \354\233\220\353\236"
+   "\230 \355\201\254\352\270\260\354\235\230 \354\240\225\354\210\230 \353\260\260\353\241\234\353"
+   "\247\214 \355\231\225\353\214\200\355\225\251\353\213\210\353\213\244. \354\236\220\353\217\231"
+   "\354\235\200 \354\275\224\354\226\264 \354\204\244\354\240\225\354\235\204 \353\224\260\353\246"
+   "\205\353\213\210\353\213\244.",
+   "\355\231\224\353\251\264\354\235\264 \354\227\254\353\237\254 \352\260\234\354\235\270 \352\262"
+   "\214\354\236\204\352\270\260\354\235\230 \355\231\224\353\251\264 \353\260\260\354\271\230 \353"
+   "\260\251\354\213\235\354\236\205\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\204 \353\213\244\353\245"
+   "\270 \355\231\224\353\251\264 \354\234\204\354\227\220 \354\226\274\353\247\210\353\202\230 \354"
+   "\247\204\355\225\230\352\262\214 \352\267\270\353\246\264\354\247\200 \354\240\225\355\225\251"
+   "\353\213\210\353\213\244. \354\275\224\354\226\264 \354\213\244\355\226\211 \354\244\221\354\227"
+   "\220 \352\263\240\353\245\264\353\251\264 \352\267\270 \354\275\224\354\226\264\354\227\220 \354"
+   "\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\354\241\260\354\240\225\355\225\240 \353\226\240 \354\236\210\353\212\224 \355\231\224\353\251"
+   "\264\354\235\204 \352\263\240\353\246\205\353\213\210\353\213\244.",
    "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\264 \355\221\234\354\213"
    "\234\353\220\240 \354\236\245\354\206\214, \354\260\275\354\235\230 \355\201\254\352\270\260\354"
    "\231\200 \354\234\204\354\271\230\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210"
    "\353\213\244.",
+   "\352\262\214\354\236\204\352\263\274 \352\260\231\352\262\214\353\212\224 \352\262\214\354\236"
+   "\204\354\235\230 \354\205\260\354\235\264\353\215\224\353\241\234, \354\227\206\354\235\214\354"
+   "\235\200 \354\205\260\354\235\264\353\215\224 \354\227\206\354\235\264, \355\224\204\353\246\254"
+   "\354\205\213 \355\214\214\354\235\274\354\235\200 \352\267\270 \355\224\204\353\246\254\354\205"
+   "\213\354\234\274\353\241\234 \354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354"
+   "\235\204 \352\267\270\353\246\275\353\213\210\353\213\244. \354\235\264 \354\275\224\354\226\264"
+   "\354\227\220 \354\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\230 \353\206\222\354\235"
+   "\264\354\236\205\353\213\210\353\213\244. \352\267\270\353\240\244\354\247\200\353\212\224 \355"
+   "\231\224\353\251\264\354\227\220 \353\214\200\355\225\234 \353\271\204\354\234\250\353\241\234 "
+   "\354\240\225\355\225\251\353\213\210\353\213\244. \354\275\224\354\226\264 \354\213\244\355\226"
+   "\211 \354\244\221\354\227\220 \352\263\240\353\245\264\353\251\264 \352\267\270 \354\275\224\354"
+   "\226\264\354\227\220 \354\240\200\354\236\245\353\220\251\353\213\210\353\213\244.",
+   "\354\240\234\353\252\251 \355\221\234\354\213\234\354\244\204\354\227\220\354\204\234 \353\213"
+   "\253\354\235\200 \355\231\224\353\251\264 \354\260\275\354\235\204 \352\262\214\354\236\204\354"
+   "\234\274\353\241\234 \353\217\214\354\225\204\352\260\210 \353\225\214 \354\240\200\354\236\245"
+   "\353\220\234 \355\201\254\352\270\260\354\231\200 \354\234\204\354\271\230\353\241\234 \353\213"
+   "\244\354\213\234 \354\227\275\353\213\210\353\213\244.",
    "\354\235\264 \352\262\214\354\236\204 \355\231\224\353\251\264\354\235\230 \354\260\275\354\234"
    "\274\353\241\234 \353\252\250\353\213\210\355\204\260\353\245\274 \352\260\200\353\223\235 \354"
    "\261\204\354\233\201\353\213\210\353\213\244.",
@@ -14526,6 +15075,14 @@ static const struct
    "\230\353\223\234\354\233\250\354\226\264 \354\203\201\355\203\234 \353\263\200\355\231\224\353"
    "\245\274 \354\266\224\354\270\241\355\225\230\354\247\200 \354\225\212\354\225\204\353\217\204 "
    "\353\220\230\352\262\214 \355\225\251\353\213\210\353\213\244.",
+   "\354\275\224\354\226\264\352\260\200 \354\235\264\354\240\204\352\263\274 \352\260\231\353\213"
+   "\244\352\263\240 \355\221\234\354\213\234\355\225\234 \355\224\204\353\240\210\354\236\204\354"
+   "\235\200 \355\231\224\353\251\264\354\227\220 \353\263\264\353\202\264\354\247\200 \354\225\212"
+   "\354\212\265\353\213\210\353\213\244. \355\231\224\353\251\264\354\235\264 \352\262\214\354\236"
+   "\204 \353\263\270\353\236\230\354\235\230 \355\224\204\353\240\210\354\236\204 \354\206\215\353"
+   "\217\204\353\245\274 \353\260\233\352\262\214 \353\220\251\353\213\210\353\213\244. \355\224\204"
+   "\353\240\210\354\236\204 \354\203\235\354\204\261 \353\217\204\352\265\254\354\232\251\354\236"
+   "\205\353\213\210\353\213\244.",
    "\355\224\275\354\205\200 \352\260\200\354\236\245\354\236\220\353\246\254\354\235\230 \353\202"
    "\240\354\271\264\353\241\234\354\232\264 \353\266\200\353\266\204\354\235\204 \354\244\204\354"
    "\235\264\352\270\260 \354\234\204\355\225\264 \354\235\264\353\257\270\354\247\200\354\227\220 "
@@ -14536,6 +15093,11 @@ static const struct
    "\244. \354\205\260\354\235\264\353\215\224\353\245\274 \354\202\254\354\232\251\355\225\240 \352"
    "\262\275\354\232\260 \353\271\204\355\231\234\354\204\261\355\231\224\353\220\230\354\226\264"
    "\354\225\274 \355\225\251\353\213\210\353\213\244.",
+   "\353\221\220 \355\231\224\353\251\264 \354\202\254\354\235\264\354\227\220 \355\221\234\354\213"
+   "\234\355\225\230\354\247\200 \354\225\212\354\235\204 \355\224\275\354\205\200 \354\210\230\354"
+   "\236\205\353\213\210\353\213\244. \353\221\220 \355\231\224\353\251\264 \354\202\254\354\235\264"
+   "\354\227\220 \352\260\204\352\262\251\354\235\204 \353\221\220\353\212\224 \354\275\224\354\226"
+   "\264\354\227\220 \354\202\254\354\232\251\355\225\230\354\204\270\354\232\224.",
    "\353\221\220 \352\260\234\354\235\230 \355\231\224\353\251\264\354\235\204 \355\225\230\353\202"
    "\230\354\235\230 \354\235\264\353\257\270\354\247\200\353\241\234 \354\266\234\353\240\245\355"
    "\225\230\353\212\224 \354\275\224\354\226\264\352\260\200 \355\231\224\353\251\264 \353\240\210"
@@ -14547,6 +15109,19 @@ static const struct
    "\354\235\264\354\225\204\354\233\203\354\235\204 \354\240\234\352\263\265\355\225\240 \352\262"
    "\275\354\232\260 \355\225\264\353\213\271 \353\240\210\354\235\264\354\225\204\354\233\203\354"
    "\235\264 \354\202\254\354\232\251\353\220\251\353\213\210\353\213\244.",
+   "\354\236\205\354\262\264 3D \352\262\214\354\236\204\354\235\230 \354\226\221\354\252\275 \353"
+   "\210\210 \355\231\224\353\251\264\354\235\204 \353\263\264\354\227\254 \354\243\274\353\212\224 "
+   "\353\260\251\354\213\235\354\236\205\353\213\210\353\213\244. 2D\353\212\224 \354\231\274\354"
+   "\252\275 \353\210\210 \355\231\224\353\251\264\353\247\214 \353\263\264\354\227\254 \354\244\215"
+   "\353\213\210\353\213\244. \354\242\214\354\232\260 \353\202\230\353\236\200\355\236\210\354\231"
+   "\200 \354\234\204\354\225\204\353\236\230\353\212\224 3D TV\353\202\230 \355\227\244\353\223\234"
+   "\354\205\213 \353\267\260\354\226\264\354\232\251\354\236\205\353\213\210\353\213\244.",
+   "\354\236\205\354\262\264 3D\353\245\274 \354\247\200\354\233\220\355\225\230\353\212\224 \354"
+   "\275\224\354\226\264\354\235\230 \355\231\224\353\251\264 \355\221\234\354\213\234 \353\260\251"
+   "\354\213\235\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\354\231\274\354\252\275 \353\210\210\352\263\274 \354\230\244\353\245\270\354\252\275 \353\210"
+   "\210 \355\231\224\353\251\264\354\235\204 \354\204\234\353\241\234 \353\260\224\352\277\211\353"
+   "\213\210\353\213\244.",
    "HDR\354\235\204 \354\202\254\354\232\251\355\225\230\354\247\200 \354\225\212\354\235\204 \353"
    "\225\214 \354\202\254\354\232\251\353\220\240 \354\265\234\354\242\205 \354\266\234\353\240\245 "
    "\355\221\234\353\251\264\354\235\230 \353\271\204\355\212\270 \352\271\212\354\235\264\354\236"
@@ -14700,6 +15275,20 @@ static const struct
    "\264\353\262\204\353\212\224 \354\235\264 \354\204\244\354\240\225\352\263\274 \354\203\201\352"
    "\264\200 \354\227\206\354\235\264 \354\212\244\353\240\210\353\223\234\353\220\230\354\247\200 "
    "\354\225\212\352\263\240 \354\213\244\355\226\211\353\220\251\353\213\210\353\213\244.",
+   "\353\271\204\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \354\202\254\354\232"
+   "\251 \354\213\234, \352\263\240\354\240\225 \355\203\200\354\235\264\353\250\270 \353\214\200"
+   "\354\213\240 \353\213\244\354\235\214 \355\231\224\353\251\264 \352\260\261\354\213\240\354\227"
+   "\220 \353\247\236\354\266\260 \354\265\234\353\214\200\355\225\234 \353\212\246\352\262\214 \355"
+   "\224\204\353\240\210\354\236\204\354\235\204 \354\213\234\354\236\221\355\225\251\353\213\210"
+   "\353\213\244. \354\236\205\353\240\245 \354\247\200\354\227\260\354\235\264 \354\244\204\354\226"
+   "\264\353\223\255\353\213\210\353\213\244.",
+   "\353\271\204\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \355\231\224\353\251"
+   "\264 \354\206\215\353\217\204 \353\247\236\354\266\224\352\270\260, \354\210\230\354\247\201 "
+   "\353\217\231\352\270\260 \353\201\224, \354\240\204\354\262\264 \355\231\224\353\251\264\354\235"
+   "\274 \353\225\214 \355\203\200\354\235\264\353\250\270 \353\214\200\354\213\240 \355\231\224\353"
+   "\251\264\354\235\230 VBlank \354\213\240\355\230\270\354\227\220 \353\247\236\354\266\260 \355"
+   "\224\204\353\240\210\354\236\204\354\235\204 \353\202\264\353\263\264\353\203\205\353\213\210"
+   "\353\213\244.",
    "\354\212\244\353\240\210\353\223\234\354\227\220\354\204\234 \353\271\204\353\224\224\354\230"
    "\244 \354\262\230\353\246\254 \354\202\254\354\232\251 \354\213\234, \354\275\224\354\226\264"
    "\352\260\200 \354\240\234\354\213\234\352\260\204 \354\225\210\354\227\220 \354\213\244\355\226"
@@ -14722,6 +15311,15 @@ static const struct
    "\270\214\355\224\204\353\240\210\354\236\204",
    "\354\227\220\353\212\224 \354\240\201\354\232\251\353\220\230\354\247\200 \354\225\212\354\212"
    "\265\353\213\210\353\213\244.",
+   "\353\271\204\353\224\224\354\230\244 \354\212\244\353\240\210\353\223\234 \354\204\244\354\240"
+   "\225\354\235\204 \353\263\200\352\262\275\355\225\251\353\213\210\353\213\244.",
+   "\354\232\264\354\230\201\354\262\264\354\240\234\354\227\220 \353\271\204\353\224\224\354\230"
+   "\244 \354\212\244\353\240\210\353\223\234\353\245\274 \354\235\274\353\260\230 \354\212\244\353"
+   "\240\210\353\223\234\353\263\264\353\213\244 \353\250\274\354\240\200 \354\262\230\353\246\254"
+   "\355\225\264 \353\213\254\353\235\274\352\263\240 \354\232\224\354\262\255\355\225\251\353\213"
+   "\210\353\213\244. \354\213\234\354\212\244\355\205\234\354\235\264 \352\261\260\353\266\200\355"
+   "\225\230\353\251\264 \352\270\260\353\263\270 \354\232\260\354\204\240\354\210\234\354\234\204"
+   "\353\245\274 \352\267\270\353\214\200\353\241\234 \354\224\201\353\213\210\353\213\244.",
    "Metal Argument Buffers \352\270\260\353\212\245\354\235\204 \354\202\254\354\232\251\355\225\230"
    "\354\227\254 \354\204\261\353\212\245 \355\226\245\354\203\201\354\235\204 \353\217\204\353\252"
    "\250\355\225\251\353\213\210\353\213\244. \354\235\274\353\266\200 \354\275\224\354\226\264\353"
@@ -14862,6 +15460,12 @@ static const struct
    "\217\204\353\241\235 \355\225\251\353\213\210\353\213\244.",
    "\354\260\275 \353\252\250\353\223\234 \354\204\244\354\240\225\354\235\204 \353\263\200\352\262"
    "\275\355\225\251\353\213\210\353\213\244.",
+   "\354\260\275 \353\252\250\353\223\234\354\227\220\354\204\234 \354\225\204\354\243\274 \354\225"
+   "\275\355\225\234 \355\210\254\353\252\205\353\217\204\353\245\274 \354\240\201\354\232\251\355"
+   "\225\264 \354\233\220\354\271\230 \354\225\212\353\212\224 \352\260\200\353\263\200 \354\243\274"
+   "\354\202\254\354\234\250\352\263\274 \353\201\212\352\271\200\354\235\204 \355\224\274\355\225"
+   "\251\353\213\210\353\213\244. \354\240\204\354\262\264 \355\231\224\353\251\264\354\227\220\353"
+   "\212\224 \354\230\201\355\226\245\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244.",
    "\353\263\264\354\241\260 \355\231\224\353\251\264\354\235\204 \353\263\204\353\217\204\354\235"
    "\230 \353\215\260\354\212\244\355\201\254\355\203\221 \354\260\275\354\227\220 \355\221\234\354"
    "\213\234\355\225\251\353\213\210\353\213\244.",
@@ -14898,6 +15502,17 @@ static const struct
    "\204\234 \354\247\200\354\240\225\355\225\234 \353\260\260\354\234\250\354\227\220 \353\247\236"
    "\354\266\260 \353\217\231\354\240\201\354\234\274\353\241\234 \354\204\244\354\240\225\353\220"
    "\251\353\213\210\353\213\244.",
+   "\354\260\275\354\235\204 \355\231\224\353\251\264\354\227\220 \353\247\236\354\266\234 \353\225"
+   "\214 \354\223\270 \354\260\275\354\235\230 \355\231\224\353\251\264 \353\271\204\354\234\250\354"
+   "\235\204 \354\240\225\355\225\251\353\213\210\353\213\244.",
+   "\354\260\275\354\235\204 '\354\260\275 \354\227\254\353\260\261'\354\235\204 \353\272\200 \355"
+   "\231\224\353\251\264\354\227\220 \353\223\244\354\226\264\352\260\200\353\212\224 \352\260\200"
+   "\354\236\245 \355\201\260 \355\201\254\352\270\260\353\241\234 \353\247\236\354\266\245\353\213"
+   "\210\353\213\244.",
+   "\354\260\275\354\235\204 \355\231\224\353\251\264\354\227\220 \353\247\236\354\266\234 \353\225"
+   "\214 \354\260\275\352\263\274 \355\231\224\353\251\264 \352\260\200\354\236\245\354\236\220\353"
+   "\246\254 \354\202\254\354\235\264\354\227\220 \353\221\230 \352\260\204\352\262\251\354\235\204 "
+   "\354\240\225\355\225\251\353\213\210\353\213\244.",
    "\355\221\234\354\213\234 \354\260\275\354\235\230 \354\202\254\354\232\251\354\236\220 \353\206"
    "\222\354\235\264 \355\201\254\352\270\260\353\245\274 \354\204\244\354\240\225\355\225\251\353"
    "\213\210\353\213\244. \352\260\222\354\235\204 0\354\234\274\353\241\234 \353\221\220\353\251"
@@ -14994,12 +15609,12 @@ static const struct
    "\354\225\240\354\205\213\354\235\204 \354\260\276\354\235\204 \354\210\230 \354\227\206\354\235"
    "\214",
    "\355\204\260\354\271\230\355\225\264\354\204\234\nRetroArch \353\251\224\353\211\264\353\241\234",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\n\353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\n\353\266\210\353\237\254\354\230\244\352\270"
    "\260",
    "\353\215\260\354\235\264\355\204\260\n\354\227\206\354\235\214",
    "\354\212\244\355\201\254\353\246\260\354\203\267\n\354\227\206\354\235\214",
    "\354\235\264\354\226\264\355\225\230\352\270\260",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\n\354\203\235\354\204\261\355\225\230\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\n\354\203\235\354\204\261\355\225\230\352\270"
    "\260",
 #endif
    "RetroArch \354\240\221\352\267\274\354\204\261 \352\270\260\353\212\245 \354\202\254\354\232\251"
@@ -15044,17 +15659,17 @@ static const struct
    "\264 \"%s\"(\354\234\274)\353\241\234 \354\240\200\354\236\245\353\220\230\354\227\210\354\212"
    "\265\353\213\210\353\213\244.",
    "\354\236\220\353\217\231\352\260\220\354\247\200",
-   "\"%s\"\354\227\220\354\204\234 \354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354"
-   "\236\220\353\217\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\230\244\354\247\200 "
-   "\353\252\273\355\226\210\354\212\265\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\236\220\353\217\231 \353\266\210\353\237"
+   "\"%s\"\354\227\220\354\204\234 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 "
+   "\354\236\220\353\217\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\230\244\354\247"
+   "\200 \353\252\273\355\226\210\354\212\265\353\213\210\353\213\244.",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\236\220\353\217\231 \353\266\210\353\237"
    "\254\354\230\244\352\270\260: ",
-   "\"%s\"\354\227\220\354\204\234 \354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354"
-   "\236\220\353\217\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\231\224\354\212\265"
-   "\353\213\210\353\213\244.",
+   "\"%s\"\354\227\220\354\204\234 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 "
+   "\354\236\220\353\217\231\354\234\274\353\241\234 \353\266\210\353\237\254\354\231\224\354\212"
+   "\265\353\213\210\353\213\244.",
    "\354\236\220\353\217\231\354\240\200\354\236\245\354\235\204 \354\264\210\352\270\260\355\231"
    "\224 \355\225\230\354\247\200 \353\252\273\355\226\210\354\212\265\353\213\210\353\213\244.",
-   "\354\236\220\353\217\231 \354\203\201\355\203\234 \354\240\200\354\236\245 to",
+   "\354\236\220\353\217\231 \354\210\234\352\260\204 \354\240\200\354\236\245 to",
    "\354\275\224\354\226\264 \353\260\261\354\227\205: ",
    "\352\262\200\354\240\225\354\203\211 \355\221\234\354\213\234\355\225\240 \353\257\270\354\202"
    "\254\354\232\251 \355\231\224\353\251\264 \354\227\206\354\235\214",
@@ -15141,7 +15756,7 @@ static const struct
    "\355\230\270\354\212\244\355\212\270\352\260\200 \353\217\204\354\240\204\352\263\274\354\240"
    "\234 \355\225\230\353\223\234\354\275\224\354\226\264 \353\252\250\353\223\234\353\245\274 \353"
    "\263\200\352\262\275\355\226\210\354\212\265\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \353\266\210\353\237\254\354\231"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \353\266\210\353\237\254\354\231"
    "\224\354\212\265\353\213\210\353\213\244. \353\217\204\354\240\204\352\263\274\354\240\234 \355"
    "\225\230\353\223\234\354\275\224\354\226\264 \353\252\250\353\223\234\352\260\200 \355\230\204"
    "\354\236\254 \354\204\270\354\205\230\354\227\220\354\204\234 \353\271\204\355\231\234\354\204"
@@ -15153,7 +15768,7 @@ static const struct
    "\261\355\231\224\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
    "\353\217\204\354\240\204\352\263\274\354\240\234 \355\225\230\353\223\234\354\275\224\354\226"
    "\264 \353\252\250\353\223\234 \354\202\254\354\232\251 \354\244\221\354\227\220\353\212\224 \354"
-   "\203\201\355\203\234\354\240\200\354\236\245 \353\260\217 \353\222\244\353\241\234 \352\260\220"
+   "\210\234\352\260\204 \354\240\200\354\236\245 \353\260\217 \353\222\244\353\241\234 \352\260\220"
    "\352\270\260 \352\270\260\353\212\245\354\235\204 \354\235\264\354\232\251\355\225\240 \354\210"
    "\230 \354\227\206\354\212\265\353\213\210\353\213\244.",
    "\353\204\267\355\224\214\353\240\210\354\235\264 \355\230\270\354\212\244\355\212\270\352\260"
@@ -15187,7 +15802,7 @@ static const struct
    "\353\223\234\354\275\224\354\226\264 \353\252\250\353\223\234\353\245\274 \354\235\274\354\213"
    "\234 \354\240\225\354\247\200\355\225\230\352\261\260\353\202\230 \353\271\204\355\231\234\354"
    "\204\261\355\231\224\355\225\264\354\225\274 \355\225\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \353\266\210\353\237\254\354\230"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \353\266\210\353\237\254\354\230"
    "\244\353\240\244\353\251\264 \353\217\204\354\240\204\352\263\274\354\240\234 \355\225\230\353"
    "\223\234\354\275\224\354\226\264 \353\252\250\353\223\234\353\245\274 \354\235\274\354\213\234"
    "\354\240\225\354\247\200 \353\230\220\353\212\224 \353\271\204\355\231\234\354\204\261\355\231"
@@ -15247,10 +15862,10 @@ static const struct
    "\354\275\224\354\226\264\352\260\200 \353\224\224\354\212\244\355\201\254 \354\240\234\354\226"
    "\264\353\245\274 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\212\265\353"
    "\213\210\353\213\244.",
-   "\354\275\224\354\226\264\352\260\200 \354\203\201\355\203\234\354\240\200\354\236\245\354\235"
+   "\354\275\224\354\226\264\352\260\200 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235"
    "\204 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353"
    "\213\244.",
-   "\354\275\224\354\226\264\352\260\200 \354\203\201\355\203\234\354\240\200\354\236\245 \353\220"
+   "\354\275\224\354\226\264\352\260\200 \354\210\234\352\260\204 \354\240\200\354\236\245 \353\220"
    "\230\353\217\214\353\246\254\352\270\260\353\245\274 \354\247\200\354\233\220\355\225\230\354"
    "\247\200 \354\225\212\354\212\265\353\213\210\353\213\244.",
    "\354\235\264 \355\216\214\354\233\250\354\226\264 \354\227\206\354\235\264 \354\213\244\355\226"
@@ -15262,6 +15877,15 @@ static const struct
    "\355\225\204\354\232\224\355\225\234 \355\216\214\354\233\250\354\226\264\353\245\274 \354\204"
    "\244\354\271\230\355\225\230\354\247\200 \353\252\273\355\226\210\354\212\265\353\213\210\353"
    "\213\244.",
+   "\355\231\225\354\235\270\354\235\204 \353\210\204\353\245\264\353\251\264 \353\202\264\353\240"
+   "\244\353\260\233\354\235\204 \354\210\230 \354\236\210\353\213\244\352\263\240 \355\221\234\354"
+   "\213\234\353\220\234 \355\216\214\354\233\250\354\226\264\353\245\274 \353\202\264\353\240\244"
+   "\353\260\233\354\225\204 \354\204\244\354\271\230\355\225\251\353\213\210\353\213\244.\n\352\267"
+   "\270 \353\260\226\354\235\230 \355\216\214\354\233\250\354\226\264\353\212\224 \354\247\201\354"
+   "\240\221 \352\265\254\355\225\264\354\204\234 \353\204\243\354\226\264\354\225\274 \355\225\251"
+   "\353\213\210\353\213\244.\n\n\353\202\264\353\240\244\353\260\233\354\247\200 \354\225\212\352"
+   "\263\240 \352\263\204\354\206\215\355\225\230\353\240\244\353\251\264 \354\267\250\354\206\214"
+   "\353\245\274 \353\210\204\353\245\264\354\204\270\354\232\224.",
    "\355\225\204\354\232\224\355\225\234 \355\216\214\354\233\250\354\226\264\352\260\200 \354\227"
    "\206\354\212\265\353\213\210\353\213\244:",
    "\354\235\264 \355\216\214\354\233\250\354\226\264\353\212\224 \354\247\201\354\240\221 \353\204"
@@ -15281,18 +15905,19 @@ static const struct
    "\354\275\224\354\226\264 \353\252\251\353\241\235\354\235\204 \354\235\275\354\226\264\354\230"
    "\254 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244!",
    "\354\275\224\354\226\264 \354\236\240\352\270\210 \354\213\244\355\214\250: ",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \355\214\214\354\235\274\354\235\264 \354\204"
-   "\261\352\263\265\354\240\201\354\234\274\353\241\234 \354\203\235\354\204\261\353\220\230\354"
-   "\227\210\354\212\265\353\213\210\353\213\244.",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \355\214\214\354\235\274\354\235\264 \354\204"
-   "\261\352\263\265\354\240\201\354\234\274\353\241\234 \354\202\255\354\240\234\353\220\230\354"
-   "\227\210\354\212\265\353\213\210\353\213\244.",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \354\240\200\354\236\245\353\220\250:",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230\354\235\204 \354\240\200\354\236\245\355\225"
-   "\240 \354\210\230 \354\227\206\354\235\214:",
-   "\353\252\250\353\223\240 \354\275\224\354\226\264 \354\230\265\354\205\230\354\235\264 \352\270"
-   "\260\353\263\270\352\260\222\354\234\274\353\241\234 \354\264\210\352\270\260\355\231\224\353"
-   "\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \355\214"
+   "\214\354\235\274\354\235\264 \354\204\261\352\263\265\354\240\201\354\234\274\353\241\234 \354"
+   "\203\235\354\204\261\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \355\214"
+   "\214\354\235\274\354\235\264 \354\204\261\352\263\265\354\240\201\354\234\274\353\241\234 \354"
+   "\202\255\354\240\234\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \354\240"
+   "\200\354\236\245\353\220\250:",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225\354\235"
+   "\204 \354\240\200\354\236\245\355\225\240 \354\210\230 \354\227\206\354\235\214:",
+   "\353\252\250\353\223\240 \352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204"
+   "\244\354\240\225\354\235\264 \352\270\260\353\263\270\352\260\222\354\234\274\353\241\234 \354"
+   "\264\210\352\270\260\355\231\224\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
    "\354\275\224\354\226\264 \354\236\205\353\240\245\354\204\244\354\240\225 \355\214\214\354\235"
    "\274\354\235\204 \353\266\210\353\237\254\354\231\224\354\212\265\353\213\210\353\213\244.",
    "\354\204\240\355\203\235\353\220\234 \354\275\224\354\226\264 \353\260\261\354\227\205\354\235"
@@ -15458,14 +16083,16 @@ static const struct
    "\354\227\220\354\204\234 \353\266\210\353\237\254\354\230\244\354\247\200 \353\252\273\355\226"
    "\210\354\212\265\353\213\210\353\213\244",
    "\354\235\270\354\210\230 \353\266\204\354\204\235 \354\230\244\353\245\230.",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \355\214\214\354\235\274\354\235\204 \354\202"
-   "\255\354\240\234\355\225\240 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \355\214"
+   "\214\354\235\274\354\235\204 \354\202\255\354\240\234\355\225\240 \354\210\230 \354\227\206\354"
+   "\212\265\353\213\210\353\213\244.",
    "\354\236\205\353\240\245\354\204\244\354\240\225 \355\214\214\354\235\274 \354\202\255\354\240"
    "\234 \354\230\244\353\245\230.",
    "\354\205\260\354\235\264\353\215\224 \355\224\204\353\246\254\354\205\213 \354\202\255\354\240"
    "\234 \354\230\244\353\245\230.",
-   "\354\275\224\354\226\264 \354\230\265\354\205\230 \355\214\214\354\235\274\354\235\204 \354\240"
-   "\200\354\236\245\355\225\240 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244.",
+   "\352\262\214\354\236\204\352\270\260 \354\204\270\353\266\200 \354\204\244\354\240\225 \355\214"
+   "\214\354\235\274\354\235\204 \354\240\200\354\236\245\355\225\240 \354\210\230 \354\227\206\354"
+   "\212\265\353\213\210\353\213\244.",
    "\354\275\224\354\226\264 \354\236\205\353\240\245\354\204\244\354\240\225 \355\214\214\354\235"
    "\274 \354\240\200\354\236\245 \354\230\244\353\245\230.",
    "\354\205\260\354\235\264\353\215\224 \355\224\204\353\246\254\354\205\213 \354\240\200\354\236"
@@ -15490,7 +16117,7 @@ static const struct
    "\355\230\270\354\212\244\355\212\270\354\227\220 \354\227\260\352\262\260\355\225\230\354\247"
    "\200 \353\252\273\355\226\210\354\212\265\353\213\210\353\213\244.",
    "\355\217\264\353\215\224 \354\203\235\354\204\261 \354\213\244\355\214\250.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\235\204 \354\247\200\354\232\260\354\247"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\235\204 \354\247\200\354\232\260\354\247"
    "\200 \353\252\273\355\226\210\354\212\265\353\213\210\353\213\244.",
    "GameMode \355\231\234\354\204\261\355\231\224 \354\213\244\355\214\250",
    "\354\225\225\354\266\225\355\214\214\354\235\274\354\227\220\354\204\234 \352\262\214\354\236"
@@ -15507,7 +16134,7 @@ static const struct
    "\353\217\231\354\230\201\354\203\201 \355\214\214\354\235\274\354\235\204 \353\266\210\353\237"
    "\254\354\230\244\353\212\224 \353\215\260 \354\213\244\355\214\250\355\226\210\354\212\265\353"
    "\213\210\353\213\244.",
-   "\354\230\244\353\262\204\353\240\210\354\235\264 \353\266\210\353\237\254\354\230\244\352\270"
+   "\355\231\224\353\251\264 \353\262\204\355\212\274 \353\266\210\353\237\254\354\230\244\352\270"
    "\260 \354\213\244\355\214\250.",
    "SRAM\354\235\204 \353\266\210\353\237\254\354\230\254 \354\210\230 \354\227\206\354\235\214",
    "\354\203\201\355\203\234 \353\266\210\353\237\254\354\230\244\352\270\260 \354\213\244\355\214"
@@ -15532,7 +16159,7 @@ static const struct
    "\354\236\204\354\213\234\355\214\214\354\235\274 \354\202\255\354\240\234 \354\213\244\355\214"
    "\250",
    "SRAM \354\204\270\354\235\264\353\270\214 \354\213\244\355\214\250",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\213\244\355\214\250:",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\213\244\355\214\250:",
    "\354\235\264\353\246\204 \354\240\204\354\206\241 \354\213\244\355\214\250.",
    "\354\235\264\353\246\204 \355\201\254\352\270\260 \354\240\204\354\206\241 \354\213\244\355\214"
    "\250.",
@@ -15553,9 +16180,9 @@ static const struct
    "\353\205\271\355\231\224 \354\213\234\354\236\221 \354\213\244\355\214\250.",
    "\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245 \354\213\244\355\214"
    "\250.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
    "\260 \354\267\250\354\206\214 \354\213\244\355\214\250.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\352\270"
    "\260 \354\213\244\355\214\250.",
    "\354\235\214\354\206\214\352\261\260 \354\213\244\355\214\250.",
    "\353\271\250\353\246\254 \352\260\220\352\270\260.",
@@ -15569,19 +16196,27 @@ static const struct
    "\355\214\214\354\235\274 \354\227\206\354\235\214",
    "\355\225\230\353\202\230 \354\235\264\354\203\201\354\235\230 \355\216\214\354\233\250\354\226"
    "\264 \355\214\214\354\235\274\354\235\264 \353\266\200\354\241\261",
+   "\353\202\264\353\240\244\353\260\233\354\225\204\354\225\274 \355\225\230\353\212\224 \355\214"
+   "\214\354\235\274 \354\235\274\353\266\200(\353\251\224\353\211\264 \352\267\270\353\246\274, "
+   "\354\273\250\355\212\270\353\241\244\353\237\254 \355\224\204\353\241\234\355\225\204, \354\275"
+   "\224\354\226\264 \354\240\225\353\263\264, \353\215\260\354\235\264\355\204\260\353\262\240\354"
+   "\235\264\354\212\244)\352\260\200 \354\227\206\354\212\265\353\213\210\353\213\244.\n\n\354\247"
+   "\200\352\270\210 \353\202\264\353\240\244\353\260\233\354\235\204\352\271\214\354\232\224? \354"
+   "\235\270\355\204\260\353\204\267 \354\227\260\352\262\260\354\235\264 \355\225\204\354\232\224"
+   "\355\225\251\353\213\210\353\213\244.",
    "\352\262\214\354\236\204 \355\217\264\353\215\224 \354\232\260\354\204\240 \354\204\244\354\240"
    "\225 \353\260\234\352\262\254:",
-   "\354\236\220\353\217\231 \354\203\201\355\203\234\354\240\200\354\236\245 \353\260\234\352\262"
+   "\354\236\220\353\217\231 \354\210\234\352\260\204 \354\240\200\354\236\245 \353\260\234\352\262"
    "\254:",
    "\353\224\224\354\212\244\355\201\254 \353\235\274\353\262\250 \353\260\234\352\262\254",
-   "\354\213\234\354\236\221 \354\203\201\355\203\234\354\240\200\354\236\245 \353\260\234\352\262"
+   "\354\213\234\354\236\221 \354\210\234\352\260\204 \354\240\200\354\236\245 \353\260\234\352\262"
    "\254:",
    "\355\214\214\354\235\274\354\203\201 \354\262\253 \353\215\260\354\235\264\355\204\260 \355\212"
    "\270\353\236\231 \353\260\234\352\262\254",
    "\354\265\234\352\267\274 \353\246\254\355\224\214\353\240\210\354\235\264 \354\240\200\354\236"
    "\245 \354\271\270 \353\260\234\352\262\254",
-   "\354\265\234\352\267\274 \354\203\201\355\203\234\354\240\200\354\236\245 \354\240\200\354\236"
-   "\245 \354\271\270 \353\260\234\352\262\254",
+   "\354\265\234\352\267\274 \354\210\234\352\260\204 \354\240\200\354\236\245 \354\271\270 \353\260"
+   "\234\352\262\254",
    "\354\205\260\354\235\264\353\215\224 \353\260\234\352\262\254",
    "\355\224\204\353\240\210\354\236\204",
    "\352\262\214\354\236\204 \355\217\254\354\273\244\354\212\244 \354\202\254\354\232\251 \354\225"
@@ -15612,6 +16247,12 @@ static const struct
    "\355\202\244 \353\260\217 \353\262\204\355\212\274\354\227\220\354\204\234 \354\206\220\354\235"
    "\204 \353\226\274\354\204\270\354\232\224!",
    "\354\213\234\352\260\204 \354\240\234\355\225\234",
+   "\355\217\254\355\212\270 %u\354\235\230 \354\273\250\355\212\270\353\241\244\353\237\254\353\212"
+   "\224 \354\204\240\354\235\204 \353\275\221\354\234\274\353\251\264 \353\270\224\353\243\250\355"
+   "\210\254\354\212\244\353\241\234 \354\227\260\352\262\260\353\220\251\353\213\210\353\213\244.",
+   "\355\217\254\355\212\270 %u\354\235\230 \354\273\250\355\212\270\353\241\244\353\237\254\353\245"
+   "\274 \355\216\230\354\226\264\353\247\201\355\225\230\354\247\200 \353\252\273\355\226\210\354"
+   "\212\265\353\213\210\353\213\244.",
    "\354\271\230\355\212\270 \354\236\205\353\240\245",
    "\354\271\230\355\212\270 \355\214\214\354\235\274\353\252\205",
    "\354\225\241\354\205\230 \354\204\240\355\203\235",
@@ -15678,6 +16319,11 @@ static const struct
    "\354\236\205\353\240\245 \354\236\254\354\240\225\354\235\230 \355\214\214\354\235\274 \354\235"
    "\264\353\246\204",
    "\353\210\214\353\237\254\354\204\234 \354\260\276\352\270\260",
+   "\354\273\250\355\212\270\353\241\244\353\237\254 \353\252\251\353\241\235\354\235\264 \352\260"
+   "\200\353\223\235 \354\260\274\354\212\265\353\213\210\353\213\244. \354\227\260\352\262\260\354"
+   "\235\264 \353\201\212\352\270\264 \354\273\250\355\212\270\353\241\244\353\237\254 \355\225\230"
+   "\353\202\230\353\245\274 \354\236\220\353\217\231\354\234\274\353\241\234 \353\260\224\352\276"
+   "\270\354\204\270\354\232\224.",
    "\355\224\204\353\246\254\354\205\213 \355\214\214\354\235\274\353\252\205",
    "\354\236\205\353\240\245 \353\246\254\353\247\244\355\225\221 \355\214\214\354\235\274 \354\235"
    "\264\353\246\204",
@@ -15738,13 +16384,13 @@ static const struct
    "\353\266\210\353\237\254\354\230\244\353\212\224 \354\244\221",
    "\352\262\214\354\236\204 \355\214\214\354\235\274 \353\266\210\353\237\254\354\230\244\353\212"
    "\224 \354\244\221",
-   "\354\213\234\354\236\221 \354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237"
+   "\354\213\234\354\236\221 \354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237"
    "\254\354\230\244\353\212\224 \354\244\221:",
    "\354\246\220\352\262\250\354\260\276\352\270\260 \355\214\214\354\235\274 \353\266\210\353\237"
    "\254\354\230\244\353\212\224 \354\244\221",
    "\354\213\244\355\226\211 \352\270\260\353\241\235 \355\214\214\354\235\274 \353\266\210\353\237"
    "\254\354\230\244\353\212\224 \354\244\221",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\353\212"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\353\212"
    "\224 \354\244\221",
    "\354\275\224\354\226\264\353\245\274 \353\250\274\354\240\200 \353\266\210\353\237\254\354\231"
    "\200\354\243\274\354\213\255\354\213\234\354\230\244.",
@@ -15912,10 +16558,10 @@ static const struct
    "\254\352\260\200 \354\227\206\354\212\265\353\213\210\353\213\244.",
    "\354\235\274\354\271\230\355\225\230\353\212\224 \355\225\255\353\252\251 \354\227\206\354\235"
    "\214",
-   "\354\225\204\354\247\201 \353\215\256\354\226\264\354\223\264 \354\203\201\355\203\234\354\240"
+   "\354\225\204\354\247\201 \353\215\256\354\226\264\354\223\264 \354\210\234\352\260\204 \354\240"
    "\200\354\236\245 \355\214\214\354\235\274\354\235\264 \354\227\206\354\212\265\353\213\210\353"
    "\213\244.",
-   "\354\225\204\354\247\201 \353\266\210\353\237\254\354\230\250 \354\203\201\355\203\234\354\240"
+   "\354\225\204\354\247\201 \353\266\210\353\237\254\354\230\250 \354\210\234\352\260\204 \354\240"
    "\200\354\236\245 \355\214\214\354\235\274\354\235\264 \354\227\206\354\212\265\353\213\210\353"
    "\213\244.",
    "\354\235\264\354\232\251 \352\260\200\353\212\245\355\225\234 \353\257\270\353\246\254\353\263"
@@ -15927,8 +16573,8 @@ static const struct
    "\352\261\264\353\204\210\353\233\264 \354\275\224\354\226\264: ",
    "\354\227\205\353\215\260\354\235\264\355\212\270\353\220\234 \354\275\224\354\226\264: ",
    "\355\224\214\353\236\253",
-   "\355\202\244\353\263\264\353\223\234 \354\230\244\353\262\204\353\240\210\354\235\264\352\260"
-   "\200 \354\204\244\354\240\225\353\220\230\354\247\200 \354\225\212\354\225\230\354\212\265\353"
+   "\355\202\244\353\263\264\353\223\234 \355\231\224\353\251\264 \353\262\204\355\212\274\354\235"
+   "\264 \354\204\244\354\240\225\353\220\230\354\247\200 \354\225\212\354\225\230\354\212\265\353"
    "\213\210\353\213\244.",
    "\354\240\200\354\236\245\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213"
    "\244. \354\232\260\354\204\240 \354\204\244\354\240\225 \355\231\234\354\204\261\355\231\224.",
@@ -15978,10 +16624,10 @@ static const struct
    "\354\275\224\354\226\264 \354\264\210\352\270\260\355\231\224 \354\244\221: ",
    "\354\204\240\354\240\234 \355\224\204\353\240\210\354\236\204\354\235\204 \354\202\254\354\232"
    "\251\355\225\240 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244. \354\275\224\354"
-   "\226\264\352\260\200 \352\262\260\354\240\225\354\213\235 \354\203\201\355\203\234\354\240\200"
+   "\226\264\352\260\200 \352\262\260\354\240\225\354\213\235 \354\210\234\352\260\204 \354\240\200"
    "\354\236\245\354\235\204 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\212"
    "\265\353\213\210\353\213\244.",
-   "\354\275\224\354\226\264\352\260\200 \354\203\201\355\203\234 \354\240\200\354\236\245\354\235"
+   "\354\275\224\354\226\264\352\260\200 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235"
    "\204 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\225\204 \354\204\240\354"
    "\240\234 \355\224\204\353\240\210\354\236\204 \352\270\260\353\212\245\354\235\264 \353\271\204"
    "\355\231\234\354\204\261\355\231\224\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244"
@@ -15995,11 +16641,11 @@ static const struct
    "\354\204\240\354\240\234 \355\224\204\353\240\210\354\236\204 \352\270\260\353\212\245\354\235"
    "\204 \354\234\204\355\225\234 \353\251\224\353\252\250\353\246\254 \355\225\240\353\213\271\354"
    "\227\220 \354\213\244\355\214\250\355\226\210\354\212\265\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
    "\260\354\227\220 \354\213\244\355\214\250\355\226\210\354\212\265\353\213\210\353\213\244. \354"
    "\204\240\354\240\234 \355\224\204\353\240\210\354\236\204 \352\270\260\353\212\245\354\235\264 "
    "\353\271\204\355\231\234\354\204\261\355\231\224\353\220\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226"
    "\210\354\212\265\353\213\210\353\213\244. \354\204\240\354\240\234 \355\224\204\353\240\210\354"
    "\236\204 \352\270\260\353\212\245\354\235\264 \353\271\204\355\231\234\354\204\261\355\231\224"
    "\353\220\251\353\213\210\353\213\244.",
@@ -16034,7 +16680,7 @@ static const struct
    "\211\354\205\230:",
    "\354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274 \353\246\254\353\213\244\354\235"
    "\264\353\240\211\354\205\230:",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274 \353\246\254\353\213"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274 \353\246\254\353\213"
    "\244\354\235\264\353\240\211\354\205\230:",
    "\354\236\205\353\240\245\354\204\244\354\240\225\354\235\264 \354\240\200\354\236\245\353\220"
    "\250:",
@@ -16074,14 +16720,14 @@ static const struct
    "\227\210\354\212\265\353\213\210\353\213\244.",
    "\353\223\234\353\235\274\354\235\264\353\262\204 \354\264\210\352\270\260\355\231\224\353\241"
    "\234 \353\240\210\354\275\224\353\224\251 \353\213\244\354\213\234 \354\213\234\354\236\221.",
-   "\354\235\264\354\240\204 \354\203\201\355\203\234\354\240\200\354\236\245 \353\263\265\354\233"
+   "\354\235\264\354\240\204 \354\210\234\352\260\204 \354\240\200\354\236\245 \353\263\265\354\233"
    "\220.",
    "\354\275\224\354\226\264 \353\263\265\354\233\220 \354\244\221: ",
    "\354\205\260\354\235\264\353\215\224: \352\270\260\353\263\270 \354\205\260\354\235\264\353\215"
    "\224 \355\224\204\353\246\254\354\205\213 \353\263\265\352\265\254:",
    "\354\204\270\354\235\264\353\270\214 \355\214\214\354\235\274 \355\217\264\353\215\224 \353\220"
    "\230\353\217\214\353\246\254\352\270\260:",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\214\214\354\235\274 \355\217\264\353\215"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\214\214\354\235\274 \355\217\264\353\215"
    "\224 \353\220\230\353\217\214\353\246\254\352\270\260:",
    "\353\262\204\355\215\274 \355\201\254\352\270\260\352\260\200 \353\204\210\353\254\264 \354\236"
    "\221\354\212\265\353\213\210\353\213\244.",
@@ -16096,8 +16742,8 @@ static const struct
    "\353\222\244\353\241\234 \352\260\220\352\270\260 \353\262\204\355\215\274 \353\201\235\354\227"
    "\220 \353\217\204\353\213\254\355\226\210\354\212\265\353\213\210\353\213\244.",
    "\353\222\244\353\241\234 \352\260\220\354\235\204 \354\210\230 \354\227\206\354\212\265\353\213"
-   "\210\353\213\244. \354\275\224\354\226\264\352\260\200 \354\247\201\353\240\254 \354\203\201\355"
-   "\203\234\354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225\230\354\247\200 "
+   "\210\353\213\244. \354\275\224\354\226\264\352\260\200 \354\247\201\353\240\254 \354\210\234\352"
+   "\260\204 \354\240\200\354\236\245\354\235\204 \354\247\200\354\233\220\355\225\230\354\247\200 "
    "\354\225\212\354\212\265\353\213\210\353\213\244.",
    "\352\262\275\352\263\240: \354\247\200\354\233\220\353\220\230\354\247\200 \354\225\212\353\212"
    "\224 \354\226\270\354\226\264\354\236\205\353\213\210\353\213\244 - \354\230\201\354\226\264\353"
@@ -16112,13 +16758,18 @@ static const struct
    "\353\271\204\353\260\200\353\262\210\355\230\270 \355\225\204\354\232\224",
    "\353\257\270\353\246\254 \354\213\244\355\226\211\354\235\204 \354\202\254\354\232\251\355\225"
    "\240 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244. \354\275\224\354\226\264\352"
-   "\260\200 \352\262\260\354\240\225\354\213\235 \354\203\201\355\203\234\354\240\200\354\236\245"
+   "\260\200 \352\262\260\354\240\225\354\213\235 \354\210\234\352\260\204 \354\240\200\354\236\245"
    "\354\235\204 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\212\265\353\213"
    "\210\353\213\244.",
-   "\354\275\224\354\226\264\352\260\200 \354\203\201\355\203\234 \354\240\200\354\236\245\354\235"
+   "\354\275\224\354\226\264\352\260\200 \354\210\234\352\260\204 \354\240\200\354\236\245\354\235"
    "\204 \354\247\200\354\233\220\355\225\230\354\247\200 \354\225\212\354\225\204 \353\257\270\353"
    "\246\254 \354\213\244\355\226\211 \352\270\260\353\212\245\354\235\264 \353\271\204\355\231\234"
    "\354\204\261\355\231\224\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
+   "\353\257\270\353\246\254 \354\213\244\355\226\211\354\235\264 \354\275\224\354\226\264 \354\203"
+   "\201\355\203\234\353\245\274 \353\220\230\353\217\214\353\246\254\354\247\200 \353\252\273\355"
+   "\225\264 \354\275\224\354\226\264\353\245\274 \353\246\254\354\205\213\355\225\230\352\263\240 "
+   "\353\257\270\353\246\254 \354\213\244\355\226\211\354\235\204 \352\273\220\354\212\265\353\213"
+   "\210\353\213\244.",
    "\353\257\270\353\246\254 \354\213\244\355\226\211 \354\202\254\354\232\251\355\225\264\354\240"
    "\234\353\220\250.",
    "\353\257\270\353\246\254 \354\213\244\355\226\211\354\235\264 \355\231\234\354\204\261\355\231"
@@ -16133,11 +16784,11 @@ static const struct
    "\213\210\353\213\244. \353\257\270\353\246\254 \354\213\244\355\226\211\354\227\220 \355\225\230"
    "\353\202\230\354\235\230 \354\235\270\354\212\244\355\204\264\354\212\244\353\247\214 \354\202"
    "\254\354\232\251\353\220\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
    "\260\354\227\220 \354\213\244\355\214\250\355\226\210\354\212\265\353\213\210\353\213\244. \353"
    "\257\270\353\246\254 \354\213\244\355\226\211 \352\270\260\353\212\245\354\235\264 \353\271\204"
    "\355\231\234\354\204\261\355\231\224\353\220\251\353\213\210\353\213\244.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226"
    "\210\354\212\265\353\213\210\353\213\244. \353\257\270\353\246\254 \354\213\244\355\226\211 \352"
    "\270\260\353\212\245\354\235\264 \353\271\204\355\231\234\354\204\261\355\231\224\353\220\251"
    "\353\213\210\353\213\244.",
@@ -16145,11 +16796,11 @@ static const struct
    "\220 \354\240\200\354\236\245\355\225\250:",
    "\354\240\200\354\236\245 \354\271\270\354\227\220 \354\240\200\354\236\245\355\226\210\354\212"
    "\265\353\213\210\353\213\244: #%d.",
-   "\354\236\220\353\217\231 \354\240\200\354\236\245 \354\271\270\354\227\220 \354\203\201\355\203"
-   "\234 \354\240\200\354\236\245\355\225\250.",
+   "\354\236\220\353\217\231 \354\240\200\354\236\245 \354\271\270\354\227\220 \354\210\234\352\260"
+   "\204 \354\240\200\354\236\245\355\225\250.",
    "\354\240\200\354\236\245 \354\204\261\352\263\265:",
    "RAM \354\240\200\354\236\245 \354\244\221 - \355\230\225\354\213\235: ",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \354\244\221",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\244\221",
    "\352\262\200\354\203\211 \354\244\221",
    "Bluetooth \354\236\245\354\271\230\353\245\274 \352\262\200\354\203\211 \354\244\221...",
    "\354\275\224\354\226\264 \355\203\220\354\203\211 \354\244\221...",
@@ -16202,8 +16853,8 @@ static const struct
    "\262\203\354\236\205\353\213\210\353\213\244.",
    "\353\217\231\354\230\201\354\203\201 \354\236\254\354\203\235.",
    "\353\217\231\354\230\201\354\203\201 \353\205\271\355\231\224 \354\213\234\354\236\221:",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \355\201\254\352\270\260",
-   "\354\203\201\355\203\234 \354\240\200\354\236\245 \354\271\270",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \355\201\254\352\270\260",
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \354\271\270",
    "\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245 \354\244\221.",
    "TLS \354\235\270\354\246\235\354\204\234 \352\262\200\354\246\235\354\235\264 \353\271\204\355"
    "\231\234\354\204\261\355\231\224\353\220\230\354\226\264 \354\236\210\354\212\265\353\213\210"
@@ -16223,9 +16874,9 @@ static const struct
    "\260",
    "\354\235\264\353\257\270\354\247\200\353\245\274 \355\221\234\354\213\234\355\225\240 \354\210"
    "\230 \354\227\206\354\212\265\353\213\210\353\213\244",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\266\210\353\237\254\354\230\244\352\270"
    "\260 \354\267\250\354\206\214.",
-   "\354\203\201\355\203\234\354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\353\212"
+   "\354\210\234\352\260\204 \354\240\200\354\236\245 \353\220\230\353\217\214\353\246\254\353\212"
    "\224 \354\244\221...",
    "\354\225\214 \354\210\230 \354\227\206\353\212\224 \354\273\264\355\214\214\354\235\274\353\237"
    "\254",
@@ -16257,6 +16908,10 @@ static const struct
    "\353\271\204\353\224\224\354\230\244 \355\225\204\355\204\260: \355\231\234\354\204\261",
    "\353\271\204\353\224\224\354\230\244 \354\243\274\354\202\254\354\234\250\354\235\264 %s Hz\353"
    "\241\234 \353\263\200\352\262\275\353\220\230\354\227\210\354\212\265\353\213\210\353\213\244.",
+   "\355\231\224\353\251\264 %u\354\235\230 \354\205\260\354\235\264\353\215\224\353\245\274 \353"
+   "\266\210\353\237\254\354\230\244\354\247\200 \353\252\273\355\225\264 \354\205\260\354\235\264"
+   "\353\215\224 \354\227\206\354\235\264 \355\221\234\354\213\234\355\225\251\353\213\210\353\213"
+   "\244",
    "\353\267\260\355\217\254\355\212\270 \355\201\254\352\270\260 \352\263\204\354\202\260 \354\213"
    "\244\355\214\250! \354\233\220\354\213\234 \353\215\260\354\235\264\355\204\260\353\245\274 \352"
    "\263\204\354\206\215 \354\202\254\354\232\251\355\225\251\353\213\210\353\213\244. \354\240\225"
@@ -16274,6 +16929,68 @@ static const struct
    "\354\240\225\355\231\225\355\225\234 \355\224\204\353\240\210\354\236\204 \353\217\231\352\270"
    "\260\355\231\224\352\260\200 \355\231\234\354\204\261\355\231\224\353\220\230\354\227\210\354"
    "\212\265\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\352"
+   "\260\200 \354\235\264\354\240\204\354\227\220 \353\251\210\354\266\260\354\204\234 \354\235\264 "
+   "\354\275\224\354\226\264\354\227\220\354\204\234\353\212\224 \352\272\274\354\241\214\354\212"
+   "\265\353\213\210\353\213\244. \353\213\244\354\213\234 \354\223\260\353\240\244\353\251\264 \353"
+   "\213\244\354\213\234 \352\263\240\353\245\264\354\204\270\354\232\224.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353"
+   "\245\274 \354\213\234\354\236\221\355\225\230\354\247\200 \353\252\273\355\225\264 \354\213\234"
+   "\354\212\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\224"
+   "\201\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\354"
+   "\235\230 .json \355\214\214\354\235\274\354\235\204 \354\223\270 \354\210\230 \354\227\206\354"
+   "\226\264 \354\213\234\354\212\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262\204"
+   "\353\245\274 \354\224\201\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\354"
+   "\227\220 \355\225\204\354\232\224\355\225\234 \352\270\260\353\212\245\354\235\264 \354\227\206"
+   "\354\226\264 \354\213\234\354\212\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262"
+   "\204\353\245\274 \354\224\201\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353"
+   "\245\274 \354\223\260\354\247\200 \354\225\212\354\235\214: %s. \354\213\234\354\212\244\355\205"
+   "\234 \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\224\201\353\213\210\353"
+   "\213\244.",
+   "macOS\352\260\200 \354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235"
+   "\264\353\262\204\353\245\274 \352\262\251\353\246\254\355\226\210\354\212\265\353\213\210\353"
+   "\213\244. \354\213\234\354\212\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262\204"
+   "\353\245\274 \354\224\201\353\213\210\353\213\244.",
+   "Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \353\260\224\352\276\270\353"
+   "\240\244\353\251\264 \354\225\261\354\235\204 \353\213\244\354\213\234 \354\213\234\354\236\221"
+   "\355\225\230\354\204\270\354\232\224.",
+   "\354\213\234\354\212\244\355\205\234 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353"
+   "\241\234 \354\213\234\354\236\221\355\226\210\354\212\265\353\213\210\353\213\244.",
+   "SDL3 \354\273\250\355\205\215\354\212\244\355\212\270 \353\223\234\353\235\274\354\235\264\353"
+   "\262\204\353\212\224 macOS\354\227\220\354\204\234 \354\202\254\354\232\251\354\236\220 Vulkan "
+   "\353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\223\270 \354\210\230 \354\227"
+   "\206\354\212\265\353\213\210\353\213\244. \354\213\234\354\212\244\355\205\234 \353\223\234\353"
+   "\235\274\354\235\264\353\262\204\353\245\274 \354\224\201\353\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353"
+   "\212\224 \354\225\210\353\223\234\353\241\234\354\235\264\353\223\234 9 \354\235\264\354\203\201"
+   "\354\235\264 \355\225\204\354\232\224\355\225\251\353\213\210\353\213\244. \354\213\234\354\212"
+   "\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\224\201\353"
+   "\213\210\353\213\244.",
+   "\354\202\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353"
+   "\212\224 Vulkan \353\241\234\353\215\224 1.3.235 \354\235\264\354\203\201\354\235\264 \355\225"
+   "\204\354\232\224\355\225\251\353\213\210\353\213\244. \354\213\234\354\212\244\355\205\234 \353"
+   "\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\224\201\353\213\210\353\213\244.",
+   "\354\213\234\354\236\221\355\225\230\354\247\200 \353\252\273\355\225\250",
+   "\353\235\274\354\235\264\353\270\214\353\237\254\353\246\254\353\245\274 \353\266\210\353\237"
+   "\254\354\230\244\354\247\200 \353\252\273\355\225\250 (%s)",
+   "\354\213\234\354\212\244\355\205\234 Vulkan \353\241\234\353\215\224\352\260\200 \354\202\254"
+   "\354\232\251\355\225\230\354\247\200 \354\225\212\354\235\214",
+   "\354\247\200\354\233\220\355\225\230\353\212\224 GPU\353\245\274 \354\260\276\354\247\200 \353"
+   "\252\273\355\225\250",
+   "\354\247\200\354\233\220\355\225\230\353\212\224 GPU\353\245\274 \354\260\276\354\247\200 \353"
+   "\252\273\355\225\250 (\354\235\264 \352\270\260\352\270\260\353\212\224 Adreno GPU)",
+   "\354\247\200\354\233\220\355\225\230\353\212\224 GPU\353\245\274 \354\260\276\354\247\200 \353"
+   "\252\273\355\225\250 (\354\235\264 \352\270\260\352\270\260\353\212\224 Mali GPU)",
+   "\354\236\230\353\252\273\353\220\234 \355\214\250\355\202\244\354\247\200 (%s)",
+   "\354\213\234\354\236\221\355\225\230\354\247\200 \353\252\273\355\225\250 (%s)",
+   "\355\227\244\353\223\234\354\205\213 \353\237\260\355\203\200\354\236\204\354\235\200 \354\202"
+   "\254\354\232\251\354\236\220 Vulkan \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274"
+   " \354\223\270 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244. \354\213\234\354"
+   "\212\244\355\205\234 \353\223\234\353\235\274\354\235\264\353\262\204\353\245\274 \354\224\201"
+   "\353\213\210\353\213\244.",
    "\355\201\264\353\235\274\354\235\264\354\226\270\355\212\270\353\245\274 \352\270\260\353\213"
    "\244\353\246\254\352\263\240 \354\236\210\354\212\265\353\213\210\353\213\244...",
 #ifdef HAVE_LAKKA
@@ -16288,7 +17005,7 @@ static const struct
  * compiler that pads this struct fails here instead of
  * misindexing at runtime. */
 typedef char msg_hash_ko_blob_check[
-      (sizeof(msg_hash_ko_blob) == (234983u
+      (sizeof(msg_hash_ko_blob) == (248352u
 #ifdef ANDROID
        + 436u
 #endif
@@ -16344,11 +17061,14 @@ typedef char msg_hash_ko_blob_check[
 #ifdef ANDROID
        + 27u
 #endif
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+       + 33u
+#endif
 #ifdef GEKKO
        + 17u
 #endif
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
-       + 47u
+       + 50u
 #endif
 #ifdef HAVE_SDL3
        + 27u
@@ -16356,7 +17076,7 @@ typedef char msg_hash_ko_blob_check[
 #ifdef ANDROID
        + 27u
        + 23u
-       + 50u
+       + 51u
        + 46u
        + 33u
        + 57u
@@ -16552,7 +17272,7 @@ typedef char msg_hash_ko_blob_check[
        + 54u
        + 57u
        + 54u
-       + 179u
+       + 180u
        + 58u
 #endif
 #ifdef HAVE_MIST
@@ -16571,14 +17291,17 @@ typedef char msg_hash_ko_blob_check[
 #ifdef ANDROID
        + 312u
 #endif
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+       + 135u
+#endif
 #ifdef GEKKO
        + 55u
 #endif
 #if defined(HAVE_DINPUT) || defined(HAVE_WINRAWINPUT)
-       + 73u
+       + 76u
 #endif
 #if defined(ANDROID)
-       + 163u
+       + 165u
 #endif
 #ifdef HAVE_SDL3
        + 307u
@@ -16586,7 +17309,7 @@ typedef char msg_hash_ko_blob_check[
 #ifdef ANDROID
        + 80u
        + 237u
-       + 400u
+       + 389u
        + 274u
        + 268u
        + 234u
@@ -16719,7 +17442,7 @@ typedef char msg_hash_ko_blob_check[
        + 87u
 #endif
 #ifdef _3DS
-       + 207u
+       + 211u
        + 125u
 #endif
 #ifdef HAVE_ODROIDGO2
@@ -16759,11 +17482,11 @@ typedef char msg_hash_ko_blob_check[
 #ifdef _3DS
        + 28u
        + 33u
-       + 26u
+       + 27u
        + 17u
        + 20u
        + 13u
-       + 26u
+       + 27u
 #endif
 #ifdef HAVE_MIST
        + 36u
@@ -17044,6 +17767,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
 #ifndef HAVE_DYNAMIC
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ALWAYS_RELOAD_CORE_ON_RUN_CONTENT,
 #endif
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ANDROID_INPUT_DISCONNECT_WORKAROUND,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_APPICON_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ASSETS_DIRECTORY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_ASIO_CONTROL_PANEL,
@@ -17061,6 +17785,8 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_FASTPATH_S16,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_FILTER_DIR,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_FORMAT_NEGOTIATION,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_FORMAT_NEGOTIATION_FLOAT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_FORMAT_NEGOTIATION_INT16,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_HEADPHONE_VIRTUAL_SURROUND,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_LATENCY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_LATENCY_FLOOR,
@@ -17077,6 +17803,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_DISPLAY_INFO_OUTPUT),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_MIDI_OUTPUT),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_OUTPUT_SETTINGS),
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_PIPELINE_FILL_CAP,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_RATE_CONTROL_DELTA,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_RESAMPLER_DRIVER,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_RESAMPLER_HQ_OVERSAMPLING,
@@ -17094,6 +17821,10 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_SYNC,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_AUDIO_SYNCHRONIZATION_SETTINGS),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_SYNCHRONIZATION_SETTINGS),
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_THREADED_PIPELINE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_THREADING_SETTINGS,
+   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_CPU_THREADS),
+   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_THREADING_SETTINGS),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_TIME_STRETCH,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_AUDIO_TIME_STRETCH_LOWPASS,
@@ -17390,6 +18121,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CORE_DELETE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CORE_DELETE_BACKUP_LIST,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CORE_ENABLE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CORE_FIRMWARE_NOTIFICATION_ENABLE,
 #ifdef HAVE_GAME_AI
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CORE_GAME_AI_OPTIONS,
 #endif
@@ -17419,6 +18151,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_NONE),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OZONE_HEADER_ICON_NONE),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OZONE_HEADER_SEPARATOR_NONE),
+   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_PLAYLIST_INLINE_CORE_DISPLAY_NEVER),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_PLAYLIST_MANAGER_SORT_MODE_OFF),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_RGUI_UPSCALE_NONE),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_SCAN_USE_DB_NONE),
@@ -17491,7 +18224,6 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CPU_POLICY_MAX_FREQ,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CPU_POLICY_MENU_GOVERNOR,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CPU_POLICY_MIN_FREQ,
-   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CPU_THREADS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CREATE_NEW_PLAYLIST,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CRT_SWITCH_HIRES_MENU,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_CRT_SWITCH_PORCH_ADJUST,
@@ -17762,16 +18494,20 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ADC_TYPE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_AIM_STICK,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ALL_USERS_CONTROL_MENU,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_ANTI_DEADZONE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_DEADZONE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_LEFT_X_MINUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_LEFT_X_PLUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_LEFT_Y_MINUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_LEFT_Y_PLUS,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_OUTER_DEADZONE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_RESPONSE_CURVE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_RIGHT_X_MINUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_RIGHT_X_PLUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_RIGHT_Y_MINUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_RIGHT_Y_PLUS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_SENSITIVITY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANALOG_TRIGGER_DEADZONE,
 #ifdef ANDROID
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_ANDROID_SYSTEM_KEYBOARD,
 #endif
@@ -17835,6 +18571,9 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_JOYPAD_X,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_JOYPAD_Y,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_KEY,
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_KEYBOARD_BACKGROUND,
+#endif
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_KEYBOARD_GAMEPAD_MAPPING_TYPE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_KEYBOARD_INDEX,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_INPUT_KEYBOARD_INDEX_ABSENT,
@@ -18060,6 +18799,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_JIT_AVAILABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_JOYPAD_AUTOCONFIG_DIR,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_JOYPAD_DRIVER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_KEEP_ASSETS_IN_ZIP,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_KEYBOARD,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_KEYBOARD_DEVICE_INFO,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_KEYBOARD_DEVICE_NAME,
@@ -18105,6 +18845,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MAIN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MAIN_MENU,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_MENU_ADD_CONTENT_ENTRY_DISPLAY_MAIN_TAB),
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MAIN_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MANAGE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MANUAL_CONTENT_SCAN_CORE_NAME,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_PLAYLIST_MANAGER_DEFAULT_CORE),
@@ -18236,6 +18977,8 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_SIZE),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_XR_SCALE),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_BROWSER_SORT_TYPE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_CHANGED_SETTING_COLOR,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_CHANGED_SETTING_SOURCE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_CHANGED_SETTING_SOURCE_CONFIG,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_ASPECT_RATIO_CONFIG),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_DISABLE_KIOSK_MODE,
@@ -18246,7 +18989,6 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_FILE_BROWSER_EXTENSION_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_FILE_BROWSER_EXTENSION_DISPLAY_DUPLICATES_ONLY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_FILE_BROWSER_EXTENSION_DISPLAY_NEVER,
-   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_PLAYLIST_INLINE_CORE_DISPLAY_NEVER),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_FILE_BROWSER_SETTINGS,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_QT_TAB_FILE_BROWSER),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_FILE_BROWSER_SORT,
@@ -18343,6 +19085,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_STARTUP_PAGE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_TEXTURE_MIPMAPPING,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_THUMBNAIL_PREVIEW_AUDIO,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_THUMBNAIL_PREVIEW_THREADS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_THUMBNAIL_UPSCALE_THRESHOLD,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_TICKER_SMOOTH,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_MENU_TICKER_SPEED,
@@ -18554,6 +19297,8 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_FONT_ENABLE),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ONSCREEN_NOTIFICATIONS_VIEWS_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ONSCREEN_OVERLAY_SETTINGS,
+   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OVERLAY),
+   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OVERLAY_DIRECTORY),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OVERLAY_SETTINGS),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_ONSCREEN_VIDEO_LAYOUT_SETTINGS,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_LAYOUT_DIRECTORY),
@@ -18562,8 +19307,6 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OSK_OVERLAY_SETTINGS),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OSK_OVERLAY_OPACITY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OSK_OVERLAY_PRESET,
-   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OVERLAY,
-   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_OVERLAY_DIRECTORY),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OVERLAY_ASPECT_ADJUST_LANDSCAPE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OVERLAY_ASPECT_ADJUST_PORTRAIT,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_OVERLAY_AUTOLOAD_PREFERRED,
@@ -18673,7 +19416,6 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SHOW_SUBLABELS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SORT_ALPHABETICAL,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SUBLABEL_CORE,
-   MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY_CORE),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SUBLABEL_LAST_PLAYED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SUBLABEL_LAST_PLAYED_STYLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_PLAYLIST_SUBLABEL_PLAY_COUNT,
@@ -18794,6 +19536,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_NAME,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_NEW_PLAYLIST,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY_CORE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY_DATABASE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY_EXTENSIONS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QT_PLAYLIST_ENTRY_EXTENSIONS_PLACEHOLDER,
@@ -18865,6 +19608,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
 #ifdef HAVE_GAME_AI
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QUICK_MENU_SHOW_GAME_AI,
 #endif
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QUICK_MENU_SHOW_GAME_SCREENS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QUICK_MENU_SHOW_OPTIONS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QUICK_MENU_SHOW_REPLAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_QUICK_MENU_SHOW_RESET_CORE_ASSOCIATION,
@@ -19383,12 +20127,14 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FILTER_ENABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FILTER_FLICKER,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FILTER_REMOVE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FILTER_THREADS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FONT_PATH,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FONT_SIZE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FORCE_RESOLUTION,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FORCE_SRGB_DISABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FRAME_DELAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FRAME_DELAY_AUTO,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FRAME_TIME_SAMPLE_FROM_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FRAME_TIME_SAMPLE_GATED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FSE_FORCED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FSE_NEGOTIATION,
@@ -19398,6 +20144,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FULLSCREEN_MODE_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FULLSCREEN_X,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_FULLSCREEN_Y,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_GAME_SCREENS_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_GAMMA,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_GL_DIRECT_SPIRV,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_GPU_INDEX,
@@ -19419,10 +20166,14 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_OUTPUT_KEPT,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_OUTPUT_NOT_AVAILABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_SCANLINES,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_SEND_LUMINANCE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_SUBPIXEL_LAYOUT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HDR_USE_DISPLAY_PEAK,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_HW_DECODE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MAX_FRAME_LATENCY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MAX_SWAPCHAIN_IMAGES,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MENU_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MENU_FOLLOWS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MENU_FOLLOWS_SCREEN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MESSAGE_BGCOLOR_BLUE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_MESSAGE_BGCOLOR_ENABLE,
@@ -19479,6 +20230,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_OVERSCAN_CORRECTION_BOTTOM,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_OVERSCAN_CORRECTION_TOP,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_POST_FILTER_RECORD,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_PRESENT_TIMING_FROM_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_RECORD_CONFIG_TYPE_RECORDING_CUSTOM,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_RECORD_CONFIG_TYPE_STREAMING_CUSTOM),
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_XMB_ICON_THEME_CUSTOM),
@@ -19504,10 +20256,21 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCALE_INTEGER_SCALING_UNDERSCALE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCANLINE_SYNC,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCAN_SUBFRAMES,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_CORE_DEFAULT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_CORNER,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_CORNER_BOTTOM,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_FILTER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_FILTER_SHARP,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_FILTER_SMOOTH,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_INSET_DEFAULT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_INTEGER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_LAYOUT,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_LAYOUT_HORIZONTAL,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_LAYOUT_VERTICAL,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_OPACITY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_OVER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_CORNER,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_FULLSCREEN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_WINDOW_HEIGHT,
@@ -19516,8 +20279,14 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_WIDTH),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_WINDOW_X,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_PAGE_WINDOW_Y,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SELECTED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SETTINGS,
    MSG_HASH_ALIAS(MSG_OPENXR_EDIT_TAG_SCREEN),
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SHADER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SHADER_FAILED,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SHADER_GAME,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_SIZE,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_WINDOWS_RESTORE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_WINDOW_FULLSCREEN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_WINDOW_HEIGHT,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SCREEN_WINDOW_WIDTH,
@@ -19548,16 +20317,21 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SHADER_REMEMBER_LAST_DIR,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SHADER_SUBFRAMES,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SHARED_CONTEXT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SKIP_DUPE_FRAMES,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SMOOTH,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SOFT_FILTER,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SPLIT_GAP,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SPLIT_SCREENS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SPLIT_SCREENS_SIDE_BY_SIDE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_SPLIT_SCREENS_STACKED,
    MSG_HASH_ALIAS(MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE_TOP_BOTTOM),
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE_ANAGLYPH,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE_INTERLACED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE_SBS_FULL,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_MODE_SBS_HALF,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STEREO_SWAP_EYES,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STREAMING_MODE_LOCAL,
    MSG_HASH_ALIAS(MSG_LOCAL),
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_STREAM_QUALITY,
@@ -19590,7 +20364,9 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_TEMPORAL_UPSCALER_SHARPNESS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_THREADED,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_THREADED_DISPLAY_PACING,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_THREADED_PACING_VBLANK,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_THREADED_PRESENT_REPEAT,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_USE_METAL_ARG_BUFFERS,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_VFILTER,
 #if defined(RARCH_MOBILE)
@@ -19618,12 +20394,16 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
 #endif
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOWED_FULLSCREEN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOWED_MODE_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOWED_VRR_WORKAROUND,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOWS_ENABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOWS_ENABLE_ANDROID,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_AUTO_HEIGHT_MAX,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_AUTO_WIDTH_MAX,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_CUSTOM_SIZE_ENABLE,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_FIT_ASPECT_RATIO_INDEX,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_FIT_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_FIT_MARGIN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_MAIN,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_OFFSET_X,
    (msg_hash_id_t)MENU_ENUM_LABEL_VALUE_VIDEO_WINDOW_OFFSET_Y,
@@ -19739,6 +20519,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_OUTPUT_LAYOUT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_OUTPUT_RATE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_OUTPUT_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_PIPELINE_FILL_CAP,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_RATE_CONTROL_DELTA,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_RESAMPLER_DRIVER,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_RESAMPLER_HQ_OVERSAMPLING,
@@ -19749,6 +20530,9 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_SINK_RATE_ESTIMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_SYNC,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_SYNCHRONIZATION_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_THREADED_PIPELINE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_THREADING_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_TIME_STRETCH,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_TIME_STRETCH_LOWPASS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_AUDIO_VOLUME,
@@ -19895,6 +20679,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_DELETE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_DELETE_BACKUP_LIST,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_ENABLE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_FIRMWARE_NOTIFICATION_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_INFORMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_INFO_CACHE_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_CORE_INFO_SAVESTATE_BYPASS,
@@ -19957,6 +20742,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISCORD_ALLOW,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISC_INFORMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISK_IMAGE_APPEND,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISK_INDEX,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISK_INSERT_PENDING,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISK_OPTIONS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_DISK_TRAY_EJECT,
@@ -20017,11 +20803,16 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ADC_TYPE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_AIM_STICK,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ALL_USERS_CONTROL_MENU,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_ANTI_DEADZONE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_DEADZONE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_OUTER_DEADZONE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_RESPONSE_CURVE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_SENSITIVITY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANALOG_TRIGGER_DEADZONE,
 #ifdef ANDROID
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ANDROID_SYSTEM_KEYBOARD,
 #endif
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ASSIGN_PORTS_KEYBOARD,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_ASSIGN_PORTS_ON_BUTTON_PRESS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_AUTODETECT_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_AUTO_GAME_FOCUS,
@@ -20047,8 +20838,12 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_HOTKEY_BLOCK_DELAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_HOTKEY_DEVICE_MERGE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_HOTKEY_FOLLOWS_PLAYER1,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_HOTKEY_TAP_DELAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_INFORMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_JOYPAD_BACKGROUND,
+#if defined(_WIN32) && defined(HAVE_WINRAWINPUT)
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_KEYBOARD_BACKGROUND,
+#endif
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_KEYBOARD_INDEX,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_MAX_USERS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_MENU_ENUM_TOGGLE_GAMEPAD_COMBO,
@@ -20163,6 +20958,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_OVERLAY_SHOW_INPUTS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_OVERLAY_SHOW_INPUTS_PORT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_OVERLAY_SHOW_MOUSE_CURSOR,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_OVERLAY_TOUCH_SCREEN,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_PAD_FIND,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_PLAYS_AS_ABOVE_MAX_USERS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_PLAYS_AS_ADD,
@@ -20217,6 +21013,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TOUCH_VMOUSE_TOUCHPAD,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TOUCH_VMOUSE_TRACKBALL,
 #endif
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TRIGGER_FULL_RANGE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TURBO_ALLOW_DPAD,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TURBO_BIND,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_TURBO_BUTTON,
@@ -20230,6 +21027,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_INPUT_USER_REMAPS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_JOYPAD_AUTOCONFIG_DIR,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_JOYPAD_DRIVER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_KEEP_ASSETS_IN_ZIP,
 #ifdef HAVE_LAKKA_SWITCH
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_LAKKA_SWITCH_OPTIONS,
 #endif
@@ -20254,6 +21052,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_LOG_TO_FILE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_LOG_TO_FILE_TIMESTAMP,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_LOG_VERBOSITY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MAIN_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MANUAL_CONTENT_SCAN_CORE_NAME,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MANUAL_CONTENT_SCAN_DAT_FILE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MANUAL_CONTENT_SCAN_DAT_FILE_FILTER,
@@ -20286,16 +21085,23 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MEMORY_SHOW,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MEMORY_UPDATE_INTERVAL,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_ALLOW_TABS_BACK,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_AUTO_INSERT_DISK,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_BACKDROP_BLUR,
 #ifdef _3DS
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_BOTTOM_SETTINGS,
 #endif
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_CHANGED_SETTING_COLOR,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_CHANGED_SETTING_SOURCE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_DISABLE_KIOSK_MODE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_DRIVER,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_ENABLE_KIOSK_MODE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FILE_BROWSER_DESCENDING,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FILE_BROWSER_EXTENSION_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FILE_BROWSER_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FILE_BROWSER_SORT,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FILE_BROWSER_VIEW,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FRAMEBUFFER_OPACITY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_FRAME_RATE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_HDR_BRIGHTNESS_NITS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_HORIZONTAL_ANIMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_INPUT_SWAP_OK_CANCEL,
@@ -20361,6 +21167,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_STARTUP_PAGE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_TEXTURE_MIPMAPPING,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_THUMBNAIL_PREVIEW_AUDIO,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_THUMBNAIL_PREVIEW_THREADS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_THUMBNAIL_UPSCALE_THRESHOLD,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_TICKER_SMOOTH,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_MENU_TICKER_SPEED,
@@ -20557,6 +21364,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_SORT_ALPHABETICAL,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_SUBLABEL_LAST_PLAYED_STYLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_SUBLABEL_RUNTIME_TYPE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_THUMBNAIL_OTHER_REGIONS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_USE_FILENAME,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PLAYLIST_USE_OLD_FORMAT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_PL_THUMBNAILS_UPDATER_LIST,
@@ -20588,6 +21396,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
 #ifdef HAVE_GAME_AI
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_QUICK_MENU_SHOW_GAME_AI,
 #endif
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_QUICK_MENU_SHOW_GAME_SCREENS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_QUICK_MENU_SHOW_INFORMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_QUICK_MENU_SHOW_OPTIONS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_QUICK_MENU_SHOW_REPLAY,
@@ -20727,6 +21536,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_LATENCY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_LOGGING,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_NETWORK,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_ONSCREEN_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_PLAYLISTS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_POWER_MANAGEMENT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SETTINGS_SHOW_RECORDING,
@@ -20824,6 +21634,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_SYSTEM_INFORMATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_TAKE_SCREENSHOT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_THREADED_DATA_RUNLOOP_ENABLE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_THREAD_PREFER_FAST_CORES,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_THUMBNAILS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_THUMBNAILS_DIRECTORY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_THUMBNAILS_MATERIALUI,
@@ -20895,10 +21706,12 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_DLSS_NR_SKIN_STRUCTURE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_DLSS_NR_STYLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_DRIVER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_DRIVER_PACING,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FILTER,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FILTER_DIR,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FILTER_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FILTER_REMOVE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FILTER_THREADS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FONT_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FONT_PATH,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FONT_SIZE,
@@ -20906,6 +21719,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FORCE_SRGB_DISABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FRAME_DELAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FRAME_DELAY_AUTO,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FRAME_TIME_SAMPLE_FROM_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FRAME_TIME_SAMPLE_GATED,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FSE_NEGOTIATION,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FSR_DIRECTORY,
@@ -20913,6 +21727,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FULLSCREEN_MODE_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FULLSCREEN_X,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_FULLSCREEN_Y,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_GAME_SCREENS_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_GL_DIRECT_SPIRV,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_GPU_INDEX,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_GPU_RECORD,
@@ -20928,12 +21743,17 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_EXPAND_GAMUT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_MAX_NITS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_PAPER_WHITE_NITS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_SCANLINES,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_SEND_LUMINANCE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_SUBPIXEL_LAYOUT,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HDR_USE_DISPLAY_PEAK,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_HW_DECODE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_LAYOUT_DIRECTORY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MAX_FRAME_LATENCY,
    MSG_HASH_ALIAS(MENU_ENUM_SUBLABEL_VIDEO_MAX_SWAPCHAIN_IMAGES),
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MENU_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MENU_FOLLOWS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MESSAGE_BGCOLOR_BLUE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MESSAGE_BGCOLOR_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_MESSAGE_BGCOLOR_GREEN,
@@ -20953,6 +21773,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_OVERSCAN_CORRECTION_BOTTOM,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_OVERSCAN_CORRECTION_TOP,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_POST_FILTER_RECORD,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_PRESENT_TIMING_FROM_DISPLAY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_REFRESH_RATE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_REFRESH_RATE_AUTO,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_REFRESH_RATE_POLLED,
@@ -20966,7 +21787,19 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCALING_SETTINGS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCAN_SUBFRAMES,
    MSG_HASH_ALIAS(MENU_ENUM_SUBLABEL_VIDEO_SHADER_SUBFRAMES),
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_CORNER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_DISPLAY_DESKTOP,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_DISPLAY_SHOWN,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_FILTER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_INTEGER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_LAYOUT,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_OPACITY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_SELECTED,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_SHADER,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_SIZE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_WINDOWS_RESTORE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_WINDOW_FULLSCREEN,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_WINDOW_HEIGHT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SCREEN_WINDOW_WIDTH,
@@ -20996,8 +21829,13 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SHADER_PRESET_SAVE_PARENT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SHADER_PRESET_SAVE_REFERENCE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SHARED_CONTEXT,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SKIP_DUPE_FRAMES,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SMOOTH,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SPLIT_GAP,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SPLIT_SCREENS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_STEREO_MODE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_STEREO_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_STEREO_SWAP_EYES,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SWAPCHAIN_BIT_DEPTH,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SWAP_INTERVAL,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_SYNCHRONIZATION_SETTINGS,
@@ -21006,7 +21844,11 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_TEMPORAL_UPSCALER_QUALITY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_TEMPORAL_UPSCALER_SHARPNESS,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREADED,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREADED_DISPLAY_PACING,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREADED_PACING_VBLANK,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREADED_PRESENT_REPEAT,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREADING_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_THREAD_PRIORITY,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_USE_METAL_ARG_BUFFERS,
 #if defined(RARCH_MOBILE)
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_VIEWPORT_BIAS_PORTRAIT_X,
@@ -21038,11 +21880,15 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
 #endif
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOWED_FULLSCREEN,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOWED_MODE_SETTINGS,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOWED_VRR_WORKAROUND,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOWS_ENABLE,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOWS_ENABLE_ANDROID,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_AUTO_HEIGHT_MAX,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_AUTO_WIDTH_MAX,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_CUSTOM_SIZE_ENABLE,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_FIT_ASPECT_RATIO_INDEX,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_FIT_DISPLAY,
+   (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_FIT_MARGIN,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_HEIGHT,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_OFFSET_X,
    (msg_hash_id_t)MENU_ENUM_SUBLABEL_VIDEO_WINDOW_OFFSET_Y,
@@ -21183,6 +22029,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_CORE_FIRMWARE_CONTINUE_PROMPT,
    (msg_hash_id_t)MSG_CORE_FIRMWARE_DOWNLOAD_AVAILABLE,
    (msg_hash_id_t)MSG_CORE_FIRMWARE_DOWNLOAD_FAILED,
+   (msg_hash_id_t)MSG_CORE_FIRMWARE_DOWNLOAD_PROMPT,
    (msg_hash_id_t)MSG_CORE_FIRMWARE_MISSING,
    (msg_hash_id_t)MSG_CORE_FIRMWARE_SUPPLY_MANUALLY,
    (msg_hash_id_t)MSG_CORE_INFO_CACHE_UNSUPPORTED,
@@ -21350,6 +22197,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_FILE_ALREADY_EXISTS_SAVING_TO_BACKUP_BUFFER,
    (msg_hash_id_t)MSG_FILE_NOT_FOUND,
    (msg_hash_id_t)MSG_FIRMWARE,
+   (msg_hash_id_t)MSG_FIRST_RUN_DOWNLOAD_PROMPT,
    (msg_hash_id_t)MSG_FOLDER_SPECIFIC_CORE_OPTIONS_FOUND_AT,
    (msg_hash_id_t)MSG_FOUND_AUTO_SAVESTATE_IN,
    (msg_hash_id_t)MSG_FOUND_DISK_LABEL,
@@ -21373,6 +22221,8 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_INPUT_BIND_PRESS,
    (msg_hash_id_t)MSG_INPUT_BIND_RELEASE,
    (msg_hash_id_t)MSG_INPUT_BIND_TIMEOUT,
+   (msg_hash_id_t)MSG_INPUT_BT_PAIRED,
+   (msg_hash_id_t)MSG_INPUT_BT_PAIR_FAILED,
    (msg_hash_id_t)MSG_INPUT_CHEAT,
    (msg_hash_id_t)MSG_INPUT_CHEAT_FILENAME,
    (msg_hash_id_t)MSG_INPUT_COMBO_CHOOSE_ACTION,
@@ -21404,6 +22254,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_INPUT_KEYCHAIN_PASSPHRASE_NEW,
    (msg_hash_id_t)MSG_INPUT_OVERRIDE_FILENAME,
    (msg_hash_id_t)MSG_INPUT_PAD_PRESS_TO_FIND,
+   (msg_hash_id_t)MSG_INPUT_PLAYS_AS_FULL,
    (msg_hash_id_t)MSG_INPUT_PRESET_FILENAME,
    (msg_hash_id_t)MSG_INPUT_REMAP_FILENAME,
    (msg_hash_id_t)MSG_INPUT_REMAP_FIND_PRESS,
@@ -21608,6 +22459,7 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_ROOM_PASSWORDED,
    (msg_hash_id_t)MSG_RUNAHEAD_CORE_DOES_NOT_SUPPORT_RUNAHEAD,
    (msg_hash_id_t)MSG_RUNAHEAD_CORE_DOES_NOT_SUPPORT_SAVESTATES,
+   (msg_hash_id_t)MSG_RUNAHEAD_CORE_RESET,
    (msg_hash_id_t)MSG_RUNAHEAD_DISABLED,
    (msg_hash_id_t)MSG_RUNAHEAD_ENABLED,
    (msg_hash_id_t)MSG_RUNAHEAD_ENABLED_WITH_SECOND_INSTANCE,
@@ -21680,11 +22532,32 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_VIDEO_FILTER_ENABLE_OFF,
    (msg_hash_id_t)MSG_VIDEO_FILTER_ENABLE_ON,
    (msg_hash_id_t)MSG_VIDEO_REFRESH_RATE_CHANGED,
+   (msg_hash_id_t)MSG_VIDEO_SCREEN_SHADER_FAILED,
    (msg_hash_id_t)MSG_VIEWPORT_SIZE_CALCULATION_FAILED,
    (msg_hash_id_t)MSG_VIRTUAL_DISK_TRAY_CLOSE,
    (msg_hash_id_t)MSG_VIRTUAL_DISK_TRAY_EJECT,
    (msg_hash_id_t)MSG_VRR_RUNLOOP_DISABLED,
    (msg_hash_id_t)MSG_VRR_RUNLOOP_ENABLED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_CRASHED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_FAILED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_INVALID_ICD,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_MISSING_FEATURES,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_NOT_USED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_QUARANTINED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_RESTART,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_SAFE_MODE,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_SDL3_UNSUPPORTED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_UNSUPPORTED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_UNSUPPORTED_LOADER,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_FAILED,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_LIBRARY,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_LOADER,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_NO_GPU,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_NO_GPU_ADRENO,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_NO_GPU_MALI,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_PACKAGE,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_WHY_START,
+   (msg_hash_id_t)MSG_VULKAN_CUSTOM_DRIVER_XR_UNSUPPORTED,
    (msg_hash_id_t)MSG_WAITING_FOR_CLIENT,
 #ifdef HAVE_LAKKA
    (msg_hash_id_t)MSG_WIFI_CONNECTING_TO,
