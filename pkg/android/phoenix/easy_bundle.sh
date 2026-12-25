@@ -13,7 +13,7 @@ CACHE=${1:-"$HERE/build/easy_bundle"}
 BASE=https://buildbot.libretro.com
 ABI=arm64-v8a
 CORES="ppsspp mgba melondsds snes9x mednafen_wswan fceumm gambatte fbneo
-   azahar play"
+   azahar"
 
 mkdir -p "$CACHE"
 
@@ -73,7 +73,6 @@ unzip -q -o "$CACHE/cheats.zip" \
 fetch assets/frontend/database-rdb.zip database-rdb.zip
 unzip -q -o "$CACHE/database-rdb.zip" \
    'Sony - PlayStation Portable.rdb' \
-   'Sony - PlayStation 2.rdb' \
    'Nintendo - Game Boy Advance.rdb' \
    'Nintendo - Nintendo DS.rdb' \
    'Nintendo - Nintendo 3DS.rdb' \

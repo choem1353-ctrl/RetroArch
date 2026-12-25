@@ -52,9 +52,7 @@ enum easy_scan_mode
    EASY_SCAN_DAT        /* archives named in the bundled arcade DAT */
 };
 
-/* Playlist (and database) name, bundled core, extensions.
- * PSP and PS2 share extensions: PS2 takes only discs its database
- * knows by serial, PSP the rest. */
+/* Playlist (and database) name, bundled core, extensions */
 static const struct
 {
    const char *name;
@@ -62,7 +60,6 @@ static const struct
    const char *exts;
    enum easy_scan_mode mode;
 } easy_systems[] = {
-   { "Sony - PlayStation 2",                           "play",           "iso chd",          EASY_SCAN_STRICT },
    { "Sony - PlayStation Portable",                    "ppsspp",         "iso cso",          EASY_SCAN_LOOSE },
    { "Nintendo - Game Boy Advance",                    "mgba",           "gba",              EASY_SCAN_LOOSE },
    { "Nintendo - Nintendo DS",                         "melondsds",      "nds",              EASY_SCAN_LOOSE },
@@ -128,7 +125,6 @@ static size_t easy_build_all_games(void)
 {
    size_t i;
    size_t count    = 0;
-   playlist_t *ps2 = NULL;
    playlist_t *all = easy_playlist_init(MENU_EASY_ALL_GAMES, false);
 
    if (!all)
@@ -162,8 +158,6 @@ static size_t easy_build_all_games(void)
    for (i = 0; i < ARRAY_SIZE(easy_systems); i++)
    {
       size_t j;
-      bool changed       = false;
-      bool is_ps2        = (i == 0);
       playlist_t *pl     = easy_playlist_init(easy_systems[i].name, true);
       const char *c_path = playlist_get_default_core_path(pl);
       const char *c_name = playlist_get_default_core_name(pl);
@@ -179,12 +173,6 @@ static size_t easy_build_all_games(void)
          playlist_get_index(pl, j, &src);
          if (!src)
             continue;
-         if (ps2 && playlist_entry_exists(ps2, src->path))
-         {
-            playlist_delete_index(pl, j);
-            changed = true;
-            continue;
-         }
          entry           = *src;
          entry.core_path = (char*)c_path;
          entry.core_name = (char*)c_name;
@@ -200,16 +188,9 @@ static size_t easy_build_all_games(void)
          filestream_delete(path);
          continue;
       }
-      if (changed)
-         playlist_write_file(pl);
-      if (is_ps2)
-         ps2 = pl;
-      else
-         playlist_free(pl);
+      playlist_free(pl);
    }
 
-   if (ps2)
-      playlist_free(ps2);
    playlist_qsort(all);
    count = playlist_size(all);
    if (count)
