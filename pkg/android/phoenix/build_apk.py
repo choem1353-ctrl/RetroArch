@@ -27,7 +27,10 @@ import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BUILD = os.path.join(HERE, "build")
-BUILD_TYPE = "debug"
+# APK_BUILD_TYPE=release: optimised, not debuggable, still debug-signed
+# as Gradle does without RELEASE_STORE_FILE
+BUILD_TYPE = os.environ.get("APK_BUILD_TYPE", "debug")
+RELEASE = BUILD_TYPE == "release"
 
 ANDROID = "http://schemas.android.com/apk/res/android"
 TOOLS = "http://schemas.android.com/tools"
@@ -358,7 +361,7 @@ def flavor_sources(g, flavor):
 
 def build_native(g, ndk, cfg, abi, jobs, cache):
     """ndk-build one ABI as AGP does; identical builds are shared."""
-    args = ["APP_ABI=%s" % abi, "NDK_ALL_ABIS=%s" % abi, "NDK_DEBUG=1",
+    args = ["APP_ABI=%s" % abi, "NDK_ALL_ABIS=%s" % abi, "NDK_DEBUG=%d" % (not RELEASE),
             "APP_PLATFORM=android-%s" % cfg["minSdkVersion"]] + cfg.get("ndkArgs", [])
     ident = "|".join(args)
     if ident in cache:
@@ -383,7 +386,7 @@ def build_config(g, cfg, flavor, application_id, version_code, version_name, out
     d = os.path.join(out, *pkg.split("."))
     os.makedirs(d, exist_ok=True)
     fields = [
-        ("boolean", "DEBUG", 'Boolean.parseBoolean("true")'),
+        ("boolean", "DEBUG", 'Boolean.parseBoolean("%s")' % ("false" if RELEASE else "true")),
         ("String", "APPLICATION_ID", '"%s"' % application_id),
         ("String", "BUILD_TYPE", '"%s"' % BUILD_TYPE),
         ("String", "FLAVOR", '"%s"' % flavor),
@@ -459,7 +462,9 @@ def build_flavor(g, flavor, sdk, bt, jar, ndk, jobs, native_cache):
             "--target-sdk-version", cfg["targetSdkVersion"],
             "--version-code", str(version_code),
             "--version-name", version_name, "--replace-version",
-            "--debug-mode", "--auto-add-overlay", flats[0]]
+            "--auto-add-overlay", flats[0]]
+    if not RELEASE:
+        link.insert(-2, "--debug-mode")
     for z in flats[1:]:
         link += ["-R", z]
     for d in assets:
@@ -479,7 +484,7 @@ def build_flavor(g, flavor, sdk, bt, jar, ndk, jobs, native_cache):
          "-d", classes, "@" + argfile])
     dex = os.path.join(work, "dex")
     os.makedirs(dex)
-    run([os.path.join(bt, "d8"), "--debug", "--min-api", cfg["minSdkVersion"],
+    run([os.path.join(bt, "d8"), "--release" if RELEASE else "--debug", "--min-api", cfg["minSdkVersion"],
          "--lib", jar, "--output", dex] + files_under([classes], ".class"))
 
     # Package: resources, dex, stripped native libraries
