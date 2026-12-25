@@ -1186,8 +1186,14 @@ bool menu_core_warning_iterate(struct menu_state *menu_st);
 #endif
 
 #ifdef HAVE_EASY_MODE
+/* Playlist of every scanned game, whatever its system */
+#define MENU_EASY_ALL_GAMES "All Games"
+
 /* Short console name for a playlist file, or NULL */
 const char *menu_easy_system_name(const char *playlist_file);
+
+/* Opens the playlist of every game, if a scan has made it */
+void menu_easy_open_all_games(void);
 #endif
 
 #if defined(HAVE_ONLINE_UPDATER) && defined(HAVE_NETWORKING) && defined(HAVE_COMPRESSION) && defined(HAVE_CONFIGFILE)

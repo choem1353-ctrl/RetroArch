@@ -35115,7 +35115,7 @@ MSG_HASH(
    )
 MSG_HASH(
    MSG_EASY_NO_GAMES_FOUND,
-   "No PSP, GBA, NDS, SFC or WonderSwan games were found in that folder."
+   "No games this app can play were found in that folder."
    )
 MSG_HASH(
    MSG_EASY_CONTINUE,
@@ -35148,6 +35148,34 @@ MSG_HASH(
 MSG_HASH(
    MSG_EASY_SYSTEM_WSWAN_COLOR,
    "WonderSwan Color"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_PS2,
+   "PlayStation 2"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_NES,
+   "Nintendo Entertainment System"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_GB,
+   "Game Boy"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_GBC,
+   "Game Boy Color"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_3DS,
+   "Nintendo 3DS"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_NEOGEO,
+   "Neo Geo"
+   )
+MSG_HASH(
+   MSG_EASY_ALL_GAMES,
+   "All Games"
    )
 MSG_HASH(
    MSG_CORE_SIGNING_TEST_KEY,

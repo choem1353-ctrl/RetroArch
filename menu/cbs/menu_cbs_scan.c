@@ -16,6 +16,7 @@
 #include <file/file_path.h>
 #include <compat/strl.h>
 #include <string/stdstring.h>
+#include <streams/file_stream.h>
 
 #ifdef HAVE_CONFIG_H
 #include "../../config.h"
@@ -62,6 +63,128 @@ static void easy_scan_item(const char *name,
       handle_dbscan_finished(NULL, NULL, NULL, NULL);
 }
 
+enum easy_scan_mode
+{
+   EASY_SCAN_LOOSE = 0, /* keep unmatched files, under their file name */
+   EASY_SCAN_STRICT,    /* only what the database knows */
+   EASY_SCAN_DAT        /* archives named in the bundled arcade DAT */
+};
+
+/* Playlist (and database) name, bundled core, extensions.
+ * PSP and PS2 share extensions: PS2 takes only discs its database
+ * knows by serial, PSP the rest. */
+static const struct
+{
+   const char *name;
+   const char *core;
+   const char *exts;
+   enum easy_scan_mode mode;
+} easy_systems[] = {
+   { "Sony - PlayStation 2",                           "play",           "iso chd",          EASY_SCAN_STRICT },
+   { "Sony - PlayStation Portable",                    "ppsspp",         "iso cso",          EASY_SCAN_LOOSE },
+   { "Nintendo - Game Boy Advance",                    "mgba",           "gba",              EASY_SCAN_LOOSE },
+   { "Nintendo - Nintendo DS",                         "melondsds",      "nds",              EASY_SCAN_LOOSE },
+   { "Nintendo - Nintendo 3DS",                        "azahar",         "3ds cci cxi 3dsx", EASY_SCAN_LOOSE },
+   { "Nintendo - Super Nintendo Entertainment System", "snes9x",         "sfc smc",          EASY_SCAN_LOOSE },
+   { "Nintendo - Nintendo Entertainment System",       "fceumm",         "nes",              EASY_SCAN_LOOSE },
+   { "Nintendo - Game Boy",                            "gambatte",       "gb",               EASY_SCAN_LOOSE },
+   { "Nintendo - Game Boy Color",                      "gambatte",       "gbc",              EASY_SCAN_LOOSE },
+   { "Bandai - WonderSwan",                            "mednafen_wswan", "ws",               EASY_SCAN_LOOSE },
+   { "Bandai - WonderSwan Color",                      "mednafen_wswan", "wsc",              EASY_SCAN_LOOSE },
+   { "SNK - Neo Geo",                                  "fbneo",          "zip",              EASY_SCAN_DAT }
+};
+
+static playlist_t *easy_playlist_init(const char *name, bool must_exist)
+{
+   playlist_config_t config;
+   char path[PATH_MAX_LENGTH];
+   settings_t *settings       = config_get_ptr();
+   size_t _len                = fill_pathname_join_special(path,
+         settings->paths.directory_playlist, name, sizeof(path));
+
+   strlcpy(path + _len, ".lpl", sizeof(path) - _len);
+   if (must_exist && !path_is_valid(path))
+      return NULL;
+
+   config.capacity            = COLLECTION_SIZE;
+   config.old_format          = settings->bools.playlist_use_old_format;
+   config.compress            = settings->bools.playlist_compression;
+   config.fuzzy_archive_match = settings->bools.playlist_fuzzy_archive_match;
+   config.autofix_paths       = false;
+   playlist_config_set_base_content_directory(&config, NULL);
+   playlist_config_set_path(&config, path);
+   return playlist_init(&config);
+}
+
+/* Rebuilds the playlist of every system's games, each entry
+ * carrying its system's core */
+static void easy_build_all_games(void)
+{
+   size_t i;
+   playlist_t *ps2 = NULL;
+   playlist_t *all = easy_playlist_init(MENU_EASY_ALL_GAMES, false);
+
+   if (!all)
+      return;
+   playlist_clear(all);
+
+   for (i = 0; i < ARRAY_SIZE(easy_systems); i++)
+   {
+      size_t j;
+      bool changed       = false;
+      bool is_ps2        = (i == 0);
+      playlist_t *pl     = easy_playlist_init(easy_systems[i].name, true);
+      const char *c_path = playlist_get_default_core_path(pl);
+      const char *c_name = playlist_get_default_core_name(pl);
+
+      if (!pl)
+         continue;
+
+      for (j = playlist_size(pl); j-- > 0;)
+      {
+         struct playlist_entry entry;
+         const struct playlist_entry *src = NULL;
+
+         playlist_get_index(pl, j, &src);
+         if (!src)
+            continue;
+         if (ps2 && playlist_entry_exists(ps2, src->path))
+         {
+            playlist_delete_index(pl, j);
+            changed = true;
+            continue;
+         }
+         entry           = *src;
+         entry.core_path = (char*)c_path;
+         entry.core_name = (char*)c_name;
+         playlist_push_unchecked(all, &entry);
+      }
+
+      if (!playlist_size(pl))
+      {
+         /* A scan that found nothing leaves no console behind */
+         char path[PATH_MAX_LENGTH];
+         strlcpy(path, playlist_get_conf_path(pl), sizeof(path));
+         playlist_free(pl);
+         filestream_delete(path);
+         continue;
+      }
+      if (changed)
+         playlist_write_file(pl);
+      if (is_ps2)
+         ps2 = pl;
+      else
+         playlist_free(pl);
+   }
+
+   if (ps2)
+      playlist_free(ps2);
+   playlist_qsort(all);
+   if (playlist_size(all))
+      playlist_write_file(all);
+   playlist_free(all);
+}
+
 static void easy_scan_done(const task_dbscan_chain_result_t *res,
       void *user_data)
 {
@@ -73,6 +196,7 @@ static void easy_scan_done(const task_dbscan_chain_result_t *res,
       runloop_msg_queue_push(_msg, strlen(_msg), 1, 300, true, NULL,
             MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
    }
+   easy_build_all_games();
    menu_st->flags |= MENU_ST_FLAG_ENTRIES_NEED_REFRESH;
 }
 
@@ -80,16 +204,8 @@ static void easy_scan_done(const task_dbscan_chain_result_t *res,
  * after its database, with the bundled core set */
 static bool easy_scan_directory(const char *dir)
 {
-   static const char *const systems[][3] = {
-      { "Sony - PlayStation Portable",                    "ppsspp",         "iso cso" },
-      { "Nintendo - Game Boy Advance",                    "mgba",           "gba" },
-      { "Nintendo - Nintendo DS",                         "melondsds",      "nds" },
-      { "Nintendo - Super Nintendo Entertainment System", "snes9x",         "sfc smc" },
-      { "Bandai - WonderSwan",                            "mednafen_wswan", "ws" },
-      { "Bandai - WonderSwan Color",                      "mednafen_wswan", "wsc" }
-   };
    size_t i;
-   size_t count              = ARRAY_SIZE(systems);
+   size_t count              = ARRAY_SIZE(easy_systems);
    task_dbscan_item_t *items = (task_dbscan_item_t*)
          calloc(count, sizeof(*items));
 
@@ -104,12 +220,26 @@ static bool easy_scan_directory(const char *dir)
       items[i].kind      = TASK_DBSCAN_ITEM_PATH;
       items[i].arg       = strdup(dir);
       items[i].overrides = ov;
-      if (ov)
+      if (!ov)
+         continue;
+
+      ov->playlist = strdup(easy_systems[i].name);
+      ov->core     = strdup(easy_systems[i].core);
+      ov->exts     = strdup(easy_systems[i].exts);
+      if (easy_systems[i].mode == EASY_SCAN_DAT)
       {
-         ov->playlist = strdup(systems[i][0]);
-         ov->core     = strdup(systems[i][1]);
-         ov->exts     = strdup(systems[i][2]);
-         ov->match    = MANUAL_CONTENT_SCAN_USE_DB_NONE;
+         char dat[PATH_MAX_LENGTH];
+         fill_pathname_join_special(dat,
+               config_get_ptr()->paths.path_content_database,
+               "easy-neogeo.dat", sizeof(dat));
+         ov->dat   = strdup(dat);
+      }
+      else
+      {
+         ov->database = strdup(easy_systems[i].name);
+         ov->match    = (easy_systems[i].mode == EASY_SCAN_STRICT)
+               ? MANUAL_CONTENT_SCAN_USE_DB_STRICT
+               : MANUAL_CONTENT_SCAN_USE_DB_LOOSE;
          ov->flags    = MANUAL_CONTENT_SCAN_OVR_MATCH;
       }
    }

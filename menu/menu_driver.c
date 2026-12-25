@@ -4401,7 +4401,14 @@ const char *menu_easy_system_name(const char *playlist_file)
       { "Nintendo - Super Nintendo Entertainment System.lpl",
                                            MSG_EASY_SYSTEM_SNES },
       { "Bandai - WonderSwan.lpl",         MSG_EASY_SYSTEM_WSWAN },
-      { "Bandai - WonderSwan Color.lpl",   MSG_EASY_SYSTEM_WSWAN_COLOR }
+      { "Bandai - WonderSwan Color.lpl",   MSG_EASY_SYSTEM_WSWAN_COLOR },
+      { "Sony - PlayStation 2.lpl", MSG_EASY_SYSTEM_PS2 },
+      { "Nintendo - Nintendo Entertainment System.lpl", MSG_EASY_SYSTEM_NES },
+      { "Nintendo - Game Boy.lpl", MSG_EASY_SYSTEM_GB },
+      { "Nintendo - Game Boy Color.lpl", MSG_EASY_SYSTEM_GBC },
+      { "Nintendo - Nintendo 3DS.lpl", MSG_EASY_SYSTEM_3DS },
+      { "SNK - Neo Geo.lpl", MSG_EASY_SYSTEM_NEOGEO },
+      { MENU_EASY_ALL_GAMES ".lpl", MSG_EASY_ALL_GAMES }
    };
    size_t i;
 

@@ -8359,6 +8359,17 @@ void menu_easy_add_games(void)
    action_ok_scan_directory_list(NULL,
          MENU_ENUM_LABEL_SCAN_DIRECTORY_STR, 0, 0, 0);
 }
+
+void menu_easy_open_all_games(void)
+{
+   char path[PATH_MAX_LENGTH];
+   fill_pathname_join_special(path,
+         config_get_ptr()->paths.directory_playlist,
+         MENU_EASY_ALL_GAMES ".lpl", sizeof(path));
+   if (path_is_valid(path))
+      action_ok_playlist_collection(path, "",
+            FILE_TYPE_PLAYLIST_COLLECTION, 0, 0);
+}
 #endif
 
 static int action_ok_push_random_dir(const char *path,

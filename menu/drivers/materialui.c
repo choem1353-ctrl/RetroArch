@@ -718,6 +718,7 @@ typedef struct materialui_handle
    bool browser_archived;
 #ifdef HAVE_EASY_MODE
    bool easy_start_tab_done;
+   bool easy_start_list_done;
 #endif
    bool browser_name_music, browser_name_music_placeholder;
    enum materialui_directory_kind browser_directory_kind;
@@ -5588,6 +5589,13 @@ static void materialui_render(void *data,
       return;
 
 #ifdef HAVE_EASY_MODE
+   /* ...and from there on the list of every game */
+   if (mui->easy_start_tab_done && !mui->easy_start_list_done)
+   {
+      mui->easy_start_list_done = true;
+      menu_easy_open_all_games();
+      return;
+   }
    /* The menu opens on the consoles, not on the main menu */
    if (!mui->easy_start_tab_done && mui->nav_bar.num_menu_tabs)
    {
