@@ -47,6 +47,11 @@ struct core_option
    size_t index;
    uint32_t key_hash;
    bool visible;
+#ifdef HAVE_EASY_MODE
+   /* Bundled names shown instead of the core's own, or NULL */
+   char *easy_desc;
+   char *easy_info;
+#endif
 };
 
 /* The caller has checked index against vals->size. */

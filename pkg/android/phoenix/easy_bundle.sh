@@ -46,6 +46,9 @@ fetch assets/frontend/assets.zip assets.zip
 unzip -q -o "$CACHE/assets.zip" 'glui/*' 'sounds/*' 'xmb/monochrome/*' \
    pkg/fallback-font.ttf pkg/korean-fallback-font.ttf -d "$OUT/assets"
 
+mkdir -p "$OUT/assets/easy"
+cp "$HERE/easy_core_options_ko.cfg" "$OUT/assets/easy/core_options_ko.cfg"
+
 fetch assets/frontend/overlays.zip overlays.zip
 unzip -q -o "$CACHE/overlays.zip" 'gamepads/flat/*' 'gamepads/neo-retropad/*' \
    'gamepads/Named_Overlays/*' \

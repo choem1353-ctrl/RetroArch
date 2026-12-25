@@ -15,6 +15,7 @@
  */
 
 #include <string/stdstring.h>
+#include <file/file_path.h>
 
 #include <compat/strl.h>
 
@@ -27,6 +28,9 @@
 #endif
 
 #include "core_option_manager.h"
+#ifdef HAVE_EASY_MODE
+#include "configuration.h"
+#endif
 #include "msg_hash.h"
 #include "verbosity.h"
 #include "ui/ui_companion_driver.h"
@@ -952,6 +956,60 @@ error:
    return NULL;
 }
 
+#ifdef HAVE_EASY_MODE
+/* The easy flavor bundles, per option key, a Korean name ("key"),
+ * an explanation ("key_info") and a starting value ("key_default",
+ * used until the option is first saved). */
+static void core_option_manager_easy_names(core_option_manager_t *opt)
+{
+   size_t i;
+   char path[PATH_MAX_LENGTH];
+   config_file_t *names = NULL;
+
+   if (*msg_hash_get_uint(MSG_HASH_USER_LANGUAGE) != RETRO_LANGUAGE_KOREAN)
+      return;
+   fill_pathname_join_special(path,
+         config_get_ptr()->paths.directory_assets,
+         "easy/core_options_ko.cfg", sizeof(path));
+   if (!(names = config_file_new_from_path_to_string(path)))
+      return;
+
+   for (i = 0; i < opt->size; i++)
+   {
+      char key[256];
+      size_t _len;
+      const struct config_entry_list *entry;
+      struct core_option *option = &opt->opts[i];
+
+      if (!option->key)
+         continue;
+      _len = strlcpy(key, option->key, sizeof(key));
+      if (_len >= sizeof(key) - 9)
+         continue;
+
+      if ((entry = config_get_entry(names, key)) && entry->value)
+         option->easy_desc = strdup(entry->value);
+
+      strlcpy(key + _len, "_info", sizeof(key) - _len);
+      if ((entry = config_get_entry(names, key)) && entry->value)
+         option->easy_info = strdup(entry->value);
+
+      strlcpy(key + _len, "_default", sizeof(key) - _len);
+      if (     (entry = config_get_entry(names, key))
+            && entry->value
+            && !(opt->conf && config_get_entry(opt->conf, option->key)))
+      {
+         size_t j;
+         for (j = 0; j < option->vals->size; j++)
+            if (string_is_equal(option->vals->elems[j].data, entry->value))
+               option->index = j;
+      }
+   }
+
+   config_file_free(names);
+}
+#endif
+
 /**
  * core_option_manager_new_vars:
  *
@@ -1042,6 +1100,9 @@ core_option_manager_t *core_option_manager_new_vars(
    }
 
    core_option_manager_index_keys(opt);
+#ifdef HAVE_EASY_MODE
+   core_option_manager_easy_names(opt);
+#endif
 
    if (config_src)
       config_file_free(config_src);
@@ -1358,6 +1419,9 @@ core_option_manager_t *core_option_manager_new(
    }
 
    core_option_manager_index_keys(opt);
+#ifdef HAVE_EASY_MODE
+   core_option_manager_easy_names(opt);
+#endif
 
    if (config_src)
       config_file_free(config_src);
@@ -1406,6 +1470,10 @@ void core_option_manager_free(core_option_manager_t *opt)
          free(option->info);
       if (option->info_categorized)
          free(option->info_categorized);
+#ifdef HAVE_EASY_MODE
+      free(option->easy_desc);
+      free(option->easy_info);
+#endif
       if (option->vals)
          string_list_free(option->vals);
    }
@@ -1655,6 +1723,10 @@ const char *core_option_manager_get_desc(core_option_manager_t *opt,
    if (     !opt
          || (idx >= opt->size))
       return NULL;
+#ifdef HAVE_EASY_MODE
+   if (opt->opts[idx].easy_desc)
+      return opt->opts[idx].easy_desc;
+#endif
    /* Try categorised description first,
     * if requested */
    if (categorized)
@@ -1692,6 +1764,10 @@ const char *core_option_manager_get_info(core_option_manager_t *opt,
    if (     !opt
          || (idx >= opt->size))
       return NULL;
+#ifdef HAVE_EASY_MODE
+   if (opt->opts[idx].easy_info)
+      return opt->opts[idx].easy_info;
+#endif
 
    /* Try categorised information first,
     * if requested */
