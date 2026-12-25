@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="storage_permission_message">RetroArch requires All Files Access permission to scan and load game ROMs from your storage.</string>
+</resources>

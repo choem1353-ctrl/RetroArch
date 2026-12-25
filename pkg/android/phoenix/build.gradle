@@ -88,6 +88,22 @@ android {
         abiFilters 'armeabi-v7a', 'x86'
       }
     }
+    easy {
+      applicationIdSuffix '.easy'
+      resValue "string", "app_name", "쉬운 게임기"
+      buildConfigField "boolean", "PLAY_STORE_BUILD", "false"
+
+      dimension "variant"
+      ndk {
+        abiFilters 'arm64-v8a'
+      }
+
+      externalNativeBuild {
+        ndkBuild {
+          arguments "-j${retroarchNativeJobs}", "HAVE_EASY_MODE=1", "HAVE_CORE_LOAD_CHECK=0"
+        }
+      }
+    }
     playStoreNormal {
       minSdkVersion 21
       targetSdkVersion 36
@@ -176,6 +192,10 @@ android {
     }
     ra32 {
       java.srcDirs += ['../play-core-stub']
+    }
+    easy {
+      java.srcDirs += ['../play-core-stub']
+      res.srcDirs = ['res', 'res64']
     }
     playStoreNormal {
       java.srcDirs += ['../play-core-impl']

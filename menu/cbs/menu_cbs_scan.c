@@ -32,6 +32,9 @@
 #include "../../configuration.h"
 #include "../../driver.h"
 #include "../../tasks/tasks_internal.h"
+#ifdef HAVE_EASY_MODE
+#include "../../manual_content_scan.h"
+#endif
 #ifdef __MACH__
 #include <TargetConditionals.h>
 #endif
@@ -49,6 +52,73 @@ void handle_dbscan_finished(retro_task_t *task,
       menu_st->driver_ctx->environ_cb(MENU_ENVIRON_RESET_HORIZONTAL_LIST,
             NULL, menu_st->userdata);
 }
+
+#if defined(HAVE_LIBRETRODB) && defined(HAVE_EASY_MODE)
+static void easy_scan_item(const char *name,
+      enum task_dbscan_outcome outcome,
+      const task_dbscan_result_t *res, void *user_data)
+{
+   if (res)
+      handle_dbscan_finished(NULL, NULL, NULL, NULL);
+}
+
+static void easy_scan_done(const task_dbscan_chain_result_t *res,
+      void *user_data)
+{
+   struct menu_state *menu_st = menu_state_get_ptr();
+
+   if (!res->added && !res->cancelled)
+   {
+      const char *_msg = msg_hash_to_str(MSG_EASY_NO_GAMES_FOUND);
+      runloop_msg_queue_push(_msg, strlen(_msg), 1, 300, true, NULL,
+            MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
+   }
+   menu_st->flags |= MENU_ST_FLAG_ENTRIES_NEED_REFRESH;
+}
+
+/* One scan of @dir per bundled system, each into the playlist named
+ * after its database, with the bundled core set */
+static bool easy_scan_directory(const char *dir)
+{
+   static const char *const systems[][3] = {
+      { "Sony - PlayStation Portable",                    "ppsspp",         "iso cso" },
+      { "Nintendo - Game Boy Advance",                    "mgba",           "gba" },
+      { "Nintendo - Nintendo DS",                         "melondsds",      "nds" },
+      { "Nintendo - Super Nintendo Entertainment System", "snes9x",         "sfc smc" },
+      { "Bandai - WonderSwan",                            "mednafen_wswan", "ws" },
+      { "Bandai - WonderSwan Color",                      "mednafen_wswan", "wsc" }
+   };
+   size_t i;
+   size_t count              = ARRAY_SIZE(systems);
+   task_dbscan_item_t *items = (task_dbscan_item_t*)
+         calloc(count, sizeof(*items));
+
+   if (!items)
+      return false;
+
+   for (i = 0; i < count; i++)
+   {
+      manual_content_scan_overrides_t *ov =
+            manual_content_scan_overrides_new();
+
+      items[i].kind      = TASK_DBSCAN_ITEM_PATH;
+      items[i].arg       = strdup(dir);
+      items[i].overrides = ov;
+      if (ov)
+      {
+         ov->playlist = strdup(systems[i][0]);
+         ov->core     = strdup(systems[i][1]);
+         ov->exts     = strdup(systems[i][2]);
+         ov->match    = MANUAL_CONTENT_SCAN_USE_DB_NONE;
+         ov->flags    = MANUAL_CONTENT_SCAN_OVR_MATCH;
+      }
+   }
+
+   /* The chain owns the items, also when it refuses them */
+   return task_push_dbscan_chain(items, count, easy_scan_item,
+         easy_scan_done, NULL);
+}
+#endif
 
 #ifdef HAVE_LIBRETRODB
 int action_scan_file(const char *path,
@@ -96,7 +166,18 @@ int action_scan_directory(const char *path,
    else
       strlcpy(fullpath, menu_path, sizeof(fullpath));
 
+#ifdef HAVE_EASY_MODE
+   /* Back to the consoles, where the scan's playlists turn up */
+   if (easy_scan_directory(fullpath))
+   {
+      struct menu_state *menu_st = menu_state_get_ptr();
+      menu_entries_flush_stack(MENU_ENUM_LABEL_MAIN_MENU_STR, 0);
+      filebrowser_clear_type();
+      menu_st->flags |= MENU_ST_FLAG_ENTRIES_NEED_REFRESH;
+   }
+#else
    task_push_dbscan_known(fullpath, true, handle_dbscan_finished, NULL);
+#endif
 
    return 0;
 }

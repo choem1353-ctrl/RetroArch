@@ -4376,6 +4376,19 @@ static void generic_menu_init_list(struct menu_state *menu_st,
  * when we need to extract the APK contents/zip file. This
  * file contains assets which then get extracted to the
  * user's asset directories. */
+#ifdef HAVE_EASY_MODE
+static bool menu_easy_has_playlist(const char *dir)
+{
+   struct string_list *list = dir_list_new(dir, "lpl",
+         false, true, false, false);
+   bool ret                 = list && list->size;
+
+   if (list)
+      dir_list_free(list);
+   return ret;
+}
+#endif
+
 static void bundle_decompressed(retro_task_t *task,
       void *task_data,
       void *user_data, const char *err)
@@ -4390,6 +4403,13 @@ static void bundle_decompressed(retro_task_t *task,
    {
       if (!err)
          command_event(CMD_EVENT_REINIT, NULL);
+#ifdef HAVE_EASY_MODE
+      /* Everything is in place: with no playlist yet, ask for the
+       * game folder */
+      if (!err && !menu_easy_has_playlist(settings->paths.directory_playlist))
+         menu_dialog_confirm_set(&menu_driver_state, MSG_EASY_WELCOME,
+               CMD_EVENT_MENU_EASY_ADD_GAMES);
+#endif
 
       /* delete bundle? */
       free(dec->source_file);

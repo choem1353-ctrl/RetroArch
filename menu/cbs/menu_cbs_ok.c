@@ -8353,6 +8353,14 @@ static int action_ok_scan_directory_list(const char *path,
          ACTION_OK_DL_SCAN_DIR_LIST);
 }
 
+#ifdef HAVE_EASY_MODE
+void menu_easy_add_games(void)
+{
+   action_ok_scan_directory_list(NULL,
+         MENU_ENUM_LABEL_SCAN_DIRECTORY_STR, 0, 0, 0);
+}
+#endif
+
 static int action_ok_push_random_dir(const char *path,
       const char *label, unsigned type, size_t idx, size_t entry_idx)
 {
@@ -9489,6 +9497,18 @@ static int action_ok_state_slot_run(const char *path,
    return 0;
 }
 
+/* The entry runs and takes its auto state, whatever Auto Load State says */
+static int action_ok_state_auto_run(const char *path,
+      const char *label, unsigned type, size_t idx, size_t entry_idx)
+{
+   struct menu_state *menu_st = menu_state_get_ptr();
+
+   menu_st->driver_data->state_slot_run         = -1;
+   menu_st->driver_data->state_slot_run_pending = true;
+
+   return action_ok_playlist_entry_collection(path, label,
+         FILE_TYPE_PLAYLIST_ENTRY, idx, entry_idx);
+}
 
 static int action_ok_load_archive(const char *path,
       const char *label, unsigned type, size_t idx, size_t entry_idx)
@@ -11869,6 +11889,9 @@ static int menu_cbs_init_bind_ok_compare_type(menu_file_list_cbs_t *cbs,
             break;
          case MENU_SETTING_ACTION_STATE_SLOT_RUN:
             BIND_ACTION_OK(cbs, action_ok_state_slot_run);
+            break;
+         case MENU_SETTING_ACTION_STATE_AUTO_RUN:
+            BIND_ACTION_OK(cbs, action_ok_state_auto_run);
             break;
          default:
             return -1;

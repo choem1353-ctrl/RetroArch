@@ -3565,9 +3565,16 @@ static void frontend_unix_get_env(int *argc,
                   break;
                /* sdcard is writable, this should be the case most of the time*/
                case INTERNAL_STORAGE_WRITABLE:
+#ifdef HAVE_EASY_MODE
+                  /* Not the folder a RetroArch install uses */
+                  fill_pathname_join(parent_path,
+                        internal_storage_path, "RetroArchEasy",
+                        sizeof(parent_path));
+#else
                   fill_pathname_join(parent_path,
                         internal_storage_path, "RetroArch",
                         sizeof(parent_path));
+#endif
                   break;
             }
 
@@ -3577,9 +3584,16 @@ static void frontend_unix_get_env(int *argc,
             fill_pathname_join(g_defaults.dirs[DEFAULT_DIR_SAVESTATE],
                   parent_path, "states",
                   sizeof(g_defaults.dirs[DEFAULT_DIR_SAVESTATE]));
+#ifdef HAVE_EASY_MODE
+            /* Where the APK's bundled system files are extracted */
+            fill_pathname_join(g_defaults.dirs[DEFAULT_DIR_SYSTEM],
+                  app_dir, "system",
+                  sizeof(g_defaults.dirs[DEFAULT_DIR_SYSTEM]));
+#else
             fill_pathname_join(g_defaults.dirs[DEFAULT_DIR_SYSTEM],
                   parent_path, "system",
                   sizeof(g_defaults.dirs[DEFAULT_DIR_SYSTEM]));
+#endif
             fill_pathname_join(g_defaults.dirs[DEFAULT_DIR_SCREENSHOT],
                   parent_path, "screenshots",
                   sizeof(g_defaults.dirs[DEFAULT_DIR_SCREENSHOT]));

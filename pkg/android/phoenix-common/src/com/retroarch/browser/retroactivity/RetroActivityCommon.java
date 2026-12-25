@@ -15,6 +15,7 @@
 package com.retroarch.browser.retroactivity;
 
 import com.retroarch.BuildConfig;
+import com.retroarch.R;
 import com.retroarch.browser.preferences.util.UserPreferences;
 import com.retroarch.playcore.PlayCoreManager;
 
@@ -458,7 +459,7 @@ public class RetroActivityCommon extends NativeActivity
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R)
     {
       new android.app.AlertDialog.Builder(this)
-        .setMessage("RetroArch requires All Files Access permission to scan and load game ROMs from your storage.")
+        .setMessage(R.string.storage_permission_message)
         .setPositiveButton(android.R.string.ok, new android.content.DialogInterface.OnClickListener()
         {
           @Override

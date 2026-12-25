@@ -716,6 +716,9 @@ typedef struct materialui_handle
    bool browser_thumbnails_enabled;
    bool clipboard_image_open;
    bool browser_archived;
+#ifdef HAVE_EASY_MODE
+   bool easy_start_tab_done;
+#endif
    bool browser_name_music, browser_name_music_placeholder;
    enum materialui_directory_kind browser_directory_kind;
    enum image_type_enum browser_name_type;
@@ -5529,6 +5532,11 @@ static size_t materialui_playlist_row_bound(const file_list_t *list,
  * - Determine index of first/last on-screen entries
  * - Handle dynamic pointer input
  * - Handle streaming thumbnails */
+#ifdef HAVE_EASY_MODE
+static int materialui_switch_tabs(materialui_handle_t *mui,
+      materialui_nav_bar_menu_tab_t *tab, enum menu_action action);
+#endif
+
 static void materialui_render(void *data,
       unsigned dims, bool is_idle)
 {
@@ -5578,6 +5586,23 @@ static void materialui_render(void *data,
 
    if (!mui || !list)
       return;
+
+#ifdef HAVE_EASY_MODE
+   /* The menu opens on the consoles, not on the main menu */
+   if (!mui->easy_start_tab_done && mui->nav_bar.num_menu_tabs)
+   {
+      mui->easy_start_tab_done = true;
+      for (i = 0; i < mui->nav_bar.num_menu_tabs; i++)
+      {
+         if (mui->nav_bar.menu_tabs[i].type == MUI_NAV_BAR_MENU_TAB_PLAYLISTS)
+         {
+            materialui_switch_tabs(mui, &mui->nav_bar.menu_tabs[i],
+                  MENU_ACTION_NOOP);
+            return;
+         }
+      }
+   }
+#endif
 
    menu_tiles_list_header(mui->icon_size, mui->sys_bar_height,
          (int)VIDEO_SCALE_W(dims) - (int)VIDEO_SCALE_W(materialui_visible_nav_dims(mui))

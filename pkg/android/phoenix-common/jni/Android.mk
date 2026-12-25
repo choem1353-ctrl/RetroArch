@@ -280,6 +280,11 @@ ifeq ($(HAVE_VULKAN_CUSTOM_DRIVER),1)
 DEFINES += -DHAVE_VULKAN_CUSTOM_DRIVER
 endif
 
+# The easy flavor: bundled cores, a short menu and a guided first run.
+ifeq ($(HAVE_EASY_MODE),1)
+   DEFINES += -DHAVE_EASY_MODE
+endif
+
 # Play Store builds take their cores through Play; Quest passes
 # PLAY_STORE_BUILD=1 too but uses the buildbot. Mirrors
 # play_feature_delivery_enabled().

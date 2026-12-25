@@ -35102,6 +35102,30 @@ MSG_HASH(
    "Some of RetroArch's downloadable files (menu assets, controller profiles, core info, databases) are missing.\n\nDownload them now? This needs an internet connection.\n\nThey can be updated later from the Online Updater."
    )
 MSG_HASH(
+   MSG_EASY_WELCOME,
+   "Everything needed to play is already installed.\n\nChoose the folder that holds your games and they will be sorted by console.\n\nChoose a folder now?"
+   )
+MSG_HASH(
+   MSG_EASY_ADD_GAMES,
+   "Add Game Folder"
+   )
+MSG_HASH(
+   MSG_EASY_ADD_GAMES_HERE,
+   "<Add the Games in This Folder>"
+   )
+MSG_HASH(
+   MSG_EASY_NO_GAMES_FOUND,
+   "No PSP, GBA, NDS, SFC or WonderSwan games were found in that folder."
+   )
+MSG_HASH(
+   MSG_EASY_CONTINUE,
+   "Continue"
+   )
+MSG_HASH(
+   MSG_EASY_START_OVER,
+   "Start From the Beginning"
+   )
+MSG_HASH(
    MSG_CORE_SIGNING_TEST_KEY,
    "This build trusts a test signing key: cores anyone can sign will run. Not for everyday use."
    )

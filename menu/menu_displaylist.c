@@ -2160,7 +2160,11 @@ static int filebrowser_parse(
       case FILEBROWSER_SCAN_DIR:
 #ifdef HAVE_LIBRETRODB
          menu_entries_prepend(info_list,
+#ifdef HAVE_EASY_MODE
+               msg_hash_to_str(MSG_EASY_ADD_GAMES_HERE),
+#else
                msg_hash_to_str(MENU_ENUM_LABEL_VALUE_SCAN_THIS_DIRECTORY),
+#endif
                MENU_ENUM_LABEL_SCAN_THIS_DIRECTORY_STR,
                MENU_ENUM_LABEL_SCAN_THIS_DIRECTORY,
                FILE_TYPE_SCAN_DIRECTORY, 0, 0);
@@ -7398,14 +7402,28 @@ static int menu_displaylist_parse_horizontal_content_actions(
                FILE_TYPE_PLAYLIST_ENTRY, 0, idx, NULL);
       }
 #endif
+#ifdef HAVE_EASY_MODE
+      /* Run loads no state here: the auto state is this row's */
+      menu_entries_append(list,
+            msg_hash_to_str(MSG_EASY_CONTINUE),
+            MENU_ENUM_LABEL_RUN_STR,
+            MSG_UNKNOWN,
+            MENU_SETTING_ACTION_STATE_AUTO_RUN, 0, idx, NULL);
+      menu_entries_append(list,
+            msg_hash_to_str(MSG_EASY_START_OVER),
+            MENU_ENUM_LABEL_RUN_STR,
+            MENU_ENUM_LABEL_RUN,
+            FILE_TYPE_PLAYLIST_ENTRY, 0, idx, NULL);
+#else
       menu_entries_append(list,
             msg_hash_to_str(MENU_ENUM_LABEL_VALUE_RUN),
             MENU_ENUM_LABEL_RUN_STR,
             MENU_ENUM_LABEL_RUN,
             FILE_TYPE_PLAYLIST_ENTRY, 0, idx, NULL);
+#endif
    }
 
-#if defined(CORE_INSTANCE_HAVE_CONSOLES) && defined(HAVE_DYNAMIC)
+#if defined(CORE_INSTANCE_HAVE_CONSOLES) && defined(HAVE_DYNAMIC) && !defined(HAVE_EASY_MODE)
    if (entry && !string_is_empty(entry->path))
       menu_entries_append(list,
             msg_hash_to_str(MENU_ENUM_LABEL_VALUE_SESSION_START_WITH_CONTENT),
@@ -7754,6 +7772,19 @@ static void menu_playlist_display_name(char *name, const char *file, size_t stem
       fill_pathname(name, file, "", NAME_MAX_LENGTH);
 }
 
+#if defined(HAVE_EASY_MODE) && defined(HAVE_LIBRETRODB)
+/* The folder browser's row, without the database scan's sublabel */
+static unsigned menu_displaylist_easy_add_games(file_list_t *list)
+{
+   if (!menu_entries_append_action(list, MSG_EASY_ADD_GAMES,
+         MENU_ENUM_LABEL_SCAN_DIRECTORY_STR, MENU_ENUM_LABEL_SCAN_DIRECTORY))
+      return 0;
+   ((menu_file_list_cbs_t*)list->list[list->size - 1].actiondata)
+         ->action_sublabel = NULL;
+   return 1;
+}
+#endif
+
 static unsigned menu_displaylist_parse_playlists(
       file_list_t *info_list,
       unsigned type_default,
@@ -7871,10 +7902,14 @@ static unsigned menu_displaylist_parse_playlists(
                MENU_ENUM_LABEL_NETPLAY);
 
       if (show_add_content)
+#if defined(HAVE_EASY_MODE) && defined(HAVE_LIBRETRODB)
+         count += menu_displaylist_easy_add_games(info_list);
+#else
          count += menu_entries_append_action(info_list,
                MENU_ENUM_LABEL_VALUE_ADD_CONTENT_LIST,
                MENU_ENUM_LABEL_ADD_CONTENT_LIST_STR,
                MENU_ENUM_LABEL_ADD_CONTENT_LIST);
+#endif
 
 #if defined(HAVE_DYNAMIC)
       if (settings->uints.menu_content_show_contentless_cores !=
@@ -19999,10 +20034,14 @@ static bool menu_displaylist_ctl_internal(
                         MENU_ENUM_LABEL_PLAYLISTS_TAB);
 
                if (show_add_content)
+#if defined(HAVE_EASY_MODE) && defined(HAVE_LIBRETRODB)
+                  count += menu_displaylist_easy_add_games(info->list);
+#else
                   count += menu_entries_append_action(info->list,
                         MENU_ENUM_LABEL_VALUE_ADD_CONTENT_LIST,
                         MENU_ENUM_LABEL_ADD_CONTENT_LIST_STR,
                         MENU_ENUM_LABEL_ADD_CONTENT_LIST);
+#endif
 
 #ifdef HAVE_NETWORKING
                if (settings->uints.menu_content_show_netplay

@@ -317,7 +317,8 @@ def files_under(dirs, suffix):
 
 
 def flavor_sources(g, flavor):
-    """java dirs, res dirs and manifests for a flavor, lowest priority first."""
+    """java dirs, res dirs, manifests, jniLibs and assets for a flavor,
+    lowest priority first."""
     def resolve(dirs):
         return [os.path.normpath(os.path.join(HERE, d)) for d in dirs]
 
@@ -347,10 +348,12 @@ def flavor_sources(g, flavor):
     m = re.search(r"jniLibs\.srcDirs?\s*=?\s*(\[[^\]]*\]|['\"][^'\"]*['\"])", main)
     if m:
         jni_libs = [d for d in resolve(strings(m.group(1))) if os.path.isdir(d)]
+    assets = resolve((source_dirs(main, "assets") or ("=", ["src/main/assets"]))[1])
     return ([d for d in java if os.path.isdir(d)],
             [d for d in res if os.path.isdir(d)],
             [d for d in flavor_res if os.path.isdir(d)],
-            manifests, jni_libs)
+            manifests, jni_libs,
+            [d for d in assets if os.path.isdir(d)])
 
 
 def build_native(g, ndk, cfg, abi, jobs, cache):
@@ -416,7 +419,7 @@ def build_flavor(g, flavor, sdk, bt, jar, ndk, jobs, native_cache):
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work)
 
-    java, res, flavor_res, manifests, jni_libs = flavor_sources(g, flavor)
+    java, res, flavor_res, manifests, jni_libs, assets = flavor_sources(g, flavor)
 
     # Native libraries, every ABI the flavor takes
     abis = cfg.get("abiFilters")
@@ -459,6 +462,8 @@ def build_flavor(g, flavor, sdk, bt, jar, ndk, jobs, native_cache):
             "--debug-mode", "--auto-add-overlay", flats[0]]
     for z in flats[1:]:
         link += ["-R", z]
+    for d in assets:
+        link += ["-A", d]
     run(link)
 
     # Java: the flavor's sources, R and BuildConfig, against android.jar
