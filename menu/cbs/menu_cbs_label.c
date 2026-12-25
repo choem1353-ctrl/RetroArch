@@ -78,6 +78,10 @@ static int action_bind_label_playlist_collection_entry(
                strlcpy(s, msg_hash_to_str(MENU_ENUM_LABEL_VALUE_MUSIC_TAB), len);
             else if (string_is_equal(playlist_file, FILE_PATH_CONTENT_VIDEO_HISTORY))
                strlcpy(s, msg_hash_to_str(MENU_ENUM_LABEL_VALUE_VIDEO_TAB), len);
+#ifdef HAVE_EASY_MODE
+            else if (menu_easy_system_name(playlist_file))
+               strlcpy(s, menu_easy_system_name(playlist_file), len);
+#endif
             else
                fill_pathname(s, playlist_file, "", len);
          }

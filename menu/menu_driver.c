@@ -4387,6 +4387,29 @@ static bool menu_easy_has_playlist(const char *dir)
       dir_list_free(list);
    return ret;
 }
+
+const char *menu_easy_system_name(const char *playlist_file)
+{
+   static const struct
+   {
+      const char *file;
+      enum msg_hash_enums name;
+   } names[] = {
+      { "Sony - PlayStation Portable.lpl", MSG_EASY_SYSTEM_PSP },
+      { "Nintendo - Game Boy Advance.lpl", MSG_EASY_SYSTEM_GBA },
+      { "Nintendo - Nintendo DS.lpl",      MSG_EASY_SYSTEM_NDS },
+      { "Nintendo - Super Nintendo Entertainment System.lpl",
+                                           MSG_EASY_SYSTEM_SNES },
+      { "Bandai - WonderSwan.lpl",         MSG_EASY_SYSTEM_WSWAN },
+      { "Bandai - WonderSwan Color.lpl",   MSG_EASY_SYSTEM_WSWAN_COLOR }
+   };
+   size_t i;
+
+   for (i = 0; i < ARRAY_SIZE(names); i++)
+      if (string_is_equal(playlist_file, names[i].file))
+         return msg_hash_to_str(names[i].name);
+   return NULL;
+}
 #endif
 
 static void bundle_decompressed(retro_task_t *task,

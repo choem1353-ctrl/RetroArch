@@ -1185,6 +1185,11 @@ bool menu_core_warning_can_open(void);
 bool menu_core_warning_iterate(struct menu_state *menu_st);
 #endif
 
+#ifdef HAVE_EASY_MODE
+/* Short console name for a playlist file, or NULL */
+const char *menu_easy_system_name(const char *playlist_file);
+#endif
+
 #if defined(HAVE_ONLINE_UPDATER) && defined(HAVE_NETWORKING) && defined(HAVE_COMPRESSION) && defined(HAVE_CONFIGFILE)
 void menu_first_run_download_start(void);
 #ifdef HAVE_EASY_MODE

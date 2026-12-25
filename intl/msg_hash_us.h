@@ -35126,6 +35126,30 @@ MSG_HASH(
    "Start From the Beginning"
    )
 MSG_HASH(
+   MSG_EASY_SYSTEM_PSP,
+   "PlayStation Portable"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_GBA,
+   "Game Boy Advance"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_NDS,
+   "Nintendo DS"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_SNES,
+   "Super Nintendo"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_WSWAN,
+   "WonderSwan"
+   )
+MSG_HASH(
+   MSG_EASY_SYSTEM_WSWAN_COLOR,
+   "WonderSwan Color"
+   )
+MSG_HASH(
    MSG_CORE_SIGNING_TEST_KEY,
    "This build trusts a test signing key: cores anyone can sign will run. Not for everyday use."
    )
