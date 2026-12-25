@@ -1973,6 +1973,7 @@ DATA RUNLOOP
 #include "../tasks/task_playlist_manager.c"
 #include "../tasks/task_pl_thumbnail_match.c"
 #include "../tasks/task_core_backup.c"
+#include "../tasks/task_easy_backup.c"
 #ifdef HAVE_TRANSLATE
 #include "../tasks/task_translation.c"
 #endif

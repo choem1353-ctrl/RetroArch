@@ -35178,6 +35178,22 @@ MSG_HASH(
    "All Games"
    )
 MSG_HASH(
+   MSG_EASY_BACKUP,
+   "Make Backup"
+   )
+MSG_HASH(
+   MSG_EASY_BACKUP_RUNNING,
+   "Making backup"
+   )
+MSG_HASH(
+   MSG_EASY_BACKUP_DONE,
+   "Backup saved: "
+   )
+MSG_HASH(
+   MSG_EASY_BACKUP_FAILED,
+   "Backup failed."
+   )
+MSG_HASH(
    MSG_CORE_SIGNING_TEST_KEY,
    "This build trusts a test signing key: cores anyone can sign will run. Not for everyday use."
    )

@@ -8360,6 +8360,12 @@ void menu_easy_add_games(void)
          MENU_ENUM_LABEL_SCAN_DIRECTORY_STR, 0, 0, 0);
 }
 
+static int action_ok_easy_backup(const char *path,
+      const char *label, unsigned type, size_t idx, size_t entry_idx)
+{
+   return task_push_easy_backup() ? 0 : -1;
+}
+
 void menu_easy_open_all_games(void)
 {
    char path[PATH_MAX_LENGTH];
@@ -11904,6 +11910,11 @@ static int menu_cbs_init_bind_ok_compare_type(menu_file_list_cbs_t *cbs,
          case MENU_SETTING_ACTION_STATE_AUTO_RUN:
             BIND_ACTION_OK(cbs, action_ok_state_auto_run);
             break;
+#ifdef HAVE_EASY_MODE
+         case MENU_SETTING_ACTION_EASY_BACKUP:
+            BIND_ACTION_OK(cbs, action_ok_easy_backup);
+            break;
+#endif
          default:
             return -1;
       }

@@ -4106,6 +4106,10 @@ static const struct
    char s_18036731[21];
    char s_4e685154[30];
    char s_e1e3f441[14];
+   char s_2895cd72[17];
+   char s_1007c0b7[19];
+   char s_34a52db6[34];
+   char s_94088ff2[21];
    char s_e1752301[17];
    char s_ae2eb020[77];
    char s_1bee4c25[20];
@@ -15438,6 +15442,11 @@ static const struct
    "<\354\235\264 \355\217\264\353\215\224\354\235\230 \352\262\214\354\236\204 \354\266\224\352\260"
    "\200>",
    "\353\252\250\353\223\240 \352\262\214\354\236\204",
+   "\353\260\261\354\227\205 \353\247\214\353\223\244\352\270\260",
+   "\353\260\261\354\227\205 \354\240\200\354\236\245\353\220\250: ",
+   "\353\260\261\354\227\205\354\235\204 \353\247\214\353\223\244\354\247\200 \353\252\273\355\226"
+   "\210\354\226\264\354\232\224.",
+   "\353\260\261\354\227\205 \353\247\214\353\223\234\353\212\224 \354\244\221",
    "\354\235\264\354\226\264\354\204\234 \355\225\230\352\270\260",
    "\352\267\270 \355\217\264\353\215\224\354\227\220\354\204\234 \354\235\264 \354\225\261\354\234"
    "\274\353\241\234 \355\225\240 \354\210\230 \354\236\210\353\212\224 \352\262\214\354\236\204\354"
@@ -16311,7 +16320,7 @@ static const struct
  * compiler that pads this struct fails here instead of
  * misindexing at runtime. */
 typedef char msg_hash_ko_blob_check[
-      (sizeof(msg_hash_ko_blob) == (235674u
+      (sizeof(msg_hash_ko_blob) == (235765u
 #ifdef ANDROID
        + 436u
 #endif
@@ -21278,6 +21287,10 @@ static const msg_hash_id_t msg_hash_ko_ids[] =
    (msg_hash_id_t)MSG_EASY_ADD_GAMES,
    (msg_hash_id_t)MSG_EASY_ADD_GAMES_HERE,
    (msg_hash_id_t)MSG_EASY_ALL_GAMES,
+   (msg_hash_id_t)MSG_EASY_BACKUP,
+   (msg_hash_id_t)MSG_EASY_BACKUP_DONE,
+   (msg_hash_id_t)MSG_EASY_BACKUP_FAILED,
+   (msg_hash_id_t)MSG_EASY_BACKUP_RUNNING,
    (msg_hash_id_t)MSG_EASY_CONTINUE,
    (msg_hash_id_t)MSG_EASY_NO_GAMES_FOUND,
    (msg_hash_id_t)MSG_EASY_START_OVER,

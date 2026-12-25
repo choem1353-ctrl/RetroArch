@@ -100,6 +100,12 @@ bool task_nbio_slice_within_budget(void *ud, size_t avail, size_t len);
  * content scan, core backup, ...) can use it too. */
 void task_window_progress_cb(retro_task_t *task);
 
+#ifdef HAVE_EASY_MODE
+/* Writes saves, states, playlists and thumbnails into one ZIP in
+ * the downloads folder */
+bool task_push_easy_backup(void);
+#endif
+
 #ifdef HAVE_NETWORKING
 #include <net/net_http.h>
 typedef struct

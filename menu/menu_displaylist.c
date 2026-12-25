@@ -15881,6 +15881,13 @@ unsigned menu_displaylist_build_list(
 
             count += menu_displaylist_parse_selective_list(list, settings,
                   build_list, ARRAY_SIZE(build_list), false);
+#ifdef HAVE_EASY_MODE
+            if (menu_entries_append(list,
+                  msg_hash_to_str(MSG_EASY_BACKUP), "",
+                  MSG_UNKNOWN, MENU_SETTING_ACTION_EASY_BACKUP,
+                  0, 0, NULL))
+               count++;
+#endif
          }
          break;
       case DISPLAYLIST_POWER_MANAGEMENT_SETTINGS_LIST:
