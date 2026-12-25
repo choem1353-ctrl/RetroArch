@@ -16,6 +16,7 @@
 #include <file/file_path.h>
 #include <compat/strl.h>
 #include <string/stdstring.h>
+#include <lists/string_list.h>
 #include <streams/file_stream.h>
 
 #ifdef HAVE_CONFIG_H
@@ -40,28 +41,9 @@
 #include <TargetConditionals.h>
 #endif
 
-#ifndef BIND_ACTION_SCAN
-#define BIND_ACTION_SCAN(cbs, name) (cbs)->action_scan = (name)
-#endif
-
-#ifdef HAVE_LIBRETRODB
-void handle_dbscan_finished(retro_task_t *task,
-      void *task_data, void *user_data, const char *err)
-{
-   struct menu_state *menu_st = menu_state_get_ptr();
-   if (menu_st->driver_ctx->environ_cb)
-      menu_st->driver_ctx->environ_cb(MENU_ENVIRON_RESET_HORIZONTAL_LIST,
-            NULL, menu_st->userdata);
-}
-
 #if defined(HAVE_LIBRETRODB) && defined(HAVE_EASY_MODE)
-static void easy_scan_item(const char *name,
-      enum task_dbscan_outcome outcome,
-      const task_dbscan_result_t *res, void *user_data)
-{
-   if (res)
-      handle_dbscan_finished(NULL, NULL, NULL, NULL);
-}
+/* A folder being scanned for the first time */
+static char easy_scan_new_dir[DIR_MAX_LENGTH];
 
 enum easy_scan_mode
 {
@@ -93,6 +75,30 @@ static const struct
    { "Bandai - WonderSwan Color",                      "mednafen_wswan", "wsc",              EASY_SCAN_LOOSE },
    { "SNK - Neo Geo",                                  "fbneo",          "zip",              EASY_SCAN_DAT }
 };
+#endif
+
+#ifndef BIND_ACTION_SCAN
+#define BIND_ACTION_SCAN(cbs, name) (cbs)->action_scan = (name)
+#endif
+
+#ifdef HAVE_LIBRETRODB
+void handle_dbscan_finished(retro_task_t *task,
+      void *task_data, void *user_data, const char *err)
+{
+   struct menu_state *menu_st = menu_state_get_ptr();
+   if (menu_st->driver_ctx->environ_cb)
+      menu_st->driver_ctx->environ_cb(MENU_ENVIRON_RESET_HORIZONTAL_LIST,
+            NULL, menu_st->userdata);
+}
+
+#if defined(HAVE_LIBRETRODB) && defined(HAVE_EASY_MODE)
+static void easy_scan_item(const char *name,
+      enum task_dbscan_outcome outcome,
+      const task_dbscan_result_t *res, void *user_data)
+{
+   if (res)
+      handle_dbscan_finished(NULL, NULL, NULL, NULL);
+}
 
 static playlist_t *easy_playlist_init(const char *name, bool must_exist)
 {
@@ -118,15 +124,40 @@ static playlist_t *easy_playlist_init(const char *name, bool must_exist)
 
 /* Rebuilds the playlist of every system's games, each entry
  * carrying its system's core */
-static void easy_build_all_games(void)
+static size_t easy_build_all_games(void)
 {
    size_t i;
+   size_t count    = 0;
    playlist_t *ps2 = NULL;
    playlist_t *all = easy_playlist_init(MENU_EASY_ALL_GAMES, false);
 
    if (!all)
-      return;
+      return 0;
    playlist_clear(all);
+
+   /* The playlist remembers every folder scanned, '|' separated,
+    * for menu_easy_refresh_games() */
+   if (*easy_scan_new_dir)
+   {
+      const char *dirs = playlist_get_scan_content_dir(all);
+      size_t len       = strlen(easy_scan_new_dir) + 2
+            + (dirs ? strlen(dirs) : 0);
+      char *joined     = (char*)malloc(len);
+
+      if (joined)
+      {
+         size_t _len = 0;
+         if (dirs && *dirs)
+         {
+            _len            = strlcpy(joined, dirs, len);
+            joined[_len++]  = '|';
+         }
+         strlcpy(joined + _len, easy_scan_new_dir, len - _len);
+         playlist_set_scan_content_dir(all, joined);
+         free(joined);
+      }
+      *easy_scan_new_dir = '\0';
+   }
 
    for (i = 0; i < ARRAY_SIZE(easy_systems); i++)
    {
@@ -180,73 +211,134 @@ static void easy_build_all_games(void)
    if (ps2)
       playlist_free(ps2);
    playlist_qsort(all);
-   if (playlist_size(all))
+   count = playlist_size(all);
+   if (count)
       playlist_write_file(all);
    playlist_free(all);
+   return count;
 }
 
 static void easy_scan_done(const task_dbscan_chain_result_t *res,
       void *user_data)
 {
+   char msg[256];
    struct menu_state *menu_st = menu_state_get_ptr();
+   size_t count               = easy_build_all_games();
 
-   if (!res->added && !res->cancelled)
-   {
-      const char *_msg = msg_hash_to_str(MSG_EASY_NO_GAMES_FOUND);
-      runloop_msg_queue_push(_msg, strlen(_msg), 1, 300, true, NULL,
-            MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
-   }
-   easy_build_all_games();
+   if (res->cancelled)
+      return;
+   if (count)
+      snprintf(msg, sizeof(msg),
+            msg_hash_to_str(MSG_EASY_GAMES_READY), (unsigned)count);
+   else
+      strlcpy(msg, msg_hash_to_str(MSG_EASY_NO_GAMES_FOUND), sizeof(msg));
+   runloop_msg_queue_push(msg, strlen(msg), 1, 300, true, NULL,
+         MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
+
    menu_st->flags |= MENU_ST_FLAG_ENTRIES_NEED_REFRESH;
+   if (count)
+      menu_easy_open_all_games();
 }
 
-/* One scan of @dir per bundled system, each into the playlist named
- * after its database, with the bundled core set */
-static bool easy_scan_directory(const char *dir)
+/* One scan per bundled system of each of the '|' separated @dirs, each
+ * into the playlist named after its database, with the bundled core */
+static bool easy_scan_directories(const char *dirs)
 {
-   size_t i;
-   size_t count              = ARRAY_SIZE(easy_systems);
-   task_dbscan_item_t *items = (task_dbscan_item_t*)
-         calloc(count, sizeof(*items));
+   size_t i, d;
+   size_t count;
+   task_dbscan_item_t *items = NULL;
+   struct string_list *list  = string_split(dirs, "|");
 
-   if (!items)
-      return false;
-
-   for (i = 0; i < count; i++)
+   if (!list || !list->size)
    {
-      manual_content_scan_overrides_t *ov =
-            manual_content_scan_overrides_new();
+      if (list)
+         string_list_free(list);
+      return false;
+   }
 
-      items[i].kind      = TASK_DBSCAN_ITEM_PATH;
-      items[i].arg       = strdup(dir);
-      items[i].overrides = ov;
-      if (!ov)
-         continue;
+   count = ARRAY_SIZE(easy_systems) * list->size;
+   items = (task_dbscan_item_t*)calloc(count, sizeof(*items));
+   if (!items)
+   {
+      string_list_free(list);
+      return false;
+   }
 
-      ov->playlist = strdup(easy_systems[i].name);
-      ov->core     = strdup(easy_systems[i].core);
-      ov->exts     = strdup(easy_systems[i].exts);
-      if (easy_systems[i].mode == EASY_SCAN_DAT)
+   for (d = 0; d < list->size; d++)
+   {
+      for (i = 0; i < ARRAY_SIZE(easy_systems); i++)
       {
-         char dat[PATH_MAX_LENGTH];
-         fill_pathname_join_special(dat,
-               config_get_ptr()->paths.path_content_database,
-               "easy-neogeo.dat", sizeof(dat));
-         ov->dat   = strdup(dat);
-      }
-      else
-      {
-         ov->database = strdup(easy_systems[i].name);
-         ov->match    = (easy_systems[i].mode == EASY_SCAN_STRICT)
-               ? MANUAL_CONTENT_SCAN_USE_DB_STRICT
-               : MANUAL_CONTENT_SCAN_USE_DB_LOOSE;
-         ov->flags    = MANUAL_CONTENT_SCAN_OVR_MATCH;
+         task_dbscan_item_t *item            =
+               &items[d * ARRAY_SIZE(easy_systems) + i];
+         manual_content_scan_overrides_t *ov =
+               manual_content_scan_overrides_new();
+
+         item->kind      = TASK_DBSCAN_ITEM_PATH;
+         item->arg       = strdup(list->elems[d].data);
+         item->overrides = ov;
+         if (!ov)
+            continue;
+
+         ov->playlist = strdup(easy_systems[i].name);
+         ov->core     = strdup(easy_systems[i].core);
+         ov->exts     = strdup(easy_systems[i].exts);
+         if (easy_systems[i].mode == EASY_SCAN_DAT)
+         {
+            char dat[PATH_MAX_LENGTH];
+            fill_pathname_join_special(dat,
+                  config_get_ptr()->paths.path_content_database,
+                  "easy-neogeo.dat", sizeof(dat));
+            ov->dat   = strdup(dat);
+         }
+         else
+         {
+            ov->database = strdup(easy_systems[i].name);
+            ov->match    = (easy_systems[i].mode == EASY_SCAN_STRICT)
+                  ? MANUAL_CONTENT_SCAN_USE_DB_STRICT
+                  : MANUAL_CONTENT_SCAN_USE_DB_LOOSE;
+            ov->flags    = MANUAL_CONTENT_SCAN_OVR_MATCH;
+         }
       }
    }
+   string_list_free(list);
 
    /* The chain owns the items, also when it refuses them */
    return task_push_dbscan_chain(items, count, easy_scan_item,
          easy_scan_done, NULL);
+}
+
+static bool easy_scan_directory(const char *dir)
+{
+   bool known       = false;
+   playlist_t *all  = easy_playlist_init(MENU_EASY_ALL_GAMES, true);
+   const char *dirs = playlist_get_scan_content_dir(all);
+
+   if (dirs && *dirs)
+   {
+      struct string_list *list = string_split(dirs, "|");
+      known = list && string_list_find_elem(list, dir);
+      if (list)
+         string_list_free(list);
+   }
+   if (all)
+      playlist_free(all);
+
+   if (!easy_scan_directories(dir))
+      return false;
+   if (!known)
+      strlcpy(easy_scan_new_dir, dir, sizeof(easy_scan_new_dir));
+   return true;
+}
+
+void menu_easy_refresh_games(void)
+{
+   playlist_t *all  = easy_playlist_init(MENU_EASY_ALL_GAMES, true);
+   const char *dirs = playlist_get_scan_content_dir(all);
+
+   if (dirs && *dirs)
+      easy_scan_directories(dirs);
+   if (all)
+      playlist_free(all);
 }
 #endif
 

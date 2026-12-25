@@ -7125,7 +7125,7 @@ static int menu_displaylist_parse_load_content_settings(
       }
 #endif
 
-#ifdef HAVE_PYROWAVE
+#if defined(HAVE_PYROWAVE) && !defined(HAVE_EASY_MODE)
       count += menu_entries_append_action(list,
             MENU_ENUM_LABEL_VALUE_PYROWAVE_DEVICES,
             MENU_ENUM_LABEL_PYROWAVE_DEVICES_STR,
@@ -7438,7 +7438,12 @@ static int menu_displaylist_parse_horizontal_content_actions(
       const char *playlist_file = string_is_empty(playlist_path)
             ? NULL : path_basename_nocompression(playlist_path);
 
+#ifdef HAVE_EASY_MODE
+      /* "Continue" is the state load here */
+      if (0)
+#else
       if (settings->bools.quick_menu_show_save_load_state)
+#endif
       {
          bool savestates_enabled     = core_info_current_supports_savestate();
          playlist_t *playlist        = playlist_get_cached();
@@ -7781,7 +7786,11 @@ static unsigned menu_displaylist_easy_add_games(file_list_t *list)
       return 0;
    ((menu_file_list_cbs_t*)list->list[list->size - 1].actiondata)
          ->action_sublabel = NULL;
-   return 1;
+   if (!menu_entries_append(list,
+         msg_hash_to_str(MSG_EASY_REFRESH_GAMES), "",
+         MSG_UNKNOWN, MENU_SETTING_ACTION_EASY_REFRESH, 0, 0, NULL))
+      return 1;
+   return 2;
 }
 #endif
 
@@ -15885,6 +15894,11 @@ unsigned menu_displaylist_build_list(
             if (menu_entries_append(list,
                   msg_hash_to_str(MSG_EASY_BACKUP), "",
                   MSG_UNKNOWN, MENU_SETTING_ACTION_EASY_BACKUP,
+                  0, 0, NULL))
+               count++;
+            if (menu_entries_append(list,
+                  msg_hash_to_str(MSG_EASY_RESTORE), "",
+                  MSG_UNKNOWN, MENU_SETTING_ACTION_EASY_RESTORE,
                   0, 0, NULL))
                count++;
 #endif

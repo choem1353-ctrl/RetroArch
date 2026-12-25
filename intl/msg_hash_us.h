@@ -35194,6 +35194,34 @@ MSG_HASH(
    "Backup failed."
    )
 MSG_HASH(
+   MSG_EASY_GAMES_READY,
+   "%u games are ready to play."
+   )
+MSG_HASH(
+   MSG_EASY_REFRESH_GAMES,
+   "Look for New Games"
+   )
+MSG_HASH(
+   MSG_EASY_RESTORE,
+   "Restore Backup"
+   )
+MSG_HASH(
+   MSG_EASY_RESTORE_CONFIRM,
+   "Restore the newest backup?\n\nThe saves, game lists and pictures on this device are replaced by the ones in the backup."
+   )
+MSG_HASH(
+   MSG_EASY_RESTORE_NONE,
+   "No backup file was found in the downloads folder."
+   )
+MSG_HASH(
+   MSG_EASY_RESTORE_DONE,
+   "Backup restored."
+   )
+MSG_HASH(
+   MSG_EASY_RESTORE_FAILED,
+   "The backup could not be restored."
+   )
+MSG_HASH(
    MSG_CORE_SIGNING_TEST_KEY,
    "This build trusts a test signing key: cores anyone can sign will run. Not for everyday use."
    )

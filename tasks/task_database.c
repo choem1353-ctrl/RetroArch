@@ -7292,6 +7292,11 @@ static void task_manual_content_scan_handler(retro_task_t *task)
             task_free_title(task);
             task_set_title(task, strdup(msg));
             task_set_progress(task, 100);
+#ifdef HAVE_EASY_MODE
+            /* One message for the whole run, from its chain callback */
+            if (!no_database)
+               task_set_flags(task, RETRO_TASK_FLG_MUTE, true);
+#endif
             RARCH_LOG("[Scanner] %s\n", msg);
             if (manual_scan->task_config->cli_scan_output)
             {

@@ -194,6 +194,8 @@ enum event_command
    CMD_EVENT_MENU_FIRST_RUN_DOWNLOAD,
    /* Opens the easy flavor's game folder browser. */
    CMD_EVENT_MENU_EASY_ADD_GAMES,
+   /* Extracts the easy flavor's newest backup, after the confirm */
+   CMD_EVENT_MENU_EASY_RESTORE,
    /* Turns the core signature checks off, after the confirm */
    CMD_EVENT_CORE_SIGNATURE_CHECK_OFF,
    CMD_EVENT_CORE_FIRMWARE_DOWNLOAD,

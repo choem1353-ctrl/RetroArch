@@ -6009,6 +6009,11 @@ bool command_event(enum event_command cmd, void *data)
          menu_easy_add_games();
 #endif
          break;
+      case CMD_EVENT_MENU_EASY_RESTORE:
+#if defined(HAVE_MENU) && defined(HAVE_EASY_MODE)
+         menu_easy_restore_backup();
+#endif
+         break;
       case CMD_EVENT_CORE_SIGNATURE_CHECK_OFF:
 #ifdef HAVE_CORE_SIGNATURES
          core_trust_runtime_set_checks(false);

@@ -4388,6 +4388,76 @@ static bool menu_easy_has_playlist(const char *dir)
    return ret;
 }
 
+static void easy_restore_done(retro_task_t *task, void *task_data,
+      void *user_data, const char *err)
+{
+   decompress_task_data_t *dec = (decompress_task_data_t*)task_data;
+   const char *msg             = msg_hash_to_str(err
+         ? MSG_EASY_RESTORE_FAILED : MSG_EASY_RESTORE_DONE);
+
+   runloop_msg_queue_push(msg, strlen(msg), 1, 300, true, NULL,
+         MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
+   menu_driver_state.flags |= MENU_ST_FLAG_ENTRIES_NEED_REFRESH;
+   if (dec)
+   {
+      free(dec->source_file);
+      free(dec);
+   }
+}
+
+/* The newest backup in the downloads folder: their names sort by date */
+static bool easy_newest_backup(char *s, size_t len)
+{
+   size_t i;
+   const char *best         = NULL;
+   struct string_list *list = dir_list_new(
+         config_get_ptr()->paths.directory_core_assets, "zip",
+         false, true, false, false);
+
+   for (i = 0; list && i < list->size; i++)
+   {
+      const char *path = list->elems[i].data;
+      if (     string_starts_with(path_basename(path), "easy-game-backup-")
+            && (!best || strcmp(path, best) > 0))
+         best = path;
+   }
+   if (best)
+      strlcpy(s, best, len);
+   if (list)
+      dir_list_free(list);
+   return best != NULL;
+}
+
+void menu_easy_restore_ask(void)
+{
+   char path[PATH_MAX_LENGTH];
+
+   if (easy_newest_backup(path, sizeof(path)))
+      menu_dialog_confirm_set(&menu_driver_state, MSG_EASY_RESTORE_CONFIRM,
+            CMD_EVENT_MENU_EASY_RESTORE);
+   else
+   {
+      const char *msg = msg_hash_to_str(MSG_EASY_RESTORE_NONE);
+      runloop_msg_queue_push(msg, strlen(msg), 1, 300, true, NULL,
+            MESSAGE_QUEUE_ICON_DEFAULT, MESSAGE_QUEUE_CATEGORY_INFO);
+   }
+}
+
+void menu_easy_restore_backup(void)
+{
+   char path[PATH_MAX_LENGTH];
+   char target[DIR_MAX_LENGTH];
+
+   if (!easy_newest_backup(path, sizeof(path)))
+      return;
+   /* The backup holds the folders by name, as they sit side by side */
+   strlcpy(target, config_get_ptr()->paths.directory_playlist,
+         sizeof(target));
+   path_parent_dir(target, strlen(target));
+   task_push_decompress(path, target, NULL, NULL, NULL,
+         easy_restore_done, NULL, NULL, false);
+}
+
 const char *menu_easy_system_name(const char *playlist_file)
 {
    static const struct

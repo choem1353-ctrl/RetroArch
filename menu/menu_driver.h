@@ -374,6 +374,8 @@ enum menu_settings_type
    MENU_SETTING_ACTION_STATE_SLOT_RUN,
    MENU_SETTING_ACTION_STATE_AUTO_RUN,
    MENU_SETTING_ACTION_EASY_BACKUP,
+   MENU_SETTING_ACTION_EASY_RESTORE,
+   MENU_SETTING_ACTION_EASY_REFRESH,
 
    MENU_SETTINGS_LAST
 };
@@ -1195,6 +1197,13 @@ const char *menu_easy_system_name(const char *playlist_file);
 
 /* Opens the playlist of every game, if a scan has made it */
 void menu_easy_open_all_games(void);
+
+/* Scans every folder added so far again */
+void menu_easy_refresh_games(void);
+
+/* Asks before, then extracts, the newest backup ZIP */
+void menu_easy_restore_ask(void);
+void menu_easy_restore_backup(void);
 #endif
 
 #if defined(HAVE_ONLINE_UPDATER) && defined(HAVE_NETWORKING) && defined(HAVE_COMPRESSION) && defined(HAVE_CONFIGFILE)
