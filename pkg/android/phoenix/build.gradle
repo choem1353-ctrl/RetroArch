@@ -90,7 +90,7 @@ android {
     }
     easy {
       applicationIdSuffix '.easy'
-      resValue "string", "app_name", "쉬운 게임기"
+      resValue "string", "app_name", "RetroArch"
       buildConfigField "boolean", "PLAY_STORE_BUILD", "false"
 
       dimension "variant"
